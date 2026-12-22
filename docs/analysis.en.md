@@ -1,0 +1,174 @@
+# Analysis and Boundaries
+
+This document collects the legal and engineering judgments from the December 2026 launch discussion. **It is not legal advice.** All legal information comes from public decisions and documents as of December 2026; every item may be overturned — bring case law.
+
+---
+
+## 1. First, split "disclosure" apart
+
+One word mixes four things; mixed together they never get discussed clearly:
+
+1. **A list filed before or after training** — which sources, which version, which license, what share.
+2. **Proving ex post "I did use it"** — finding traces of your text inside a model.
+3. **Proving ex post "I did not use it"** — companies will certainly demand this one.
+4. **Disclosing training products too** (post-training data, synthetic data, distilled data).
+
+Item 1 is engineering discipline. Items 2 and 3 are statistical, and **asymmetric**: one can occasionally prove "used"; proving "did not use" is essentially impossible. Item 4 runs straight into privacy and third-party contracts, and contains a technical hole nobody has closed (see §5).
+
+---
+
+## 2. The legal pivot: condition, covenant, property right
+
+GPL works not because its text is elegant, but because its condition hangs on an act controlled by an **exclusive right**: distributing copies. If you do not accept the license, distribution infringes. No signature, no counterparty needed, assertable against the world, injunctive relief available — this is a **condition**, the way a property right operates.
+
+"You promise not to use it for training" is something else: a **covenant**, remedied in contract, requiring proof of loss, hard to quantify, binding only signatories.
+
+**Key correction**: training is a "use," but training necessarily involves **reproduction** (crawling to disk, deduplication, tokenization, batches during training). So the right drafting is not to restrict "use" but to translate the restriction into the reproduction right:
+
+> Reproduction is licensed, but licensed reproduction does not include reproduction for training purposes.
+
+Drafted this way it lands on an exclusive right and is a condition. **The only thing that can defeat it is not doctrine, but an exception clause**: if a jurisdiction treats "reproduction for training" as fair use or a TDM exemption, that reproduction needs no license, and the condition never gets on the field.
+
+- PRC Copyright Law: use beyond the license scope is infringement, not breach of contract. The reproduction route is viable in Chinese law.
+- Drafting requirement: write "not licensed outside the scope" plus **automatic termination**; once written as "you promise not to use for training," it degrades to a covenant and remedies downgrade.
+
+### 2.1 Why reproduction, not adaptation
+
+Bottom line first: **"learning knowledge" is no defense; but "weights are adaptation" also fails.** When both fail, the only defensible landing point is the reproduction right.
+
+**Subject.** Only natural persons, legal persons or unincorporated organizations can act in law; machines do not act, and acts are attributed to developers. So "the machine cannot learn" does not imply "therefore adaptation"; it implies "therefore this is something **the company** did." This is why the license puts obligations on "you" (natural person, legal person, unincorporated organization), not on the model.
+
+**"Learning" is neither a right nor a defense.** It appears only in a narrow exception: PRC Copyright Law Art. 24(1), "for **personal** study, research or appreciation, using a published work of another." The subject is a natural person, private, non-commercial. An industrial training run initiated by a company over a full corpus is outside that sentence; it does not even get a ticket. US decisions have used the "reading like a human" analogy (Bartz) — a target to argue against, not settled law.
+
+**The idea/expression dichotomy protects "you learned the idea without infringing"; it does not protect "you reproduced the expression while learning the idea."** And training necessarily makes copies. That sentence is enough to defeat the "learning" defense on the elements.
+
+**Why not adaptation:**
+
+- Adaptation and derivative works require the original expression to be identifiable in the result (substantial similarity). Weights contain no identifiable expression; laws and methods are ideas, unprotected. The adaptation theory needs a precedent holding that weights carry expression.
+- If weights were adaptations, every model would be an adaptation of millions of works under mutually incompatible licenses, and no one could release anything. Courts will avoid that conclusion.
+- Chinese practice is the same: in the Yiruike case, model structure and parameters were protected through unfair competition (competitive interests), not copyright.
+
+So the "weights are adaptation" view needs new rules; it is not a reading of current law. The draft therefore lands on reproduction (Section 2.2) and output (Section 1.6(b)), not on "weights = adaptation."
+
+### 2.2 Automation and RSI: attribution does not break because no one approves step by step
+
+Imagine an RSI-style loop: the system crawls data toward a goal → automatically reproduces, parses, cleans → generates training data → automatically fine-tunes, distills → releases models, weights or services and collects revenue, with no human clicking "approve" at any step. In law this cannot be written as "AI did it on its own, nothing to do with its owner."
+
+**Attribution does not turn on "did someone press a button," but on who hardened decisions into a process:** who designed and started the loop; who controls budget, compute and the release switch; who chose the training objective, data strategy and launch criteria; who profits from the output; who can shut it down. The subjects are model owners/operators, deployers, organizations, and the entities employing the individuals who actually performed the crawl and training. Automation only turns human decisions into a continuously running process; it does not create an ownerless zone of legal responsibility.
+
+**But attribution and infringement are two different questions.** After "it is your act," one still asks: was protected expression reproduced without a license; was the license scope exceeded; do fair use or TDM exceptions apply; do outputs reproduce verbatim or substantially similar; is there adaptation, derivative work or communication to the public; does crawling also breach contract, platform rules or technical access rules; which jurisdiction applies. So the accurate statement is "may still bear contract, tort or other liability, but whether infringement is made out is decided by actual acts and applicable law," not "it ran autonomously, therefore infringement."
+
+**Current law has no provision called "RSI attribution."** Three old tools are available: attribution (agency, employment, employer liability, things under your control), fault (selection, supervision, risk creation, safety duties), and benefit (nexus for damages and unjust enrichment). Section 1.3 extends "you" to "acts performed by an automated system you deploy, start or control," fixing the first tool in the text; it does not change judgments under the second, and cannot resolve a system that fully escapes control.
+
+**An unanswered boundary**: if a system truly exceeds its design goals and cannot be foreseen or shut down, the party may argue lack of specific control. That is not an automatic shield either — who created the risk, who kept the kill switch, who profited, whether safety boundaries and oversight duties existed still matter. There is no decision on this yet, and the draft does not pretend to settle it (see open-questions #25).
+
+---
+
+## 3. Contagion: four hops, each with its own pivot
+
+"Obligations travel downstream" needs to be taken apart. Each hop depends on something different:
+
+| Hop | Mechanism | Status |
+|---|---|---|
+| Public knowledge → trainer | License condition | Premise: training needs a license. Viable in EU (machine-readable reservation); defeatable by fair use in US; China uses burden of proof |
+| Trainer → model | Contractual promise, or derivative-work finding | A promise binds licensees; binding downstream needs a finding that the model is a derivative work (no precedent) |
+| Model → fine-tune / distill | Passing obligations | Copyright follows the object, not the person; distillation breaks provenance at generation |
+| Model → output / service | Reproduction right | The only link needing no new precedent: output substantially similar to the original is reproduction |
+
+Conclusion: **contractual contagion exists today; copyright contagion waits for a judgment.** Curing "infectiousness" is not one sentence; it means building a pivot under each of the four hops.
+
+### 3.1 Why contagion must be graded — and not into tiers of rights
+
+GPL's 0/1 contagion rests on a premise: a program usually contains one source (or a few under the same license), so a derivative work triggers the whole. A model's input is millions of works under mutually incompatible licenses (this one requires open source, that one forbids commercial use, a third permits research only). With 0/1 contagion the result is not "the model is all open" but "a model mixing incompatible licenses cannot be released by anyone." That is a prohibition, not copyleft.
+
+**The other wrong cut is turning the license into tiers of rights**: a base edition granting some rights, a pro edition granting others, priced by scale or use. That falls into field-of-use discrimination (OSI criterion 6) and betrays copyleft — which never allows tiering downstream by purpose. So the draft does the opposite: **one tier of rights (everyone receives the same reproduction, adaptation and distribution license); what is graded is how far obligations travel downstream.**
+
+The grading dimension is "the Work's contribution to the Training Result": trace (evaluation/retrieval/negligible share after dedup) → component (substantively in the data, not significant) → substantial (significant contribution) → dominant (primary source, or weights/outputs substantially reproduce). Higher tier, fuller obligations: disclosure is the floor; from tier 2, same-terms licensing, public release and pass-through; tier 3 adds corresponding materials; tier 4 seals off downgrade through distillation. The distributor does not decide unilaterally — it must state its tier in the disclosure, and if disputed and it cannot prove a lower tier with records, the higher tier applies (Section 4.4 last paragraph, interlocking with the Section 3.5 record duty).
+
+**The structure admits two weaknesses**: first, "contribution" has no agreed metric (share, capability attribution, output similarity each measure something different), so only qualitative boundaries are set and numbers are blank; second, "distillation may not downgrade" has no verification mechanism — textually the only way to block the cheapest laundering path, but still a paper rule in enforcement (see §5, distillation break).
+
+---
+
+## 4. Three gates, three jurisdictions
+
+Any clause of the form "training needs a separate license, or comply with this license" must pass three gates:
+
+1. **Is training within the scope of your exclusive rights?** If not → the condition never triggers.
+2. **Did the other side accept your license?** Crawlers do not click, read or sign. GPL's strength is needing no consent; this kind of clause needs the other side to actually walk in the door.
+3. **Can you claim infringement remedies on breach?** Condition + automatic termination → infringement; covenant → breach of contract.
+
+Jurisdictional status (December 2026):
+
+| Jurisdiction | Public documents | Effect on "training needs a license" |
+|---|---|---|
+| US | Bartz v. Anthropic (N.D. Cal. 2025 summary judgment: training on lawfully acquired books is fair use, pirated library is not; $1.5bn settlement approved 2026-07); Kadrey v. Meta (N.D. Cal. 2025: fair use); Thomson Reuters v. Ross (3d Cir. 2026-09-29 affirmed: non-generative, competing use, fair use rejected); DOJ statement of interest (2026-09-01, NYT v. OpenAI: training is highly transformative); Copyright Office report 2025-05: partly fair, partly not | Fair use can bypass our reservation; only contract and output legs remain |
+| EU | DSM Directive Art. 4 TDM exception; rightsholders may reserve rights in machine-readable form; Munich court 2026-07 (GEMA v. OpenAI, reportedly finding memorization and infringement) | **Strongest lever**: after reservation, training falls back under reproduction right and needs a license |
+| China | SPC Opinions on Adjudicating AI Disputes, 法发〔2026〕10号 (2026-09-07). Art. 12: where a developer raises a non-infringement defense, order production of training data sources, training process records, model operating mode, scientific rationale; Art. 13: open-source liability considers license type, rights restrictions, degree of disclosure; Art. 17: refusal to produce controlled evidence without justification permits adverse inference | Does not directly hold training infringing, but turns "disclosure" into a mandatory gate in litigation; disclosure obligations already have a judicial hook |
+
+Supplement: whether weights themselves are protected by copyright is unsettled; Chinese practice has used unfair competition to protect model structure and parameters (per law-firm commentary), not copyright. This again shows that "handing over results" currently rests mainly on contract, not copyright.
+
+### 4.1 A possible US opening: the terms themselves as a distinguishing fact
+
+The gap "can a model/machine be a legal subject that learns knowledge" does not first need to be filled in US law — once the act is attributed back to the company, what is missing is turning "beyond the license scope" from a value judgment into an identifiable fact. **Terms that differ from older licenses may themselves supply that fact.**
+
+**What older licenses look like.** MIT, BSD, Apache, GPL, CC have no training restriction. A model company that scrapes code and docs from open-source repos can argue it faced a corpus environment where use was generally permitted: the terms reserved no training right, and industry practice was to train freely. For those works it is hard to say "knew it was beyond scope."
+
+**An AICPL carrier is different.** The same code or document, once released under AICPL, says expressly: reproduction for training purposes is outside the grant. A user of that carrier no longer faces "open by default" but "expressly reserved." The difference can be asserted in at least three places:
+
+1. **Infringement route (condition, not covenant).** 17 U.S.C. §106(1) reproduction right, §501 infringement action; a license is a defense, and **beyond its scope there is no defense**. If the court does not find fair use, the rightsholder need not prove what the machine "learned," only that defendant made training copies outside the granted scope. The condition sits on reproduction; this hop does not depend on a derivative-work finding.
+2. **Knowledge and enhanced damages.** §504(c) statutory damages for **willful** infringement reach up to $150,000 per work (non-willful $750–$30,000). Once terms state the restriction, later copying is hard to call "innocent"; this changes compliance departments' cost calculations — exactly where "expectation" works. Old licenses cannot supply this knowledge.
+3. **Fair use factor four.** Whether a licensing market exists and whether defendant's conduct harms potential license revenue is central to factor four. When a body of carriers expressly says "training must be separately licensed," a real, priceable licensing market appears, weakening the argument that "no affordable license was available."
+
+**But this is an argument, not a holding, and can be countered on three fronts:**
+
+- **Fair use is a defense that contract does not automatically remove.** US courts are divided; a rightsholder cannot exclude fair use by license terms alone. If the court still finds training fair use, all three points are bypassed.
+- **"The market is self-created" objection.** A court may hold that a rightsholder's unilateral statement "no training" does not by itself create a protectable licensing market (otherwise anyone could block fair use with one sentence). So the terms difference strengthens the **factual record** but cannot complete the argument alone; it needs real license transactions, industry adoption and procurement constraints showing the market is not paper.
+- **Crawlers never read your license.** For bulk crawlers, "knowledge" depends on whether they encountered the terms or received notice (robots.txt, ai.txt, license metadata, procurement documents). That is why industry contracts and procurement lists must be pursued alongside a LICENSE in the repo root.
+
+**So the precise place of this opening**: it downgrades "I followed open-source custom" from a default to something requiring case-by-case proof, and gives factual footing to willful damages and factor four; it does not need, and does not wait for, an answer to "is AI a legal subject." Whether it suffices depends on producing real licensing-market and adoption evidence before 1.0 (see open-questions #27).
+
+---
+
+## 5. Technical feasibility: what can be measured, what cannot
+
+| Tool | Question it answers | Status |
+|---|---|---|
+| Data inventory / model card (the SBOM analogue) | What you claim to have used | Doable now; cost is engineering discipline, not money; self-declared, integrity unverifiable |
+| Pre-training commitment hash + post-hoc audit | Whether you changed your story | Very low cost; cannot prevent a lie written in advance |
+| Canary / radioactive marks in data sources | Whether this data entered this model | Works against targeted items; normal dedup, rewriting and filtering wash it out |
+| Output watermarking / model fingerprinting | Which model produced this output | Partially works; removable by fine-tuning or distillation; conflicts with open weights |
+| Memorization extraction / membership inference | Whether this text is in the model | Occasionally proves "present," high false positives; failure to extract does not prove non-use |
+| Influence functions / datamodels | Which datum caused which behavior | Research stage; infeasible at frontier scale |
+
+**The real gap is not detection but three missing things in the training pipeline**: modern software traceability comes from lockfiles, SBOMs and CI gates — generated and verified by force at build time. Training pipelines still lack all three: data is downloaded and filtered on the fly, mixtures live in code or nowhere, snapshots have no hashes, a tokenizer change makes runs irreproducible. So the technical landing point of "requiring disclosure" is forcing training pipelines to grow dependency management.
+
+**Two hard boundaries:**
+
+- **Proving "did not use" is impossible.** Detection serves deterrence and spot audits only.
+- **Distillation is a bypass nobody can currently block.** Model A generates data to train model B; the provenance chain breaks at generation, at negligible compliance cost. Any disclosure obligation aimed at "training data" can be bypassed this way. **This may be harder than "must weights be open."**
+
+Also, "disclosing raw training data" is often unlawful (personal data, purchased data, NDAs). What can land is inventory, ranges and summaries; raw-text disclosure is essentially unsolvable.
+
+---
+
+## 6. This draft's own weak points
+
+Written down so the next discussion can edit directly:
+
+- **Section 2.2** can be bypassed in fair-use jurisdictions; in the US its force may be only contract law.
+- **Section 4.4 tiers have blank boundaries, and "contribution" has no agreed metric.** Without tiers, a model mixing incompatible licenses cannot be released by anyone — not copyleft but prohibition; with tiers but no measurement, tiers are self-reported. Boundaries and metrics must be answered before 1.0.
+- **Section 4.2** leans on "the model is a derivative work" or on contractual promise; the former has no precedent, the latter binds only signatories.
+- **Section 3.3 disclosure** can only be inventory-level, not item-by-item.
+- **Section 4.5** distillation clause has no verified enforcement.
+- **Conflict with the OSI definition** (a license must allow any field of use); this license does not seek OSI approval and does not call itself open source.
+- **Not reviewed by counsel.**
+
+---
+
+## 7. Sources
+
+- SPC Opinions on Adjudicating AI-related Disputes, 法发〔2026〕10号, 2026-09-07: https://www.court.gov.cn/zixun/xiangqing/511101.html
+- Bartz v. Anthropic / Kadrey v. Meta and US policy developments, CRS report LSB10922: https://www.congress.gov/crs_external_products/LSB/PDF/LSB10922/LSB10922.11.pdf
+- Comparative analysis of Thomson Reuters v. Ross and Getty v. Stability (2026): https://koasas.kaist.ac.kr/bitstream/10203/347778/1/148650.pdf
+- Munich court GEMA v. OpenAI and national TDM rules, NCAC report, 2026-12: https://www.ncac.gov.cn/xxfb/yjdt/202612/t20261217_1020255.html
+- Zhonglun Law Firm, Open-Source Licenses in the Age of Large Models: https://www.zhonglun.com/news/trade/56259.html
