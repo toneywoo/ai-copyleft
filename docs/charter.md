@@ -4,7 +4,7 @@
 
 Working name, provisional. Draft 0.1, December 2026.
 
-This document sets out the intellectual roots, the practical contradiction, the value position and the goals. It is not the license text. For terms see [`../LICENSE`](../LICENSE) (Chinese governs; [English translation](../LICENSE.en.md)); for legal and engineering constraints see [`analysis.md`](analysis.md); for open questions see [`open-questions.md`](open-questions.md).
+This document sets out the intellectual roots, the practical contradiction, the value position and the goals. It is not the license text. For terms see [`../LICENSE`](../LICENSE) ([Chinese](../LICENSE) and [English](../LICENSE.en.md) are both official texts); for legal and engineering constraints see [`analysis.md`](analysis.md); for open questions see [`open-questions.md`](open-questions.md).
 
 > **Root goal: stop closed models from using public knowledge at no cost.** This is not a ban on closed models, nor on commercial use; it is making "take the public accumulation and close the door" no longer a zero-cost path. This is the first test for the charter, the license terms and every later amendment.
 

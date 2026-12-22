@@ -3,8 +3,8 @@ Version 0.1 — Draft
 December 2026
 
 This is a discussion draft, not reviewed by counsel, and not legal advice.
-This English text is a translation for reference only; the Chinese text in
-LICENSE governs.
+The Chinese text in LICENSE and this English text are both official texts
+(Section 8.6).
 
 Copyright (c) 2026 toneywoo
 All content in this repository in which the copyright holder holds rights is
@@ -378,6 +378,7 @@ Section 8  Draft status, versions and miscellaneous
 8.5  If any provision is held invalid or unenforceable, the validity of the
      remaining provisions is unaffected.
 
-8.6  The Chinese text of this License governs. Translations into other
-     languages are for reference only and do not constitute terms; in case
-     of inconsistency, the Chinese text governs.
+8.6  The Chinese and English texts of this License are both official texts.
+     Translations into other languages are for reference only and do not
+     constitute terms. If the two texts are inconsistent, the text less
+     restrictive on the user controls.

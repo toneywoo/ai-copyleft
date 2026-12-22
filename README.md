@@ -5,7 +5,7 @@
 Working name, provisional. This is Draft 0.1, December 2026.  
 Languages: [中文](README.zh.md) | **English**
 
-Everything in this repository is released under the [AI Copyleft Public License 0.1 (draft)](LICENSE) — the Chinese text governs; the [English translation](LICENSE.en.md) is for reference only.
+Everything in this repository is released under the [AI Copyleft Public License 0.1 (draft)](LICENSE) — the [Chinese](LICENSE) and [English](LICENSE.en.md) texts are both official.
 
 > **Root goal: stop closed models from using public knowledge at no cost.** This is not a ban on closed models, nor on commercial use; it is making "take the public accumulation and close the door" no longer a zero-cost path. Every clause, amendment or proposal is judged first by whether it makes that zero-cost path more expensive.
 
@@ -38,7 +38,8 @@ The drafter is not a lawyer, only common sense. The value of this text is in pos
 | File | Contents |
 |---|---|
 | [`docs/charter.md`](docs/charter.md) | **Charter**: why we start, what we inherit, the core contradiction, long-term goals, the attribution chain, automation and RSI, non-goals, boundaries we admit, manifesto |
-| [`LICENSE.en.md`](LICENSE.en.md) | **AI Copyleft Public License 0.1 draft** (English translation for reference; the [Chinese text](LICENSE) governs) |
+| [`LICENSE`](LICENSE) | **AI Copyleft Public License 0.1 draft** (Chinese official text) |
+| [`LICENSE.en.md`](LICENSE.en.md) | **AI Copyleft Public License 0.1 draft** (English official text) |
 | [`docs/analysis.md`](docs/analysis.md) | **Legal and engineering analysis**: condition vs. covenant, why reproduction, the four hops of contagion, three jurisdictions, the US opening, paths for existing works to move over, technical feasibility, weaknesses |
 | [`docs/design-space.md`](docs/design-space.md) | **Design space**: the trade-offs you must decide if writing your own version |
 | [`docs/open-questions.md`](docs/open-questions.md) | **Open questions** (30 items) for lawyers, maintainers and engineers |

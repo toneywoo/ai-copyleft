@@ -2,8 +2,7 @@ AI Copyleft Public License (AICPL)
 Version 0.1 — 草案（Draft）
 2026 年 12 月
 
-本协议为讨论稿，未经法律审查，不构成法律意见。中文文本为准。
-英文参考译本见 LICENSE.en.md，不具约束力。
+本协议为讨论稿，未经法律审查，不构成法律意见。中文与英文文本均为正式文本，英文文本见 LICENSE.en.md（第 8.6 条）。
 
 Copyright (c) 2026 toneywoo
 本仓库中由该权利人享有著作权的全部内容，依本协议 0.1 版（草案）发布。
@@ -179,11 +178,11 @@ Copyright (c) 2026 toneywoo
 
 8.5  本协议任何条款被认定为无效或不可执行的，不影响其他条款的效力。
 
-8.6  本协议以中文文本为准。其他语言的译本仅供参考，不构成条款；译本与中文文本不一致的，以中文文本为准。
+8.6  本协议的中文文本与英文文本均为正式文本。其他语言的译本仅供参考，不构成条款；中文文本与英文文本不一致的，以对使用者限制较少的一份为准。
 
 
 --------------------------------------------------------------------
-以下英文摘要仅便于快速理解，不用于解释条款；条款解释以中文正文为准，完整英文参考译本见 LICENSE.en.md。
+以下英文摘要仅便于快速理解，不用于解释条款；完整英文正式文本见 LICENSE.en.md，解释与冲突规则见第 8.6 条。
 
 English summary (non-binding, for reference only)
 --------------------------------------------------------------------
@@ -199,4 +198,4 @@ weights, adapters, distillation, synthetic data, outputs and services — and
 cannot be lowered (4.5). The tiers scale how far the condition
 travels downstream; they do not create tiers of rights. Breach terminates the
 licence automatically (6.1). The licence text itself may be copied freely
-(8.2). The Chinese text governs.
+(8.2). The Chinese and English texts are both official; see 8.6.
