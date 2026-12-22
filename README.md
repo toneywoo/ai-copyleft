@@ -59,6 +59,8 @@ Chinese: [README.zh.md](README.zh.md) · [charter.zh.md](docs/charter.zh.md) · 
 
 5. **Breach means out.** The license terminates automatically; the relationship reverts to copyright infringement, without notice.
 
+Tier 4 also works in reverse: a model author may release its own newly trained weights under AICPL, bringing anyone who uses them as a teacher, distills their capabilities, absorbs their adapters or calls them as a service into the reciprocal relation — but it cannot drag in an independently trained closed model merely by saying "knowledge."
+
 ---
 
 ## Manifesto

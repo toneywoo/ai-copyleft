@@ -89,6 +89,16 @@ The grading dimension is "the Work's contribution to the Training Result": trace
 
 **The structure admits two weaknesses**: first, "contribution" has no agreed metric (share, capability attribution, output similarity each measure something different), so only qualitative boundaries are set and numbers are blank; second, "distillation may not downgrade" has no verification mechanism — textually the only way to block the cheapest laundering path, but still a paper rule in enforcement (see §5, distillation break).
 
+### 3.2 Tier 4's offensive face: open models become nodes instead of harvest
+
+The old position of open models was to be consumed: closed vendors used them as teachers, distilled them, evaluated with them, generated synthetic data with them — and once the capability entered closed weights, provenance stopped being asked. Tier 4 offers the reverse use.
+
+**Model authors can proactively release their own newly trained weights under AICPL** (as a "Work" bound by this License, or a "Training Result" produced under Section 4, landing in Tier 4's highest-reciprocity zone), not only release data and code. From then on, if a closed vendor wants to use it as a teacher model, distill its capabilities, policies or reasoning style, absorb its adapters, delta weights or synthetic data, or call it directly as a service — under this position those acts are not merely "learning knowledge" but exploiting the Tier 4 result, and fall within the License's conditions (reproduction, fine-tuning, distillation, service provision, etc.). The counterparty has three routes: **accept reciprocal obligations, negotiate a commercial license, or rebuild a clean pipeline.**
+
+The open model thus turns from "free public material to be harvested" into **conditional public infrastructure**: you may stand on it, but you may not take everything and then close the door and charge. If several influential open models take this route, closed vendors can no longer assume they may take and distill freely; they must weigh compliance, licensing and retraining as real costs.
+
+**But the boundary must hold:** the threshold binds only **acts that actually use the Tier 4 result**. An author may release its own model under Tier 4, but cannot drag in a closed model trained independently merely by invoking the word "knowledge." The threshold comes from the license terms of that result and their enforceable footing (acts falling under exclusive rights or contract — reproduction, adaptation, distillation, service), not from a general claim that "all capabilities should be shared." Its real strength still depends on jurisdiction (fair use, TDM exceptions), whether weights can be identified, and whether distillation can be evidenced (§5) — an offensive direction, not a realized effect.
+
 ---
 
 ## 4. Three gates, three jurisdictions
