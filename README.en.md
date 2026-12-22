@@ -25,6 +25,8 @@ It is not an "anti-AI license," not a gate for one company to shut out rivals, a
 
 It is a project that **poses a question**: it turns "public accumulation gets absorbed and nobody keeps account" into a license condition that can be discussed, adopted and litigated — then waits for reality to revise it.
 
+The drafter is not a lawyer, only common sense. The value of this text is in posing the question and marking the blanks; legal precision is left to the lawyers, maintainers and engineers willing to take it on.
+
 ---
 
 ## Document map
