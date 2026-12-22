@@ -59,7 +59,7 @@ Chinese: [README.zh.md](README.zh.md) · [charter.zh.md](docs/charter.zh.md) · 
 | 3 Substantial | Significant contribution to specific capability or overall performance | + corresponding materials or access to them |
 | 4 Dominant · highest-reciprocity zone | Bound expression substantially absorbed into the model and passed downstream through weights, adapters, distillation, synthetic data, outputs or services; or primary source of capability, or weights/outputs substantially reproducing the work | Same as tier 3; full-chain pass-through, no downgrade |
 
-5. **Breach means out.** The license terminates automatically; the relationship reverts to copyright infringement, without notice.
+5. **Breach means out.** The license terminates automatically; whether subsequent use infringes is determined by copyright law, without notice.
 
 Tier 4 also works in reverse: a model author may release its own newly trained weights under AICPL, bringing anyone who uses them as a teacher, distills their capabilities, absorbs their adapters or calls them as a service into the reciprocal relation — but it cannot drag in an independently trained closed model merely by saying "knowledge."
 

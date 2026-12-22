@@ -32,7 +32,7 @@ You may use it, modify it, sell it — but what you hand on must remain equally 
 
 That is what we inherit, not GPL's clauses.
 
-**This license is not GPL-compatible and does not try to be.** GPL attaches its condition to "distributing copies"; we attach the condition to "reproduction," and expressly carve "reproduction for training purposes" out of the grant. Different cut, same logic: **rights are reserved by default; a license only draws a boundary; beyond the boundary is unauthorized. Whether it constitutes infringement is determined by applicable law; and no one needs to sign anything for the rightsholder to assert it.**
+**This license is not GPL-compatible and does not try to be.** GPL attaches its condition to "distributing copies"; we attach the condition to "reproduction," and expressly carve "reproduction for training purposes" out of the grant. Different cut, same logic: **rights are reserved by default; a license only draws a boundary; beyond the boundary is unauthorized. A copyright claim does not depend on the other side having signed; the disclosure and pass-through obligations this License adds bind only those who accept it. Whether an act constitutes infringement is determined by applicable law.**
 
 Incompatibility does not forbid rights holders of existing projects from choosing for themselves. A project's copyright holder may, without retroactive effect, decide to attach this License to subsequent versions (see open question 6); the project neither offers a compatibility path proactively nor decides for rights holders.
 
