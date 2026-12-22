@@ -4,13 +4,16 @@ December 2026
 
 This is a discussion draft, not reviewed by counsel, and not legal advice.
 The Chinese text in LICENSE and this English text are both official texts
-(Section 8.6).
+and are both in effect (Section 8.6).
 
 Copyright (c) 2026 toneywoo
 All content in this repository in which the copyright holder holds rights is
 released under version 0.1 (draft) of this License.
 
 [Usage note — not part of the terms]
+The Chinese and English texts of this License are both official; when adopting
+it, include both LICENSE and LICENSE.en.md (or state where the other text can
+be found) so both can be cited together.
 Place the full text in the LICENSE file at the project root; add to the head
 of each source file:
 
@@ -378,7 +381,12 @@ Section 8  Draft status, versions and miscellaneous
 8.5  If any provision is held invalid or unenforceable, the validity of the
      remaining provisions is unaffected.
 
-8.6  The Chinese and English texts of this License are both official texts.
-     Translations into other languages are for reference only and do not
-     constitute terms. If the two texts are inconsistent, the text less
-     restrictive on the user controls.
+8.6  The Chinese and English texts of this License are both official and
+     effective simultaneously. The project maintainers may issue further
+     official versions in other languages or for specific jurisdictions,
+     marked with their scope of application; such a version is effective
+     simultaneously with the general texts within the marked scope.
+     Translations not marked as official are for reference only and do not
+     constitute terms. A user may choose the official text applicable to
+     them; where official texts differ, a user may rely on the text more
+     favorable to the user.

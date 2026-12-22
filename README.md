@@ -5,7 +5,7 @@
 Working name, provisional. This is Draft 0.1, December 2026.  
 Languages: [中文](README.zh.md) | **English**
 
-Everything in this repository is released under the [AI Copyleft Public License 0.1 (draft)](LICENSE) — the [Chinese](LICENSE) and [English](LICENSE.en.md) texts are both official.
+Everything in this repository is released under the [AI Copyleft Public License 0.1 (draft)](LICENSE) — the [Chinese](LICENSE) and [English](LICENSE.en.md) texts are both official and effective simultaneously.
 
 > **Root goal: stop closed models from using public knowledge at no cost.** This is not a ban on closed models, nor on commercial use; it is making "take the public accumulation and close the door" no longer a zero-cost path. Every clause, amendment or proposal is judged first by whether it makes that zero-cost path more expensive.
 

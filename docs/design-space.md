@@ -55,7 +55,7 @@ When changing this: reservation (a) and disclosure (c) can coexist, but do not m
 
 ## Four smaller decisions
 
-- **Language**: the Chinese and English texts of this draft are both official; inconsistencies resolve in favor of the text less restrictive on the user (Section 8.6). For more jurisdictions, localized versions are possible — but state their relation to the official texts and the conflict rule.
+- **Language**: the Chinese and English texts are both official and effective at the same time, and the user may choose (Section 8.6); localized versions for specific jurisdictions can likewise be effective alongside the general texts. For multi-jurisdiction adoption, state each localized version's territory, its relation to the general texts, and how conflicts are resolved.
 - **Modification and name**: others may modify the text (Section 8.2), but modified versions must identify themselves, and the name does not travel with the text (Section 2.4 grants no trademark rights).
 - **Patents**: this draft grants no patent rights (Section 2.4); the contribution guide only asks contributors for a non-assertion undertaking (CONTRIBUTING). Adding a patent-retaliation clause would significantly expand the strength — a route choice.
 - **Good-faith downstream**: whether to protect good-faith recipients (Section 6.6) is a value judgment: protect them and the chain breaks slowly and compliant parties dare to take a license; do not, and deterrence is stronger but one upstream false disclosure zeroes out the whole chain.
