@@ -14,7 +14,7 @@ Ordered by "what blocks us soonest."
 4. **Can a contract exclude fair use?** US courts are divided; needs precedent.
 5. **How to make an EU machine-readable reservation recognized?** (robots.txt? ai.txt? license metadata?)
 6. **Relation to GPL**: incompatibility is a fact; should we provide an "additional terms" mechanism so GPL projects can attach AICPL on top?
-7. **Relation to existing AI licenses**: OpenRAIL, CC BY-NC, Fair Source, Commons Clause — which can coexist, which conflict.
+7. **Relation to existing AI licenses**: OpenRAIL, RAIL, CC BY-NC, Fair Source, Commons Clause, MITNC-1.0 (exclusion), CCAI (derivative-work) — which can coexist, which conflict? (analysis §4.5)
 
 ## II. Scope and thresholds
 

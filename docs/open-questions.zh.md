@@ -14,7 +14,7 @@
 4. **合同能否约定排除合理使用？** 美国存在分歧，需要判例。
 5. **欧盟的机器可读保留**如何做才被认可？（robots.txt？ai.txt？许可文件元数据？）
 6. **与 GPL 的关系**：不兼容是既定事实，但要不要提供"附加条款"让 GPL 项目可以额外挂上 AICPL？
-7. **与现有 AI 许可的关系**：OpenRAIL、CC BY-NC、Fair Source、Commons Clause，哪些可以共存，哪些冲突。
+7. **与现有 AI 许可的关系**：OpenRAIL、RAIL、CC BY-NC、Fair Source、Commons Clause、MITNC-1.0（拒入型）、CCAI（衍生作品型），哪些可以共存，哪些冲突？（analysis §4.5）
 
 ## 二、范围与阈值
 

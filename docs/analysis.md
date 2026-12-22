@@ -198,6 +198,38 @@ Both tracks **address disclosure only and do not decide whether training infring
 
 ---
 
+### 4.5 Existing parallel approaches: exclusion, use-restriction, derivative-work
+
+AICPL is not the first attempt to write the training chain into a license. Three families already exist, each with a different stance and legal pivot; this section benchmarks them without adopting their terms.
+
+| Family | Representative | Core move | Legal pivot | Relation to AICPL |
+|---|---|---|---|---|
+| Exclusion | MITNC-1.0 (MIT + No Claude) | Permissive grant to everyone except a named company, its affiliates and controlled systems | Reservation in grant scope + machine-readable TDM opt-out under EU DSM Art. 4(3); against non-parties it still falls back on the reproduction right | Answers "who may not enter"; does not answer "who locks the door after entering" |
+| Use restriction | RAIL / OpenRAIL, CC BY-NC, Fair Source, Commons Clause | Restrictions by use, field or scenario | Mostly contractual promise; mostly source-available, not OSI | Different from AICPL's conditional reciprocity; field tiering departs from copyleft tradition |
+| Derivative-work copyleft | CCAI (Contextual Copyleft AI, arXiv 2507.12713) | Treats generative models as derivatives of training data, requiring open architecture and training data | Adaptation/derivative-work finding; no precedent yet confirms weights carry expression | A different route from AICPL's landing on reproduction and substantially similar outputs, without adopting the adaptation theory |
+
+**The exclusion sample: MITNC-1.0's structure.** Built on MIT, it grants permissive rights to all but the excluded party; the excluded party is defined in three layers — equity/control, persons acting on its behalf, and controlled crawlers and systems. It reserves all rights against the excluded party, states a machine-readable and contractual TDM opt-out, carries the exclusion downstream, voids any sublicense to the excluded party, and provides automatic termination, 30-day cure and severability. It self-describes as source-available, not an OSI-approved open-source or FSF free-software license, and not legal advice.
+
+**Borrowable parts:**
+
+- Hooking the TDM reservation expressly to EU DSM Directive Art. 4(3), which is more concrete than a generic "no training" clause;
+- A flow-down clause voiding any sublicense to a restricted party and barring downstream knowing transfer to them;
+- An affiliate definition template (control threshold, acting on behalf, controlled systems), filling the affiliate concept AICPL does not yet define;
+- "Merely hosting or publishing the Work publicly does not breach this section," so that publication itself is not treated as breach;
+- The `LicenseRef-` custom identifier and package metadata handling (npm/Cargo/pyproject);
+- A crawler user-agent list as an optional robots/ai.txt companion layer.
+
+**Exclusion's weak points — and the traps AICPL should avoid:**
+
+- A named-entity exclusion collides with anti-discrimination rules (OSD criterion 5), so it can only sit as source-available; outside contractual privity, whether it binds a crawler that never read the terms is doubtful;
+- The US has no corresponding statutory TDM exception to reserve; fair use remains a defense, and contractual exclusion does not bind non-parties;
+- The boundary between control and "customer's own tools" versus "acting for that party" is hard to draw;
+- A protest label can slide into personal attack and tribalism, diluting the legal argument; AICPL's charter states it is not a competitive tool for any company and does not judge motives — keep that distance;
+- Exclusion does not solve feedback of results: after keeping people out, another closed party can still take the fruits and lock them up with no reciprocal requirement — that is where Tier 4 steps in;
+- Layering a named exclusion onto a GPL project, and whether that violates GPL Section 2's bar on additional restrictions, remains unresolved.
+
+**Boundary.** AICPL is reciprocity: accept the obligations and receive a training license, with obligations traveling downstream graded by contribution. A named blacklist is an optional layer the rightsholder may choose; it should not be written into AICPL's core — once the core binds a named company, it falls into anti-discrimination and tribalism. The three families can coexist, and a single project may choose separately for different works; this project does not presume which route will ultimately hold.
+
 ## 5. Technical feasibility: what can be measured, what cannot
 
 | Tool | Question it answers | Status |
@@ -245,3 +277,6 @@ Written down so the next discussion can edit directly:
 - CLEAR Act, S.3813, 119th Congress (introduced 2026-02-10): https://www.govinfo.gov/content/pkg/BILLS-119s3813is/html/BILLS-119s3813is.htm
 - TRAIN Act, H.R.7209, 119th Congress (introduced 2026-01-22): https://www.govinfo.gov/content/pkg/BILLS-119hr7209ih/html/BILLS-119hr7209ih.htm
 - Zhonglun Law Firm, Open-Source Licenses in the Age of Large Models: https://www.zhonglun.com/news/trade/56259.html
+- MITNC-1.0 (MIT + No Claude) exclusion license text and notes: https://github.com/the-shop/mitnc
+- CCAI (Contextual Copyleft AI) license concept, arXiv 2507.12713: https://arxiv.org/pdf/2507.12713v1
+- RAIL (Responsible AI Licenses): https://www.licenses.ai/about

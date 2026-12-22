@@ -198,6 +198,38 @@ GPL 的 0/1 传染成立于一个前提：一个程序通常只包含一个（�
 
 ---
 
+### 4.5 既有平行方案：拒入型、用途限制型、衍生作品型
+
+AICPL 不是第一个把训练链路写进许可的尝试。已有三类路径，立场与法律支点各不相同；本节只做对标，不代表采用其条款。
+
+| 路径类型 | 代表 | 核心动作 | 法律抓手 | 与 AICPL 的关系 |
+|---|---|---|---|---|
+| 拒入型（exclusion） | MITNC-1.0（MIT + No Claude） | 宽松授权所有人，仅定向排除特定公司及其关联方、受控系统 | 授权范围保留 + 欧盟 DSM 第 4(3) 条机器可读 opt-out；对未缔约方仍回到复制权 | 补的是"谁不得进门"，不解决"进门后锁起来" |
+| 用途限制型（use restriction） | RAIL / OpenRAIL、CC BY-NC、Fair Source、Commons Clause | 按用途、领域或场景附加使用限制 | 合同承诺为主；多为 source-available，不入 OSI | 与 AICPL 的条件式互惠不同；用途分档背离 copyleft 传统 |
+| 衍生作品型（derivative-work copyleft） | CCAI（Contextual Copyleft AI，arXiv 2507.12713） | 把生成式模型视为训练数据的衍生作品，要求开放架构与训练数据 | 改编/演绎作品认定；目前无判例确认权重承载表达 | 与 AICPL"落点在复制与实质相似输出、不采改编说"是两条路线 |
+
+**拒入型样本：MITNC-1.0 的结构。** 以 MIT 为底，除被排除方外授予宽松权限；被排除方按股权/控制权、代表行为、受控爬虫与系统三层界定；对被排除方保留一切权利，并写明机器可读与合同式 TDM opt-out；排除条款随附下游，向被排除方的再授权无效；违约自动终止、30 天补正、可分割。它自己声明 source-available，不是 OSI 开源许可或 FSF 自由软件许可，也不构成法律意见。
+
+**可以借的零件：**
+
+- 把 TDM 保留与欧盟 DSM 指令第 4(3) 条明确挂钩，比泛写"禁止训练"更具体；
+- "向受限方的再授权无效、下游不得 knowingly 转交"的随附句；
+- 关联方定义模板（控制权比例、代表行为、受控系统），补 AICPL 目前未界定的关联方；
+- "单纯公开托管不构成违反"，避免把公开本身写成违约；
+- `LicenseRef-` 自定义标识与包元数据（npm/Cargo/pyproject）的落地写法；
+- 爬虫 user-agent 清单作为可选 robots/ai.txt 配套层。
+
+**拒入型的软肋，也是 AICPL 要避开的坑：**
+
+- 定向排除特定主体撞上反歧视规则（OSD 第 5 条），只能落在 source-available；合同相对性之外，对未读条款的爬虫能否对世主张存疑；
+- 美国缺少对应 TDM 法定例外可保留，合理使用仍是抗辩，合同排除对非缔约方无效；
+- 控制关系与"客户自带工具 / 为该方服务"的边界难划；
+- 抗议型标签容易滑向人身攻击与部落主义，稀释法律论证；AICPL 章程明确不做某家公司的竞争工具、不做道德审判，应保持这个距离；
+- 拒入型不解决成果回流：挡人进门之后，其他闭源方拿了成果锁起来，仍无互惠要求——这是 Tier 4 补的位置；
+- 给 GPL 项目叠加定向排除，是否违反 GPL 第 2 条不得附加更严限制，尚未解决。
+
+**边界定位。** AICPL 是互惠型（reciprocity）：接受义务即可获得训练许可，义务沿贡献分级向下游传递。定向黑名单属于权利人可自选的附加层，不应写进 AICPL 主干——主干一旦绑定特定公司，就会落入反歧视与部落主义陷阱。三类路径可以并存，也允许同一项目在不同作品上分别选择；本项目不预设哪一条最终成立。
+
 ## 5. 技术可行性：能测什么，不能测什么
 
 | 手段 | 能回答的问题 | 现状 |
@@ -245,3 +277,6 @@ GPL 的 0/1 传染成立于一个前提：一个程序通常只包含一个（�
 - CLEAR Act, S.3813, 119th Congress (introduced 2026-02-10): https://www.govinfo.gov/content/pkg/BILLS-119s3813is/html/BILLS-119s3813is.htm
 - TRAIN Act, H.R.7209, 119th Congress (introduced 2026-01-22): https://www.govinfo.gov/content/pkg/BILLS-119hr7209ih/html/BILLS-119hr7209ih.htm
 - 中伦律师事务所《大模型时代的开源许可证》：https://www.zhonglun.com/news/trade/56259.html
+- MITNC-1.0（MIT + No Claude）拒入型许可文本与说明：https://github.com/the-shop/mitnc
+- CCAI（Contextual Copyleft AI）许可思路，arXiv 2507.12713：https://arxiv.org/pdf/2507.12713v1
+- RAIL（Responsible AI Licenses）：https://www.licenses.ai/about
