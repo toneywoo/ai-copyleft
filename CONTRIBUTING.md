@@ -24,4 +24,6 @@
 
 Everything in this repository is released under AI Copyleft Public License 0.1 (draft); the license text itself may be copied freely under Section 8.2.
 
-Contributing means agreeing to release your contribution under that license.
+By contributing, you represent and warrant that you have the right to license the contribution, or have obtained the necessary authorization from a rights holder within the scope of its authority, and that the contribution contains no unknown or unauthorized content. You agree to release the contribution under AI Copyleft Public License 0.1 (draft) on a non-exclusive, worldwide, sublicensable basis, and grant a royalty-free patent license necessary to implement the contribution (limited to the technical solution it covers). Substantial changes to the license text or legal positions should carry a `Signed-off-by` (DCO 1.1).
+
+Do not submit content you are not entitled to release under this License. When quoting material under GPL, CC or other existing licenses, state the license and source and confirm that the license permits use under this License.

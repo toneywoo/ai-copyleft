@@ -36,7 +36,7 @@ Ordered by "what blocks us soonest."
 
 18. **Who may amend the license?** Currently "project maintainers"; needs a clearer process.
 19. **Versioning**: released versions remain valid; how are new versions adopted?
-20. **Multilingual effect**: is "Chinese text governs" acceptable; is the English version reference only?
+20. **Language versions and enforceability**: does "Chinese text governs, English for reference only" affect incorporation or valid notice in non-Chinese jurisdictions (see LICENSE 8.6)? Do major markets need counsel-reviewed local versions?
 
 ## V. Disputes not written into the terms
 

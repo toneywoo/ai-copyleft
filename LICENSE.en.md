@@ -6,6 +6,10 @@ This is a discussion draft, not reviewed by counsel, and not legal advice.
 This English text is a translation for reference only; the Chinese text in
 LICENSE governs.
 
+Copyright (c) 2026 toneywoo
+All content in this repository in which the copyright holder holds rights is
+released under version 0.1 (draft) of this License.
+
 [Usage note — not part of the terms]
 Place the full text in the LICENSE file at the project root; add to the head
 of each source file:
@@ -44,8 +48,8 @@ Section 1  Definitions
      this License, and adaptations thereof.
 
 1.2  "Licensor" means the copyright holder of the Work, or a downstream
-     licensor who has obtained authorization under Section 5 and grants you
-     a license.
+     licensor that grants you a license under this License pursuant to
+     Section 4.2(B) and Section 5.2.
 
 1.3  "You" means the natural person, legal person or unincorporated
      organization exercising any right under this License, including its
@@ -102,9 +106,10 @@ Section 2  Scope of grant; training is not licensed
      Section 2.2 and Section 3.
 
 2.2  The reproduction license granted by this License does not include
-     reproduction for training purposes. Unless a license is obtained under
-     Section 3.2, any act of reproducing, adapting or otherwise using the
-     Work for training purposes falls outside the scope of the grant;
+     reproduction for training purposes. Unless a separate written license is
+     obtained under Section 3.1 or a license is obtained under Section 3.2,
+     any act of reproducing, adapting or otherwise using the Work for
+     training purposes falls outside the scope of the grant;
      whether it constitutes infringement is determined by applicable law.
 
 2.3  If you enter into a separate written license under Section 3.1, that
@@ -119,11 +124,22 @@ Section 2  Scope of grant; training is not licensed
      MIT, BSD, Apache, CC or any other license; existing terms and
      conditions remain in force unless the copyright holder or an
      authorized successor chooses to adopt this License within the scope
-     of its authority. Adoption by a multi-contributor work requires the
+     of its authority. Adoption reaches only versions released on or after
+     the date of adoption and their subsequent revisions; it does not reach
+     versions previously released under the old license and does not affect
+     rights already obtained under the old license. Adoption by a
+     multi-contributor work requires the
      necessary consent of the rights holders able to license that work; no
      community, organization or third party may upgrade an existing
      project to this License on its behalf. This License is not
      GPL-compatible.
+
+2.6  Effect of marking. A marking under this License may be made only by a
+     person entitled to release the work under this License, within the
+     scope of its authority. A marking made without authority produces no
+     license effect under this License and grants the marking party no
+     rights; this Section does not affect the rights of the true rightsholder
+     under the prior license or law.
 
 
 --------------------------------------------------------------------
@@ -158,15 +174,18 @@ Section 3  Two paths to training, and disclosure
      provide an inventory instead and explain why the full text cannot be
      provided.
 
-3.5  Records. A licensee under Path B shall keep internal records
-     sufficient to verify the disclosure under Section 3.3 (data
-     inventory, version identifiers, training logs or summaries thereof)
-     for not less than five (5) years from completion of Training, and
-     provide a summary of those records upon a reasonable request by the
-     Licensor.
+3.5  Records. A licensee under Path B, and any distributor of a Training
+     Result under Section 4, shall keep internal records sufficient to
+     verify the disclosure under Section 3.3 and any tier claim under
+     Section 4.5 (data inventory, version identifiers, training logs or
+     summaries thereof) for not less than five (5) years from completion of
+     Training, and provide a summary of those records upon a reasonable
+     request by the Licensor.
 
-3.6  A license obtained by false disclosure, concealment of use, or refusal
-     to provide verifiable records is void and deemed never obtained.
+3.6  A license obtained willfully by false disclosure, concealment of use,
+     or refusal to provide verifiable records is void and deemed never
+     obtained. A disclosure defect caused by negligence that is cured within
+     thirty (30) days after notice is not subject to this Section.
 
 
 --------------------------------------------------------------------
@@ -176,9 +195,10 @@ Section 4  Treatment of Training Results
 4.1  You may use a Training Result produced under Path B internally, but
      may not distribute it in violation of this Section.
 
-4.2  A distributor of a Training Result shall perform the obligations among
-     the following items that apply to the tier determined under Section
-     4.4; item (A) applies at every tier:
+4.2  A distributor of a Training Result (excluding outputs under Section
+     1.6(b)) shall perform the obligations among the following items that
+     apply to the tier determined under Section 4.4; item (A) applies at
+     every tier:
      (A) retain the Work's copyright notice, license notice and source
          attribution, and indicate the Work's location or citation in the
          training data;
@@ -193,9 +213,9 @@ Section 4  Treatment of Training Results
      teaching or news reporting is not Training and is not subject to this
      Section.
 
-4.4  Contagion tiers. The tier determines only how far the obligations in
-     Section 4.2 travel downstream; it does not alter the scope of rights
-     granted to anyone under this License. Recipients of a Training Result
+4.4  Contagion tiers. The tier determines the scope of the obligations in
+     Section 4.2 and how far they travel downstream; it does not alter the
+     scope of rights granted to anyone under this License. Recipients of a Training Result
      at any tier obtain the same baseline rights under this License. The
      tier is determined by the Work's contribution to the Training Result:
      Tier 1 (Trace): the Work serves only as an evaluation set, retrieval
@@ -223,8 +243,13 @@ Section 4  Treatment of Training Results
      The distributor shall state the tier relied on and the reasons in its
      disclosure. Where the tier is disputed and the distributor cannot
      prove a lower tier with records under Section 3.5, the higher tier
-     applies. Specific ratios and metrics for each tier shall be
-     determined in later versions (Section 8.3).
+     applies. Where one Training Result absorbs several Works of different
+     tiers, the highest tier applies to distribution of the whole; if the
+     distributor can reasonably separate parts (such as separate adapters,
+     separate modules or separable weights) and states the boundaries and
+     basis in the records under Section 3.5, the corresponding tier may
+     apply to each such part. Specific ratios and metrics for each tier
+     shall be determined in later versions (Section 8.3).
 
 4.5  A Training Result produced by fine-tuning, adapters, distillation,
      synthetic data, or retraining on data generated by another model, or
@@ -233,7 +258,16 @@ Section 4  Treatment of Training Results
      distributor for the purposes of Section 4, and its tier may not be
      lower than the tier of the source Training Result. For the purposes of
      this Section, the carrier used for "absorption" or "passing on" does
-     not affect attribution of the obligation.
+     not affect attribution of the obligation. A party claiming that its
+     Training Result is at a lower tier than the source Training Result
+     shall provide verifiable technical grounds; failing to do so without
+     good cause, the source tier applies.
+
+4.6  Where a Training Result generates outputs substantially similar to the
+     Work, those outputs fall outside the license granted by this License;
+     a distributor of such outputs shall retain the Work's source
+     attribution. Section 4.2(B)(C)(D) does not apply to the outputs
+     themselves; the Licensor may still assert rights under copyright law.
 
 
 --------------------------------------------------------------------
@@ -245,7 +279,10 @@ Section 5  Passing terms downstream
      (b) include the full text of this License, or a stably retrievable
          copy of it;
      (c) not impose restrictions that conflict with this License or are
-         stricter.
+         stricter;
+     (d) where the Work is substantially modified, mark the changes and the
+         date of modification at the modified places or in a change list,
+         so that the adaptation can be distinguished from the original.
 
 5.2  When you distribute a Training Result and Section 4.4 requires this
      Section to apply, you shall ensure that recipients remain bound by
@@ -262,7 +299,9 @@ Section 6  Termination and remedies
 --------------------------------------------------------------------
 
 6.1  If you violate any provision of this License, all licenses granted to
-     you terminate automatically upon the violation, without notice.
+     you terminate automatically upon the violation, without notice. The
+     Licensor may notify you after termination; notice does not affect the
+     termination taking effect from the date of violation.
 
 6.2  For a first violation that is not willful, the license is reinstated
      upon cure and proof of cure within thirty (30) days after notice;
@@ -276,6 +315,10 @@ Section 6  Termination and remedies
 6.4  Termination does not affect the Licensor's right to claim liability
      for violations that have already occurred.
 
+6.5  A license you lawfully obtained under this License is not affected by
+     an upstream party's violation of this License, provided that you
+     yourself have not violated this License.
+
 
 --------------------------------------------------------------------
 Section 7  No warranty; limitation of liability
@@ -288,6 +331,13 @@ Section 7  No warranty; limitation of liability
 7.2  To the maximum extent permitted by law, the Licensor is not liable for
      any direct, indirect, special, incidental or consequential damages
      arising from use of the Work.
+
+7.3  The text of this License and the project's charter, analysis, open
+     questions and other documents are for discussion only and do not
+     constitute legal advice or compliance guidance. Anyone adopting this
+     License or relying on those documents should obtain independent legal
+     advice; the project maintainers, contributors and drafter are not
+     liable for consequences of adoption or reliance.
 
 
 --------------------------------------------------------------------
@@ -303,11 +353,14 @@ Section 8  Draft status, versions and miscellaneous
 8.3  Matters left open for later versions include: ratios and metrics for
      each contagion tier (Section 4.4); periods for disclosure and records;
      whether consideration must be disclosed; whether the training data
-     itself must be open; dispute resolution and jurisdiction; effect of
-     multilingual versions.
+     itself must be open; dispute resolution and jurisdiction.
 
 8.4  Amendments are made by the project maintainers through a public
      discussion process; released versions remain valid.
 
 8.5  If any provision is held invalid or unenforceable, the validity of the
      remaining provisions is unaffected.
+
+8.6  The Chinese text of this License governs. Translations into other
+     languages are for reference only and do not constitute terms; in case
+     of inconsistency, the Chinese text governs.

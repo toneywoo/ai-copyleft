@@ -32,6 +32,8 @@ That is what we inherit, not GPL's clauses.
 
 **This license is not GPL-compatible and does not try to be.** GPL attaches its condition to "distributing copies"; we attach the condition to "reproduction," and expressly carve "reproduction for training purposes" out of the grant. Different cut, same logic: **rights are reserved by default; a license only draws a boundary; beyond the boundary is infringement, and no one needs to sign anything.**
 
+Incompatibility does not forbid rights holders of existing projects from choosing for themselves. A project's copyright holder may, without retroactive effect, decide to attach this License to subsequent versions (see open question 6); the project neither offers a compatibility path proactively nor decides for rights holders.
+
 For the same reason it will not be an OSI-approved open-source license. We accept that and do not argue it away.
 
 **This License does not apply retroactively.** It binds only works released and marked under it. Works previously released under GPL, MIT, BSD, Apache, CC or any other license do not change terms because this License exists; unless the copyright holder or an authorized successor chooses to adopt it within the scope of its authority, the old license continues to govern. A multi-contributor project adopting this License needs the necessary consent of the rights holders; no community or third party may upgrade an existing project wholesale. The claim that "AI Copyleft pulls all old GPL/MIT code in" is a misreading. Paths for existing works to move to this License are in [analysis.md §4.2](analysis.md).
