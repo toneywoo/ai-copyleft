@@ -36,7 +36,7 @@
 | [`docs/charter.zh.md`](docs/charter.zh.md) | **项目总纲**：为什么发起、继承什么、根本矛盾、长期目标、责任链、自动化与 RSI、非目标、我们承认的边界、宣言 |
 | [`LICENSE`](LICENSE) | **AI Copyleft Public License 0.1 草案**（中文，为准） |
 | [`LICENSE.en.md`](LICENSE.en.md) | 同上，英文参考译本（不具约束力） |
-| [`docs/analysis.zh.md`](docs/analysis.zh.md) | **法律与工程分析**：条件/承诺、为什么走复制权、传染四跳、三法域现状、美国入口、技术可行性、草案软肋 |
+| [`docs/analysis.zh.md`](docs/analysis.zh.md) | **法律与工程分析**：条件/承诺、为什么走复制权、传染四跳、三法域现状、美国入口、存量作品转向路径、技术可行性、草案软肋 |
 | [`docs/open-questions.zh.md`](docs/open-questions.zh.md) | **未决问题清单**（27 条），留给律师、维护者、工程师 |
 | [`CONTRIBUTING.zh.md`](CONTRIBUTING.zh.md) | 如何参与 |
 

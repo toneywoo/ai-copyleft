@@ -35,7 +35,7 @@ The drafter is not a lawyer, only common sense. The value of this text is in pos
 |---|---|
 | [`docs/charter.md`](docs/charter.md) | **Charter**: why we start, what we inherit, the core contradiction, long-term goals, the attribution chain, automation and RSI, non-goals, boundaries we admit, manifesto |
 | [`LICENSE.en.md`](LICENSE.en.md) | **AI Copyleft Public License 0.1 draft** (English translation for reference; the [Chinese text](LICENSE) governs) |
-| [`docs/analysis.md`](docs/analysis.md) | **Legal and engineering analysis**: condition vs. covenant, why reproduction, the four hops of contagion, three jurisdictions, the US opening, technical feasibility, weaknesses |
+| [`docs/analysis.md`](docs/analysis.md) | **Legal and engineering analysis**: condition vs. covenant, why reproduction, the four hops of contagion, three jurisdictions, the US opening, paths for existing works to move over, technical feasibility, weaknesses |
 | [`docs/open-questions.md`](docs/open-questions.md) | **Open questions** (27 items) for lawyers, maintainers and engineers |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | How to take part |
 

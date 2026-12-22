@@ -141,6 +141,37 @@ The gap "can a model/machine be a legal subject that learns knowledge" does not 
 
 ---
 
+### 4.2 Paths for existing GPL/MIT works to move to AICPL
+
+**Principle first: a license change can only be initiated by the rightsholder who has authority to dispose.** A license draws the boundary of the grant the copyright holder offers; AICPL does not automatically cover any pre-existing work, and no community, downstream user or third party may re-license an existing work on its behalf. The paths below are ordered from most concentrated disposal authority to least, with feasibility falling in step.
+
+**Path A: born under AICPL (cleanest).** Code, docs, data or models written from scratch are released under AICPL directly; no license change to an existing work is involved. A single-author project is decided by its author; an organization-held project by the organization.
+
+**Path B: existing work with a single rightsholder, relicensed or dual-licensed.** Where copyright sits with one natural person or one company (including after a CLA copyright assignment), the holder may release later versions under AICPL, or run AICPL alongside another license as a dual track. Two cautions: first, already-published copies under the old license remain under it; relicensing generally takes effect only prospectively unless the rights text expressly covers existing stock. Second, a "GPLv2 or later" designation gives contractual room to move to a future GPL version only; it does not mean the author automatically accepts any new license — moving to AICPL still requires the holder's own express choice.
+
+**Path C: multi-contributor project, per-person consent or an existing CLA/assignment.** Where code retains copyright with many contributors, AICPL cannot be imposed collectively by maintainers or the community; each contributor must consent, or the project must already have a CLA or copyright-assignment clause that lets one entity hold relicensing authority. The practical snag is unreachable contributors and untraceable history: portions without consent stay under the original license, or must be replaced by a clean rewrite. A GPLv2-only project with a huge, dispersed contributor base has no route to a collective AICPL upgrade under current conditions.
+
+**Path D: combination and dependency boundaries — no cross-license contagion.** AICPL is not GPL-compatible (see Charter §2); combining an AICPL work with a GPL work for distribution creates a license conflict. That is an engineering cost to assess when choosing AICPL, not AICPL "polluting" GPL code. Whether separate processes or network-interface invocation and aggregation count as one work is a separate copyright judgment the draft does not preset; once existing GPL code is adapted, the derivative portion remains bound by the original GPL, and vice versa.
+
+**Path E: keep the traditional license, attach an AI-use condition only (open).** For a GPL project, leave traditional distribution terms untouched and add a reservation or condition solely on "reproduction for training purposes" — whether this holds inside the GPL framework, whether it counts as an additional term permitted under GPL Section 7, and whether it conflicts with the four GPL freedoms, are unresolved; see open-questions #6. A second route that does not alter the license text is the EU-style machine-readable reservation: opt out of the TDM exception via ai.txt, robots, license metadata or a data-reservation declaration. It affects reproduction under the statutory exception only; it does not change the software license itself.
+
+**Negative list (what cannot be done):**
+
+- AICPL text itself, or any community or third party, cannot sweep existing GPL/MIT/BSD/Apache/CC works in automatically;
+- Consent cannot be presumed from "publicly readable," nor completed by fork, mirror or silent crawl;
+- Historical commits without relicensing consent cannot be merged into an AICPL project and declared bound by AICPL.
+
+| Work situation | Who decides | Feasibility | Note |
+|---|---|---|---|
+| New work | Author / organization | Adopt directly, cleanest | No existing-stock change |
+| Old work, single rightsholder | Rightsholder | Re-license or dual-license | Published old versions are not retroactively changed |
+| Multi-contributor, CLA/assignment in place | Entity holding relicensing right | Executable | CLA text must cover AI use |
+| Multi-contributor, no CLA | Per-person consent or rewrite | Hard | Unreachable contributors' portion cannot be covered |
+| GPLv2-only, massive project | All rightsholders | No collective upgrade today | Community has no power to change it |
+| Published historical copies | Original license | Remains in force | Only later versions may switch |
+
+---
+
 ## 5. Technical feasibility: what can be measured, what cannot
 
 | Tool | Question it answers | Status |
@@ -169,7 +200,7 @@ Written down so the next discussion can edit directly:
 
 - **Section 2.2** can be bypassed in fair-use jurisdictions; in the US its force may be only contract law.
 - **Section 4.4 tiers have blank boundaries, and "contribution" has no agreed metric.** Without tiers, a model mixing incompatible licenses cannot be released by anyone — not copyleft but prohibition; with tiers but no measurement, tiers are self-reported. Boundaries and metrics must be answered before 1.0.
-- **Section 4.2** leans on "the model is a derivative work" or on contractual promise; the former has no precedent, the latter binds only signatories.
+- **LICENSE Section 4.2** leans on "the model is a derivative work" or on contractual promise; the former has no precedent, the latter binds only signatories.
 - **Section 3.3 disclosure** can only be inventory-level, not item-by-item.
 - **Section 4.5** distillation clause has no verified enforcement.
 - **Conflict with the OSI definition** (a license must allow any field of use); this license does not seek OSI approval and does not call itself open source.
