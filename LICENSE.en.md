@@ -132,9 +132,9 @@ Section 2  Scope of grant; training is not licensed
      stated in the marking governs; if none is stated, the date the marking
      first became accessible governs. Adoption by a
      multi-contributor work requires the
-     necessary consent of the rights holders able to license that work; no
-     community, organization or third party may upgrade an existing
-     project to this License on its behalf. This License is not
+     necessary consent of the rights holders able to license that work;
+     whether an existing project adopts this License is for the rights
+     holders able to license that work to decide. This License is not
      GPL-compatible.
 
 2.6  Effect of marking. A marking under this License may be made only by a
