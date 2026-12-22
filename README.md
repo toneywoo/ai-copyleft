@@ -7,6 +7,8 @@ Languages: [中文](README.zh.md) | **English**
 
 Everything in this repository is released under the [AI Copyleft Public License 0.1 (draft)](LICENSE) — the Chinese text governs; the [English translation](LICENSE.en.md) is for reference only.
 
+> **Root goal: stop closed models from using public knowledge at no cost.** This is not a ban on closed models, nor on commercial use; it is making "take the public accumulation and close the door" no longer a zero-cost path. Every clause, amendment or proposal is judged first by whether it makes that zero-cost path more expensive.
+
 ---
 
 ## In one sentence
