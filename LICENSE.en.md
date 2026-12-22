@@ -104,14 +104,26 @@ Section 2  Scope of grant; training is not licensed
 2.2  The reproduction license granted by this License does not include
      reproduction for training purposes. Unless a license is obtained under
      Section 3.2, any act of reproducing, adapting or otherwise using the
-     Work for training purposes falls outside the scope of the grant and
-     constitutes infringement of the Licensor's copyright.
+     Work for training purposes falls outside the scope of the grant;
+     whether it constitutes infringement is determined by applicable law.
 
 2.3  If you enter into a separate written license under Section 3.1, that
      license governs; otherwise this License accepts no other modification
      or supplement.
 
 2.4  This License grants no trademark, trade name or patent rights.
+
+2.5  No retroactive effect; adoption. This License binds only the Work
+     released and marked under this License (Section 1.1). It does not
+     automatically apply to or amend works previously released under GPL,
+     MIT, BSD, Apache, CC or any other license; existing terms and
+     conditions remain in force unless the copyright holder or an
+     authorized successor chooses to adopt this License within the scope
+     of its authority. Adoption by a multi-contributor work requires the
+     necessary consent of the rights holders able to license that work; no
+     community, organization or third party may upgrade an existing
+     project to this License on its behalf. This License is not
+     GPL-compatible.
 
 
 --------------------------------------------------------------------

@@ -5,7 +5,7 @@
 Working name, provisional. This is Draft 0.1, December 2026.  
 Languages: [中文](README.zh.md) | **English**
 
-Everything in this repository is released under the [AI Copyleft Public License 0.1 (draft)](LICENSE.en.md).
+Everything in this repository is released under the [AI Copyleft Public License 0.1 (draft)](LICENSE) — the Chinese text governs; the [English translation](LICENSE.en.md) is for reference only.
 
 ---
 
@@ -94,6 +94,8 @@ Tier 4 also works in reverse: a model author may release its own newly trained w
 
 Open an issue. Dissent first, especially dissent with case law, data or engineering detail. Not welcome: taking sides, personal attacks, treating the project as a litigation tool. See [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
+In draft 0.1 there is no enforcement body and this is not a litigation vehicle; who enforces (if anyone) is left open (open-questions #13).
+
 ---
 
 ## License of this repository
@@ -103,5 +105,7 @@ Everything here — this README and every document under `docs/` — is released
 That means: you may read, quote and distribute it; **if you want to train on it, it likewise falls outside Section 2** and you must go through Section 3. Documents included.
 
 The license text itself may be copied freely under Section 8.2, so anyone can adopt it.
+
+**No retroactive effect.** AICPL binds only works released and marked under it. Existing works released under GPL, MIT, BSD, Apache, CC or any other license are not automatically amended or pulled into AICPL; adopting it requires the necessary consent of the rights holders (LICENSE 2.5).
 
 This project does not seek OSI approval and does not call itself an open-source license.
