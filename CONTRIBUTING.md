@@ -1,27 +1,27 @@
-# 参与
+# Contributing
 
-## 欢迎什么
+## What is welcome
 
-- **带材料的反对意见**：判例、法条、论文、工程数据。越具体越好。
-- **对草案文本的直接修改**：措辞、漏洞、绕过方式。
-- **来自一线的事实**：你在训练管道里见过什么、数据许可证实际怎么被处理、采购合同怎么写。
-- **翻译与校对**：中英文版本现已齐备，仍需双语法律术语校对。English: [`CONTRIBUTING.en.md`](CONTRIBUTING.en.md).
+- **Objections with material**: cases, statutes, papers, engineering data. The more concrete the better.
+- **Direct edits to the draft**: wording, holes, bypass routes.
+- **Front-line facts**: what you have seen in training pipelines, how data licenses are actually handled, how procurement contracts are written.
+- **Translation and proofreading**: Chinese and English versions now exist; bilingual legal terminology still needs review. 中文: [`CONTRIBUTING.zh.md`](CONTRIBUTING.zh.md).
 
-## 不接受什么
+## What is not
 
-- 站队和人身攻击。
-- 把项目当诉讼工具或某家公司的竞争手段。
-- "用 AI 就是偷"这类简化判断——我们讨论结构，不审判动机。
+- Taking sides and personal attacks.
+- Treating the project as a litigation tool or a weapon for any company.
+- Reductive judgments like "using AI is theft" — we discuss structure, not motives.
 
-## 提交流程
+## Workflow
 
-1. 开 issue，说明问题、影响、你能提供什么材料。
-2. 有争议的先讨论，不急着改文本。
-3. 改文本要附"为什么"和"改了会怎样"。
-4. 版本号：0.x 为草案，1.0 需要至少一个法域的权利基础 + 一次真实争议。
+1. Open an issue: the problem, its impact, what material you can provide.
+2. Discuss disputed points first; do not rush to edit the text.
+3. Text changes must state "why" and "what changes as a result."
+4. Versioning: 0.x is draft; 1.0 requires a confirmed rights basis in at least one jurisdiction plus one real dispute.
 
-## 本仓库的许可
+## License of this repository
 
-本仓库全部内容依 AI Copyleft Public License 0.1（草案）发布，协议文本本身依第 8.2 条可自由复制。
+Everything in this repository is released under AI Copyleft Public License 0.1 (draft); the license text itself may be copied freely under Section 8.2.
 
-提交贡献即表示同意以该许可发布你的贡献。
+Contributing means agreeing to release your contribution under that license.

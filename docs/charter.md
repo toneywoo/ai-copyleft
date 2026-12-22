@@ -1,178 +1,178 @@
-# AI Copyleft 项目总纲
+# AI Copyleft Charter
 
-[中文](charter.md) | [English](charter.en.md)
+[中文](charter.zh.md) | **English**
 
-工作名称，暂定。讨论稿（Draft 0.1），2026 年 12 月。
+Working name, provisional. Draft 0.1, December 2026.
 
-本文说明思想根源、现实矛盾、价值立场与目标，不写成条款。条款见 [`../LICENSE`](../LICENSE)；法律与工程约束见 [`analysis.md`](analysis.md)；未决问题见 [`open-questions.md`](open-questions.md)。
-
----
-
-## 一、为什么值得发起
-
-先看一条已经跑通的链路。
-
-一个开源协议的实现、一篇解释内存模型的博客、几万个被采纳的回答、成吨的提交记录和讨论、教科书里的定义、论文里的证明。这些东西被抓取、清洗、分词、喂进模型，最后压缩成一批浮点数。这批浮点数被打包成 API，按 token 计费。
-
-这条链路上，GPL 的杠杆点是失效的。GPL 的机制建立在**分发副本**上：你分发衍生作品，就要交出对应的源代码，并且不能加更严的限制。这个机制运行了三十多年，效果真实存在。而新链路里没有副本的分发，也没有源代码的交付；吸收发生在训练时，交付发生在推理时，两头都不是 GPL 熟悉的动作。
-
-所以问题不是“GPL 管不管”，而是：**一个建立在分发上的制度，遇到一种不靠分发完成的吸收，精神要落在哪里。**
-
-这件事不会自己解决。没有哪家公司有动机主动记账；没有哪场诉讼会自动给出一个可复用的结构；开源社区本身也没有统一的代表去谈判。谁先把问题立住，谁就先定义了后面十年讨论的语言。
+This document sets out the intellectual roots, the practical contradiction, the value position and the goals. It is not the license text. For terms see [`../LICENSE`](../LICENSE) (Chinese governs; [English translation](../LICENSE.en.md)); for legal and engineering constraints see [`analysis.md`](analysis.md); for open questions see [`open-questions.md`](open-questions.md).
 
 ---
 
-## 二、继承什么，不继承什么
+## 1. Why it is worth starting
 
-copyleft 从来不是“免费”。它承认著作权，然后用著作权强制一件事：**自由不能在中途被截断**。
+Look at a chain that already runs.
 
-你可以用、可以改、可以卖，但交出去的东西要保持同样的开放，不能变成别人的牢笼，再向笼子里的人收费。一句话：**你可以拿走，但你不能把它变成别人的牢笼。**
+An implementation of an open-source protocol, a blog post explaining a memory model, tens of thousands of accepted answers, tons of commit logs and issue threads, definitions in textbooks, proofs in papers. All of it is crawled, cleaned, tokenized, fed into a model, and compressed into a batch of floating-point numbers. The batch is packaged as an API and billed per token.
 
-我们继承的是这条，不是 GPL 的条文。
+On this chain GPL's leverage point fails. GPL works through **distribution of copies**: if you distribute a derivative work you must hand over the corresponding source code and may not add stricter restrictions. That mechanism has run for thirty years and has real effects. But the new chain involves no distribution of copies and no delivery of source code; absorption happens at training time, delivery happens at inference time — neither end is an act GPL knows how to grab.
 
-**这份许可不与 GPL 兼容，也不打算兼容。** GPL 的条件挂在“分发副本”上；我们把条件挂在“复制”上，并明确把“为训练目的的复制”从授权范围里划出去。切法不同，逻辑同源：**权利默认保留，许可只是划边界；边界之外就是侵权，不需要任何人签字。**
+So the question is not "does GPL cover it," but: **when an institution built on distribution meets absorption that is not distribution, where does its spirit land?**
 
-也正因如此，它不会是 OSI 意义上的开源许可。这一点我们接受，不辩解。
-
----
-
-## 三、根本矛盾在哪
-
-**可见性不对称。** 代码在 GitHub 上，谁都能逐行看；权重里有什么，谁也说不清；模型能背出 GPL 代码，却说不清从哪来、占多少。一边全透明，一边全黑箱。
-
-**成本被外部化。** 获取公共知识的边际成本接近零，但它的生产成本是真实的，来自几代人的业余时间、学术经费、低薪维护。这笔成本从未进入模型公司的成本表，省下来的部分变成了毛利。
-
-**反向收费。** 最尖锐的一层：写这些代码、这些文档、这些答案的人，现在要为读取自己写过的东西按月付费，并且拿不到任何回馈。这不是比喻，是账单。
-
-**门槛挪了位置。** 模型能力的门槛在算力和数据规模，不在知识本身。公共知识被一次性资本化，之后以租金形式长期收取，而知识的原产者被永久地排除在租金分配之外。
-
-**规则真空与话语通胀。** 开源社区那套规范（署名、衍生、回馈）在模型面前没有执行机制；同时，“开放权重”被广泛用作开放性的证明，让“开放”这个词在商业语境里持续贬值。
-
-矛盾不是“AI 太强”。是**吸收这件事没有留下记录，也没有人因此承担任何东西**。我们管它叫“无主账本”。
+This will not resolve itself. No company has an incentive to keep the books; no lawsuit will hand down a reusable structure; the open-source community has no single representative to negotiate. Whoever poses the question first defines the vocabulary of the next decade.
 
 ---
 
-## 四、希望形成的长期状态
+## 2. What we inherit, and what we do not
 
-不是“让企业交出成果”——这是误解。目标是让这笔交易重新记账。
+Copyleft was never "free of charge." It recognizes copyright and then uses copyright to enforce one thing: **freedom may not be cut off midway.**
 
-- **事前可预期**：一家公司在决定数据来源和发布方式时，能预判“我用了公共积累，就会有某种义务”。它不需要知道义务的精确形状，只需要知道这个数额不为零。
-- **事后可追问**：当模型表现出对某类公共知识的系统性依赖时，社会有能力把问题提出来并得到一个回答，而不是一句“训练数据不公开”。
-- **责任可归属**：享受红利的一方与承担对价的一方在结构上挂钩，而不是靠自愿捐赠和公关。
-- **公共池子可持续**：写文档的人、做标注的人、维护开源项目的人，在这条链上不至于被抹掉。
-- **话语归位**：“用了公开数据”不再自动等于“我没欠谁”；“开放权重”不再自动等于“开放”。
+You may use it, modify it, sell it — but what you hand on must remain equally open; it may not become someone else's cage and then charge the people inside. In one sentence: **you may take it, but you may not turn it into someone else's cage.**
 
-一条底线：**copyleft 从来不禁止商用。** 不拦商业使用公共知识，拦的是“用完就切断”这个动作。前者是自由，后者是抽取。
+That is what we inherit, not GPL's clauses.
+
+**This license is not GPL-compatible and does not try to be.** GPL attaches its condition to "distributing copies"; we attach the condition to "reproduction," and expressly carve "reproduction for training purposes" out of the grant. Different cut, same logic: **rights are reserved by default; a license only draws a boundary; beyond the boundary is infringement, and no one needs to sign anything.**
+
+For the same reason it will not be an OSI-approved open-source license. We accept that and do not argue it away.
 
 ---
 
-## 五、责任链：不看模型，看谁在行为
+## 3. Where the core contradiction lies
 
-模型不承担行为，它只是工具和成果的载体。法律上要还原的不是“模型学了什么”，而是：
+**Asymmetry of visibility.** Code sits on GitHub for anyone to read line by line; what is inside the weights nobody can say; a model can recite GPL code yet cannot say where it came from or how much is there. One side fully transparent, the other fully black-boxed.
+
+**Externalized costs.** The marginal cost of acquiring public knowledge is near zero, but its production cost is real — generations of unpaid time, research funding, low-paid maintenance. That cost never enters the model company's cost structure; the savings become gross margin.
+
+**Reverse billing.** The sharpest layer: the people who wrote this code, this documentation, these answers now pay monthly to read what they themselves wrote, and receive nothing back. Not a metaphor — an invoice.
+
+**The threshold moved.** Model capability is gated by compute and data scale, not by knowledge itself. Public knowledge is capitalized once, then rented out indefinitely, while its originators are permanently excluded from the rent.
+
+**Regulatory vacuum and inflated vocabulary.** The open-source norms (attribution, derivatives, giving back) have no enforcement against models; meanwhile "open weights" is widely used as proof of openness, inflating the word "open" until it means little in commercial speech.
+
+The contradiction is not "AI is too strong." It is that **absorption leaves no record and no one bears anything because of it**. We call it the "ledger with no owner."
+
+---
+
+## 4. The long-term state we want
+
+Not "make companies hand over their results" — that is a misunderstanding. The goal is to put the transaction back on the books.
+
+- **Predictable ex ante**: a company choosing data sources and release strategy can foresee that "if I use public accumulation, some obligation follows." It need not know the exact shape, only that the number is not zero.
+- **Questionable ex post**: when a model shows systematic dependence on a body of public knowledge, society can pose the question and get an answer, not "the training data is confidential."
+- **Attributable responsibility**: those who capture the benefit and those who bear the cost are structurally linked, not connected by voluntary donations and PR.
+- **A sustainable commons**: the people who write documentation, label data and maintain open-source projects are not erased from this chain.
+- **Terms restored**: "trained on public data" no longer automatically means "I owe no one"; "open weights" no longer automatically means "open."
+
+One bottom line: **copyleft never forbids commercial use.** We do not block commercial use of public knowledge; we block the act of "use it up and cut the connection." The former is freedom; the latter is extraction.
+
+---
+
+## 5. Chain of attribution: don't look at the model, look at who acted
+
+A model does not act; it is a tool and a carrier of results. What law must reconstruct is not "what the model learned" but:
 
 ```
-权利人享有著作权 → 为特定利用方式设定授权条件
+rightsholder holds copyright → sets license conditions for specific uses
         ↓
-人或组织决定获取、复制、加工并用于训练
+a person or organization decides to obtain, reproduce, process and train
         ↓
-人或组织实施、控制、发布和利用成果
+a person or organization operates, controls, releases and exploits results
         ↓
-是否越权，落在这些主体身上
+whether the scope was exceeded falls on those subjects
 ```
 
-这条链不依赖“AI 不可能学习”这个前提。假如 AI 有朝一日成为法律主体，逻辑上它当然可以学习；但模型被谁拥有、谁控制、谁部署、谁受益，仍会把答案拉回人身上（见第八节）。
+This chain does not rest on "AI cannot learn." If AI someday became a legal subject, it could logically learn; but who owns, controls, deploys and benefits from the model still pulls the answer back to people (see Section 8).
 
-所以“模型学到了”这句话，在法律上要拆成五个问题：谁复制了作品；谁加工了表达；谁决定把它纳入训练；谁发布权重或服务；谁从后续利用中取得利益。
+So "the model learned" decomposes into five questions: who reproduced the work; who processed the expression; who decided to include it in training; who released the weights or service; who derived benefit from later use.
 
-“学习之后运用是否侵权”因此不再悬空。不问 AI 有没有学习，只问三件事：背后的人拿到了什么授权；实际实施了什么受版权控制的行为；后续输出或成果是否落在授权条件、法定例外或侵权范围之内。
+"Does using what it learned infringe" stops hanging in the air. We do not ask whether AI learned; we ask three things: what authorization the people behind it obtained; what copyright-controlled act was actually performed; whether outputs or results fall within the license conditions, statutory exceptions, or infringement.
 
-**三处必须同时修正，否则这条链会被打回：**
+**Three corrections must be made together, or the chain will fail:**
 
-1. 落点是**越权**，不是违约。写成违约，救济就从侵权掉到违约——没有禁令、算不出赔偿、要自己证明损失。
-2. **归责链不等于责任链。** 它回答“告谁”，不回答“告不告得赢”。告不告得赢挂在两件事上：训练那次复制是否落在合理使用或 TDM 例外里；权重或输出能否被指认为复制或演绎（输出可以，权重目前不行）。
-3. **“模型只是工具”是现行法的状态，不是本质判断。** 公司也是拟制的，主体资格历来是立法选择。
+1. The landing point is **exceeding scope**, not breach of contract. Written as a covenant, remedies drop from infringement to contract — no injunction, no statutory damages, and you must prove loss.
+2. **A chain of attribution is not a chain of liability.** It answers "whom to sue," not "will we win." Winning depends on two things: whether the training reproduction falls within fair use or a TDM exception; whether weights or outputs can be identified as reproduction or adaptation (outputs can; weights currently cannot).
+3. **"The model is only a tool" describes current law, not an essence.** Corporations are legal fictions too; subjecthood has always been a legislative choice.
 
-**美国方向的一个可能入口：条款差异本身。** 旧的开源许可从未包含训练限制，而依 AICPL 发布的知识载体在条款上就是不同的载体。这一差别能否在美国法上把权利链立住（超出许可范围的复制、明知故犯的赔偿加重、许可市场对合理使用第四要素的影响）值得继续论证，见 [`analysis.md`](analysis.md) §4.1。目前这是论证方向，不是结论。
+**A possible opening in US law: the terms themselves as a distinguishing fact.** Earlier open-source licenses never contained a training restriction; a knowledge carrier published under AICPL is a different carrier in its terms. Whether that difference can support the rights chain in US law (reproduction beyond scope, willful damages, and a licensing market under fair use factor four) deserves further argument — see [`analysis.md`](analysis.md) §4.1. This is a line of argument, not a conclusion.
 
-**我们要的是可能，不是必胜。** 这条链不需要任何一场官司赢下来才算成立；它只需要让“用了公共积累”这件事，在谈判、采购、期权定价和诉讼风险评估里变成一个非零的成本。威慑来自概率，不来自确定性——GPL 也是这么跑的。
-
----
-
-## 六、自动化、RSI 与归责
-
-如果一套系统按预设目标自己抓取、清洗、合成数据、微调、蒸馏、发布并收费，整个循环里没有任何人逐步点“批准”——这不产生一块无主的责任区。
-
-**自动化只是把人的决定固化成了系统流程。** 法律上要问的仍然是：谁设计并启动了这套循环；谁控制预算、算力和发布开关；谁选择了训练目标、数据策略和上线标准；谁从产出里取得利益；谁有权限让它停下。答案落到模型所有者或运营者、部署者、组织，以及具体实施抓取与训练的人员所属主体上。
-
-所以“它自己干的”不是一条切断责任的线。更准确的说法是：**你设计、启动、控制并受益于这套自动利用机制，就不能用“无人值守”否认行为归属于你。** 协议第 1.3 条按这个写：由你部署、启动或控制的自动化系统所实施的行为，视为你的行为，不因未经逐次人工批准而改变归属。
-
-**但归属不等于责任成立。** 是不是侵权，仍要逐项看实际行为：是否未经许可复制了受保护表达；是否超出授权条件；是否落入合理使用、文本数据挖掘等法定例外；输出是否逐字复现或实质相似；是否构成改编、衍生或信息网络传播；抓取是否同时违反合同、平台规则或技术访问规则；行为发生在哪个法域。
-
-**留给以后的一个真问题**：如果系统真的越出了人的设计目标，人无法预见、也无法关停，当事人可能主张“缺乏具体控制”。这也不是免责金牌——还要看谁制造了风险、谁保留了关停权、谁从中获利、有没有安全边界与监督义务。这条边界目前没有判决，本协议不假装解决它（见 [`open-questions.md`](open-questions.md) 第 25 条）。
-
-一句话：**RSI 不制造无主区。** 无人批准不等于无人负责，只是把“谁批准”换成了“谁设计、谁控制、谁受益”。
+**We want possibility, not certainty.** The chain need not win any lawsuit to hold; it only needs "using public accumulation" to become a non-zero cost in negotiation, procurement, option pricing and litigation risk. Deterrence comes from probability, not certainty — that is how GPL has lived too.
 
 ---
 
-## 七、关于“学习知识”这个抗辩
+## 6. Automation, RSI and attribution
 
-预判最常见的抗辩会是：“模型只是学习了知识，学习不侵权。”
+If a system, given preset goals, crawls data, parses and cleans it, synthesizes training data, runs fine-tuning and distillation, releases models, weights or services, and collects revenue — with no human clicking "approve" at any step — this does not create a responsibility-free zone.
 
-**学习本身不是权利，也不是抗辩。** 它只在很窄的例外里出现：中国《著作权法》第二十四条第(一)项写的是“为**个人**学习、研究或者欣赏”——主体是自然人、私域、非商业。一项由公司发起、面向全量语料的工业化训练，不在这句话的射程内，连门票都没有。
+**Automation merely hardens human decisions into a running process.** The questions remain: who designed and started the loop; who controls budget, compute and the release switch; who chose the training objective, data strategy and launch criteria; who benefits from the output; who has the power to stop it. The answers fall on model owners or operators, deployers, organizations, and the entities employing the people who actually ran the crawl and training.
 
-**我们不判断模型能不能“学习”。** 这个判断不属于本项目，也没有必要：法律上承担行为的人是开发者，义务加在“你”（自然人、法人或非法人组织）身上，不加在模型身上。所以无论“学习”这个说法能不能成立，本协议下的行为主体都只有一个。
+So "it did it itself" is not a line that cuts responsibility. More precisely: **if you design, start, control and benefit from this automated exploitation mechanism, you cannot deny attribution by pointing to unattended operation.** Section 1.3 of the license says exactly this: acts performed by an automated system you deploy, start or control are deemed your acts, and the absence of step-by-step human approval does not change attribution.
 
-**思想/表达二分保护的是“你学到了思想不构成侵权”，不保护“你在学思想的过程中复制了表达还不侵权”。** 而训练必然制作副本。“权重就是改编作品”同样不成立：改编要求结果中能识别出原表达，权重里没有；而且那会让每个模型都成为几百万部作品的改编，混着互不相容的许可，谁都发不出去。所以我们的落点始终是复制与输出，不是“知识被学走”。
+**But attribution is not liability.** Whether infringement exists still depends on actual acts and applicable law: whether a protected expression was reproduced without permission; whether the scope of the license was exceeded; whether fair use or TDM exceptions apply; whether outputs reproduce or are substantially similar; whether adaptation, derivative work or communication to the public is made out; whether crawling also breaches contract, platform rules or technical access rules; in which jurisdiction the act occurred.
 
-详见 [`analysis.md`](analysis.md) §2.1。这一条是我们的立场，不是已定判决；美国判决里出现过“像人阅读”的类比，我们把它当靶子，不把它当规则。
+**A real question left for later**: if a system truly exceeds its design goals and cannot be foreseen or shut down, the party may argue "lack of specific control." That is not an automatic shield either — who created the risk, who kept the kill switch, who profited, whether safety boundaries and oversight duties existed all matter. There is no judgment on this line yet, and the license does not pretend to settle it (see [`open-questions.md`](open-questions.md) #25).
 
----
-
-## 八、边界声明：不讨论 AI 的主体性
-
-“AI 能否学习”“AI 有无法律人格”是另一场争论，牵涉 AI 治理与伦理，目前没有共识，也不是一份许可能回答的问题。**本项目不对 AI 是否具有主体性、意识或权利作任何判断，也不希望被任何一方当作论据。**
-
-本协议处理的只有合同双方：自然人、法人或非法人组织。它不确立、不否认、不暗示 AI 的法律地位。条款中的“训练”是对一个技术过程的描述，不以任何关于模型心智的假设为前提（见 `LICENSE` 第 1.5 条）。
-
-任何把本项目解读为“支持 AI 人格”或“反对 AI 人格”的说法，都与本项目的立场无关。
-
-这一条也意味着：项目拒绝用“机器不能学习”去论证任何事。那是一个立场，不是一份许可需要的东西。许可需要的只是一个归属：谁在复制、谁在分发、谁在收费。
-
-**这里要分清逻辑与归属。** 逻辑上，如果 AI 能够成为法律主体，它当然可以成为“学习者”，这没有矛盾；本项目不否认、也不去否认这个可能。我们按住这个话题，原因不在逻辑，而在现实：模型被人拥有、被人控制、被人部署、收益归人。所以“它能不能学”与“谁为这次使用负责”是两个问题，后者的答案不依赖前者。即便将来立法赋予模型某种主体资格，所有权与控制关系也不会因此消失——谁控制、谁受益、谁负责，这一追问依然成立。
-
-**边界再往后退一步：这个问题最终会滑向伦理与治理审查，而那不是本项目要裁决的事。** 我们可以指出 gap 在哪里、它卡住了哪条法律链、哪些条款因此必须以归属而非心智为前提；但“AI 应否获得主体地位”不在这里表决，也不该由一份许可证替它下结论。**我们只负责发现，不负责讨论。** 发现了，就写清楚它在哪里、为什么会影响权利链，然后把问题留在它该去的地方。
+In one sentence: **RSI does not create an ownerless zone.** No human approval does not mean no one is responsible; it only shifts "who approved" to "who designed, who controlled, who benefited."
 
 ---
 
-## 九、非目标
+## 7. On the "learning knowledge" defense
 
-- 不做反 AI 项目。不追求压低模型能力。
-- 不做某家公司的竞争工具。不接受把规则写成可以定向打击对手的闸门。
-- 不宣称现行法律已经支持我们，也不宣称已经否定。项目不是诉讼的前置程序。
-- 不锁定技术路线或法律路径：不预设必须开放权重、必须披露数据原文、必须走某种许可。
-- 不追求一次性的大一统方案。接受多条路线并存，接受它们被比较、被推翻、被重新组合。
-- 不做道德审判。“用 AI 就是偷”这种判断会把讨论变成站队，站队解决不了记账问题。
-- 不假装代表整个开源社区。项目只代表愿意在这份立场上签字的那部分人。
+The most likely defense: "the model merely learned knowledge; learning is not infringement."
 
----
+**Learning is neither a right nor a defense.** It appears only in a narrow exception: China's Copyright Law Art. 24(1) reads "for **personal** study, research or appreciation" — a natural person, private, non-commercial. An industrial training run initiated by a company over a full corpus is outside that sentence; it does not even get a ticket.
 
-## 十、我们现在承认的边界
+**We do not decide whether a model can "learn."** That question belongs to another project and is unnecessary here: the actor in law is the developer, and obligations attach to "you" (natural person, legal person or unincorporated organization), not to the model. Whatever one makes of "learning," the license has one subject of obligation.
 
-诚实是这份草案的一部分。以下每一条都可能被推翻：
+**The idea/expression dichotomy protects "you learned the idea without infringing"; it does not protect "you reproduced the expression while learning the idea."** And training necessarily makes copies. "Weights are adaptation" fails too: adaptation requires recognizable original expression in the result, which weights do not contain; and if weights were adaptations, every model would be an adaptation of millions of works under mutually incompatible licenses, and no one could release anything. Our landing point is reproduction and output, not "knowledge being taken."
 
-- **效力取决于辖区。** 美国目前大概率把“合法来源 + 生成式训练”认作合理使用；若如此，我们“默认不许可训练”的保留就没有落点，只剩合同法那一层。欧盟的机器可读权利保留是真正的抓手。中国的司法实践把披露变成了举证责任。同一份文本，三地效力不同。
-- **“证明没用过”不可能。** 只能偶尔证明“用过”。检测手段应当用作威慑与抽查，不能当主要执行手段。
-- **蒸馏断链。** 模型 A 生成数据训模型 B，来源在生成处消失。目前的条款只能靠宽定义与“不得降级”咬住它，执行力尚未验证。
-- **没有判例确认“模型是衍生作品”。** 第 4 条（成果回传）走的是合同承诺这条腿，不是版权控制这条腿。
-- **训练数据无法逐个披露。** 只能清单化、区间化。
-- **“贡献”没有公认测法。** 传染分级只有定性边界，数值与判定指标留空。
-- **“完全失控”的自动化没有答案。** 系统越出设计目标、无法预见也无法关停时如何归责，现行法没有专门规则。
-- **未经律师审查。** 这是 0.1 版草案，不是法律意见。
+See [`analysis.md`](analysis.md) §2.1. This is our position, not a holding; US decisions have used the "reading like a human" analogy — we treat it as a target, not a rule.
 
 ---
 
-## 十一、状态与路线
+## 8. Boundary statement: we take no position on AI personhood
 
-- **0.1（现在）**：草案许可 + 总纲 + 分析 + 未决问题。可读、可引用、可批评，不可依赖。
-- **下一轮**：把 [`open-questions.md`](open-questions.md) 里的问题逐条拆开，拉律师、开源维护者、模型工程师三方讨论。
-- **向 1.0 的门槛**：至少一个法域的权利基础被确认；一份能进采购清单的文本；一次真实的争议。
+Whether AI can "learn," whether it has legal personhood, is a separate debate involving governance and ethics, with no consensus and not a question a license can answer. **This project takes no position on whether AI has subjectivity, consciousness or rights, and does not wish to be used as an argument by any side.**
+
+The license deals only with contracting parties: natural persons, legal persons or unincorporated organizations. It neither establishes, denies nor implies the legal status of AI. "Training" in the text describes a technical process and assumes nothing about model minds (see Section 1.5).
+
+Any reading of this project as "pro-AI personhood" or "anti-AI personhood" is irrelevant to its position.
+
+This also means: the project refuses to argue anything from "machines cannot learn." That is a stance; a license does not need it. A license needs only attribution: who copies, who distributes, who charges.
+
+**Keep logic and attribution apart.** Logically, if AI can be a legal subject, it can of course be a "learner" — there is no contradiction, and this project neither denies nor needs to deny that possibility. We set the topic aside not because of logic but because of present reality: the model is owned, controlled and deployed by people, and the revenue goes to people. So "can it learn" and "who answers for this use" are two questions, and the answer to the second does not depend on the first. Even if a legislature someday confers some form of personhood on a model, ownership and control do not disappear — who controls, who benefits, who answers still stands.
+
+**One step further back: this question eventually slides into ethical and governance review, which is not for this project to adjudicate.** We may point out where the gap is, which link in the legal chain it blocks, and why terms must rest on attribution rather than on minds; but whether AI should receive subject status is not voted on here, and no license should decide it. **We discover; we do not adjudicate.** Having found it, we state where it is and why it affects the chain of rights, then leave it where it belongs.
+
+---
+
+## 9. Non-goals
+
+- Not an anti-AI project. We do not seek to depress model capability.
+- Not a competitive tool for any company. We reject rules designed as gates to strike a specific rival.
+- We do not claim current law already supports us, nor that it rejects us. The project is not a pre-litigation step.
+- We do not lock in a technical or legal path: no presumption that weights must be open, that raw data must be disclosed, or that a particular license form must be used.
+- We do not seek a one-shot grand solution. Multiple paths may coexist, be compared, refuted and recombined.
+- We do not moralize. "Using AI is theft" turns discussion into team-picking, and team-picking does not keep books.
+- We do not pretend to speak for the whole open-source community. The project speaks only for those willing to sign this position.
+
+---
+
+## 10. Boundaries we admit
+
+Honesty is part of this draft. Every item below may be overturned:
+
+- **Effect depends on jurisdiction.** In the US, training on lawfully acquired data is currently likely fair use; if so, our "no training license" reservation has nothing to stand on, leaving contract. The EU machine-readable reservation is the real lever. Chinese judicial practice turns disclosure into a burden of proof. One text, three effects.
+- **Proving "not used" is impossible.** We can occasionally prove "used." Detection serves deterrence and audit, not as the main enforcement tool.
+- **Distillation breaks the chain.** Model A generates data to train model B; provenance disappears at generation. Current clauses bite only through broad definitions and the no-downgrade rule; enforceability is untested.
+- **No precedent says a model is a derivative work.** Section 4 (release of results) walks on the contract leg, not the copyright-control leg.
+- **Training data cannot be disclosed item by item.** Only as inventories and ranges.
+- **"Contribution" has no agreed metric.** The contagion tiers have qualitative boundaries only; numbers and metrics are blank.
+- **"Fully out of control" automation has no answer.** Attribution when a system exceeds design goals and cannot be stopped has no specific rule.
+- **No lawyer review.** This is a 0.1 draft, not legal advice.
+
+---
+
+## 11. Status and roadmap
+
+- **0.1 (now)**: draft license + charter + analysis + open questions. Readable, citable, criticizable, not reliance-worthy.
+- **Next**: break down [`open-questions.md`](open-questions.md) item by item with lawyers, open-source maintainers and ML engineers.
+- **Gate to 1.0**: the rights basis confirmed in at least one jurisdiction; a text that can enter procurement; one real dispute.

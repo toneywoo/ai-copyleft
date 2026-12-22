@@ -1,106 +1,105 @@
 # AI Copyleft
 
-**把 copyleft 的精神带进模型时代。**
+**Bringing the spirit of copyleft into the age of models.**
 
-工作名称，暂定。当前为讨论稿（Draft 0.1），2026 年 12 月。  
-语言：[中文](README.md) | [English](README.en.md)
+Working name, provisional. This is Draft 0.1, December 2026.  
+Languages: [中文](README.zh.md) | **English**
 
-本仓库全部内容依 [AI Copyleft Public License 0.1（草案）](LICENSE) 发布。
-
----
-
-## 一句话
-
-传统 copyleft 处理的是“代码被拿走、改掉、闭源、再卖回来”。现在多了一条新链路：**公开的代码、文档、社区经验与人类知识被大规模读取、压缩进模型，最后变成闭源权重、商业能力和收费服务。**
-
-这条链上，输入端是公共的，输出端是私有的，中间没有账。
-
-本项目要做的，就是让这条链上重新出现一本账。
+Everything in this repository is released under the [AI Copyleft Public License 0.1 (draft)](LICENSE.en.md).
 
 ---
 
-## 这是什么
+## In one sentence
 
-不是一份“反 AI 许可证”，不是某家公司用来排挤对手的闸门，也不是一套已经成熟的方案。
+Traditional copyleft dealt with "code gets taken, modified, closed, and sold back." A new chain has appeared: **public code, documentation, community knowledge and human learning are read at scale, compressed into models, and turned into closed weights, commercial capabilities and paid services.**
 
-它是一个**立问题**的项目：把“公共积累被吸收，却无人记账”这件事，写成一个可被讨论、可被采用、可被起诉的许可条件，然后等它被现实修正。
+On this chain, the input end is public, the output end is private, and nothing in between keeps a ledger.
 
-起草者不是律师，只有常识。这份文本的价值在于把问题立住、把空白标出来，法律精度留给愿意接手的律师、维护者与工程师。
+This project exists to put a ledger back on that chain.
 
 ---
 
-## 文档地图
+## What this is
 
-| 文件 | 内容 |
+It is not an "anti-AI license," not a gate for one company to shut out rivals, and not a finished scheme.
+
+It is a project that **poses a question**: it turns "public accumulation gets absorbed and nobody keeps account" into a license condition that can be discussed, adopted and litigated — then waits for reality to revise it.
+
+The drafter is not a lawyer, only common sense. The value of this text is in posing the question and marking the blanks; legal precision is left to the lawyers, maintainers and engineers willing to take it on.
+
+---
+
+## Document map
+
+| File | Contents |
 |---|---|
-| [`docs/charter.md`](docs/charter.md) | **项目总纲**：为什么发起、继承什么、根本矛盾、长期目标、责任链、自动化与 RSI、非目标、我们承认的边界、宣言 |
-| [`LICENSE`](LICENSE) | **AI Copyleft Public License 0.1 草案**（中文，为准） |
-| [`LICENSE.en.md`](LICENSE.en.md) | 同上，英文参考译本（不具约束力） |
-| [`docs/analysis.md`](docs/analysis.md) | **法律与工程分析**：条件/承诺、为什么走复制权、传染四跳、三法域现状、美国入口、技术可行性、草案软肋 |
-| [`docs/open-questions.md`](docs/open-questions.md) | **未决问题清单**（27 条），留给律师、维护者、工程师 |
-| [`CONTRIBUTING.md`](CONTRIBUTING.md) | 如何参与 |
+| [`docs/charter.md`](docs/charter.md) | **Charter**: why we start, what we inherit, the core contradiction, long-term goals, the attribution chain, automation and RSI, non-goals, boundaries we admit, manifesto |
+| [`LICENSE.en.md`](LICENSE.en.md) | **AI Copyleft Public License 0.1 draft** (English translation for reference; the [Chinese text](LICENSE) governs) |
+| [`docs/analysis.md`](docs/analysis.md) | **Legal and engineering analysis**: condition vs. covenant, why reproduction, the four hops of contagion, three jurisdictions, the US opening, technical feasibility, weaknesses |
+| [`docs/open-questions.md`](docs/open-questions.md) | **Open questions** (27 items) for lawyers, maintainers and engineers |
+| [`CONTRIBUTING.md`](CONTRIBUTING.md) | How to take part |
 
-English: [README.en.md](README.en.md) · [charter.en.md](docs/charter.en.md) · [analysis.en.md](docs/analysis.en.md) · [open-questions.en.md](docs/open-questions.en.md)
+Chinese: [README.zh.md](README.zh.md) · [charter.zh.md](docs/charter.zh.md) · [analysis.zh.md](docs/analysis.zh.md) · [open-questions.zh.md](docs/open-questions.zh.md)
 
 ---
 
-## AICPL 0.1 主张什么
+## What AICPL 0.1 says
 
-1. **默认不许可训练。** 本协议授予复制、改编、分发的许可，但“为训练目的而进行的复制”在授权范围之外。
-2. **两条路。** 要么与许可人另行签书面许可；要么履行本协议的义务（披露 + 成果回传 + 传递），自动获得训练许可。
-3. **义务三条腿。** 披露用了什么、哪个版本、什么比例区间、用在哪个阶段；分发训练成果时以同样条款开放并提供对应材料；下游接收者继续受同一约束。
-4. **传染按贡献分级，不按权利分档。** 按本作品对训练成果的贡献分四级，贡献越深、义务传得越远；所有人拿到的权利只有一档。
+1. **No license for training by default.** The license grants copying, adaptation and distribution, but "reproduction for the purpose of training" falls outside the grant.
+2. **Two paths.** Either sign a separate written license with the licensor, or comply with the license's obligations (disclosure + release of results + passing terms downstream) and thereby obtain a training license automatically.
+3. **Three legs of obligation.** Disclose what was used, which version, what share range, at which stage; when distributing the training result, release it under the same terms and provide corresponding materials; downstream recipients stay bound by the same terms.
+4. **Contagion is graded by contribution, not by tiers of rights.** Four tiers scale how far the obligation travels; every recipient receives the same set of rights.
 
-| 级别 | 何时落入（定性） | 下游义务 |
+| Tier | When it applies (qualitative) | Downstream obligations |
 |---|---|---|
-| 一级 痕迹 | 只做评测、检索/索引语料，或去重后极低占比 | 披露 + 保留来源；不传染 |
-| 二级 成分 | 实质进入训练数据，未达显著贡献 | + 同条款授权下游 + 公开成果 + 传递；不交对应材料 |
-| 三级 实质 | 对特定能力或总体表现构成显著贡献 | + 提供对应材料或获取途径 |
-| 四级 主导 | 主要能力来源，或权重/输出实质复现本作品 | 同三级；蒸馏或再训练不得降级 |
+| 1 Trace | Evaluation set, retrieval/index corpus, or negligible share after deduplication | Disclosure + attribution; no contagion |
+| 2 Component | Substantially in the training data, not yet significant | + same terms to downstream + public release + pass-through; no corresponding materials |
+| 3 Substantial | Significant contribution to specific capability or overall performance | + corresponding materials or access to them |
+| 4 Dominant | Primary source of capability, or weights/outputs substantially reproduce the work | Same as tier 3; distillation or retraining may not lower the tier |
 
-5. **违反即出局。** 许可自动终止，回到著作权法上的侵权责任，不需要另行通知。
-
----
-
-## 宣言
-
-> 公共知识不是无主之地。
-> 它是几代人写下来、留下来、攒下来的东西，每一条都有人付过时间。
->
-> 你可以用它。你可以靠它赚钱。copyleft 从不反对这两件事。
->
-> 但你不能把它整段吸收进去，关上门，再向写下它的人收费，然后认为这不需要解释。
->
-> 我们不是在要求一个新的禁令。我们是在追问一笔旧账：这些知识的来处，在被大规模利用之后，还留在账上吗。
->
-> 我们不预设答案的形状——不预设它是许可证、合同、立法，还是一种工程惯例。我们只坚持一点：这个问题必须被回答。
->
-> 传统 copyleft 说过一句话：你可以拿走，但你不能把它变成别人的牢笼。
->
-> 在 AI 时代，这句话还没有找到它对应的句子。
->
-> 这个项目就是来找那句话的。
+5. **Breach means out.** The license terminates automatically; the relationship reverts to copyright infringement, without notice.
 
 ---
 
-## 状态与路线
+## Manifesto
 
-- **0.1（现在）**：草案许可 + 总纲 + 分析 + 未决问题。可读、可引用、可批评，不可依赖。
-- **下一轮**：把 [`docs/open-questions.md`](docs/open-questions.md) 里的问题逐条拆开，拉律师、开源维护者、模型工程师三方讨论。
-- **向 1.0 的门槛**：至少一个法域的权利基础被确认；一份能进采购清单的文本；一次真实的争议。
-
-## 如何参与
-
-开 issue。反对意见优先，尤其是带判例、带数据、带工程细节的反对意见。不受欢迎的：站队、人身攻击、把项目当诉讼工具。详见 [`CONTRIBUTING.md`](CONTRIBUTING.md)。
+> Public knowledge is not ownerless land.
+> It is what generations wrote down, kept and accumulated, and someone paid time for every piece of it.
+>
+> You may use it. You may make money from it. Copyleft has never opposed either.
+>
+> But you may not absorb it whole, close the door, and then charge the people who wrote it — and call that needing no explanation.
+>
+> We are not demanding a new prohibition. We are asking about an old debt: after these works were used at scale, is their origin still on the books?
+>
+> We do not prescribe the shape of the answer — not a license, a contract, a statute, or an engineering convention. We insist on one thing: the question must be answered.
+>
+> Traditional copyleft said: you may take it, but you may not turn it into someone else's cage.
+>
+> In the age of AI, that sentence has not yet found its counterpart.
+>
+> This project is here to find it.
 
 ---
 
-## 本仓库的许可
+## Status and roadmap
 
-本仓库全部内容——包括这份 README 和 `docs/` 下的每一份文档——依 **AI Copyleft Public License 0.1（草案）** 发布。
+- **0.1 (now)**: draft license + charter + analysis + open questions. Readable, citable, criticizable, not reliance-worthy.
+- **Next**: break down [`docs/open-questions.md`](docs/open-questions.md) item by item with lawyers, open-source maintainers and ML engineers.
+- **Gate to 1.0**: the rights basis confirmed in at least one jurisdiction; a text that can enter procurement; one real dispute.
 
-也就是说：你可以读、可以引用、可以分发；**但你要拿它去训练，同样落在第 2 条之外**，要走第 3 条。文档也不例外。
+## How to participate
 
-协议文本本身依第 8.2 条可自由复制，不受本协议约束，便于任何人采用。
+Open an issue. Dissent first, especially dissent with case law, data or engineering detail. Not welcome: taking sides, personal attacks, treating the project as a litigation tool. See [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
-本项目不寻求 OSI 认证，也不自称开源许可。
+---
+
+## License of this repository
+
+Everything here — this README and every document under `docs/` — is released under **AI Copyleft Public License 0.1 (draft)**.
+
+That means: you may read, quote and distribute it; **if you want to train on it, it likewise falls outside Section 2** and you must go through Section 3. Documents included.
+
+The license text itself may be copied freely under Section 8.2, so anyone can adopt it.
+
+This project does not seek OSI approval and does not call itself an open-source license.

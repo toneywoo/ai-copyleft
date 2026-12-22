@@ -1,53 +1,53 @@
-# 未决问题
+# Open Questions
 
-这份清单是项目存在的理由之一。**0.1 版不对以下任何一条给出答案。** 它们留给律师、开源维护者、模型工程师和其他参与者一起讨论。
+This list is one of the reasons the project exists. **Draft 0.1 answers none of the following.** They are left to lawyers, open-source maintainers, ML engineers and other participants.
 
-按"不解决就会卡住"的顺序排。
-
----
-
-## 一、法律结构
-
-1. **训练到底要不要许可？** 三法域结论不同。是否需要按辖区提供不同版本？还是保持一份文本、在不同辖区自然产生不同效力？
-2. **"条件"还是"承诺"？** 草案选了条件 + 自动终止。这一条一旦写错，全部救济降级。需要律师逐条复核。
-3. **模型是不是衍生作品？** 决定了第 4 条是版权控制还是纯合同承诺。
-4. **合同能否约定排除合理使用？** 美国存在分歧，需要判例。
-5. **欧盟的机器可读保留**如何做才被认可？（robots.txt？ai.txt？许可文件元数据？）
-6. **与 GPL 的关系**：不兼容是既定事实，但要不要提供"附加条款"让 GPL 项目可以额外挂上 AICPL？
-7. **与现有 AI 许可的关系**：OpenRAIL、CC BY-NC、Fair Source、Commons Clause，哪些可以共存，哪些冲突。
-
-## 二、范围与阈值
-
-8. **占比阈值与分级边界。** 第 4.4 条已改成四级传染（痕迹/成分/实质/主导），但各级分界线仍留空。定多少？按 token、按参数、按梯度贡献？怎么测？
-9. **"训练"的边界。** 检索增强（RAG）算不算？评测集算不算？小规模微调算不算？研究用途算不算？
-10. **API 算不算分发。** 草案把网络提供也视为分发（第 1.7 条）。是否要求把 API 服务也算作训练成果的分发？
-11. **蒸馏。** 第 4.5 条咬得住吗？用模型输出再训练，来源在"生成"一步消失。这是最硬的漏洞。
-12. **后训练数据**（SFT、RLHF、合成数据）要不要单独披露？它比预训练数据小得多，信息量却更大。
-
-## 三、执行与制度
-
-13. **谁来执行？** 单个作者没有诉讼能力。需要集体组织、基金会、还是像 GPL 那样的合规组织？
-14. **披露给谁看？** 公开注册表？许可人？监管机构？
-15. **怎么进采购？** 企业采购条款、审计权、供应商承诺——这是目前最少人讨论、最可能真起作用的一条。
-16. **罚则**：违约金、禁令、还是公开点名。草案目前只有"自动终止"。
-17. **域名与命名**：AI Copyleft / AICPL 是否可用，是否冲突。
-
-## 四、治理
-
-18. **谁有权修改这份协议？** 目前是"项目维护者"，需要更明确的程序。
-19. **版本化**：已发布版本继续有效，新版本如何被采用？
-20. **多语言效力**：中文为准是否可接受；英文版是否只是参考。
-
-## 五、未被写进条款的争议
-
-21. **"使用"能否成为独立的受控行为？** 训练是"用"，但版权只列了复制、发行、改编、表演。要让"使用"本身受控，只能走立法（欧盟的 TDM 例外即是一例），不能靠起草。若不能，所有约束只能经复制/改编落地。
-22. **权重是否构成改编作品？** 若构成，混合许可的模型是否变得不可分发（每个模型都是百万部作品的改编）？若不构成，"训练成果回传"是否只剩合同承诺一条腿？
-23. **"学习"类比能否被主体要件否定？** 中国《著作权法》第二十四条第(一)项的"个人"是否仅限自然人、私域、非商业（公司发起的训练是否自始不在射程内）？美国判决中"像人阅读"的类比如何应对？
-24. **思想/表达二分如何适用到权重？** 模型"学到的规律"不受保护，但"训练中复制了表达"受保护——两者在举证上如何切分？谁承担证明"被学走的只是思想"的责任？
-25. **完全自主、越出设计目标的系统行为如何归责？** "无法预见、无法关停"能否切断行为归属？责任落在设计者、部署者、运营者还是都不落？谁承担制造风险与监督义务——这需要立法/判例，协议只能预先约定"由你部署或控制的系统行为视为你的行为"，处理不了真正脱离控制的极端情形。
-26. **传染级别如何测量、由谁举证？** 第 4.4 条按"贡献程度"分四级，但 token 占比、去重后份额、能力归因、输出相似度各测各的，没有公认指标；级别由分发者自报、争议时不能证明较低则按较高处理——这个倒置在实践中是否可操作？蒸馏"不得降级"如何验证？
-27. **"条款差异"在美国法上够不够？** AICPL 明确保留训练权，与 MIT/GPL/CC 的旧许可形成区分事实。它能否支撑"超出许可范围"的侵权认定、§504(c) 的故意加重、以及合理使用第四要素的许可市场论证？"市场是权利人自己造出来的"这一反驳如何回应？需要怎样的证据（真实许可交易、行业采用、通知方式）才能让法院不把它当纸面声明？
+Ordered by "what blocks us soonest."
 
 ---
 
-提出新问题的格式：一句话问题 + 为什么卡住 + 谁能回答。开 issue 即可。
+## I. Legal structure
+
+1. **Does training require a license at all?** Three jurisdictions differ. Should there be a different version per jurisdiction, or one text whose effect varies naturally by jurisdiction?
+2. **Condition or covenant?** The draft chose condition + automatic termination. Get this wrong once and all remedies downgrade. Needs item-by-item review by counsel.
+3. **Is a model a derivative work?** Decides whether Section 4 is copyright control or purely contractual promise.
+4. **Can a contract exclude fair use?** US courts are divided; needs precedent.
+5. **How to make an EU machine-readable reservation recognized?** (robots.txt? ai.txt? license metadata?)
+6. **Relation to GPL**: incompatibility is a fact; should we provide an "additional terms" mechanism so GPL projects can attach AICPL on top?
+7. **Relation to existing AI licenses**: OpenRAIL, CC BY-NC, Fair Source, Commons Clause — which can coexist, which conflict.
+
+## II. Scope and thresholds
+
+8. **Share thresholds and tier boundaries.** Section 4.4 now has four contagion tiers (trace/component/substantial/dominant), but boundaries are blank. What numbers? By token, by parameters, by gradient contribution? How measured?
+9. **Boundary of "training."** Does RAG count? Evaluation sets? Small fine-tuning runs? Research use?
+10. **Does an API count as distribution?** The draft treats network provision as distribution (Section 1.7). Should an API service count as distribution of a Training Result?
+11. **Distillation.** Does Section 4.5 bite? Retraining on model outputs makes provenance vanish at "generation." This is the hardest hole.
+12. **Post-training data** (SFT, RLHF, synthetic data): disclose separately? Much smaller than pre-training data, but far more informative.
+
+## III. Enforcement and institutions
+
+13. **Who enforces?** Single authors cannot litigate. Collective organization, foundation, or a GPL-style compliance body?
+14. **Who sees the disclosure?** Public registry? Licensor? Regulator?
+15. **How to get into procurement?** Enterprise procurement terms, audit rights, supplier commitments — least discussed and most likely to matter.
+16. **Penalties**: liquidated damages, injunction, or public naming. The draft only has automatic termination.
+17. **Domain and name**: AI Copyleft / AICPL availability and conflicts.
+
+## IV. Governance
+
+18. **Who may amend the license?** Currently "project maintainers"; needs a clearer process.
+19. **Versioning**: released versions remain valid; how are new versions adopted?
+20. **Multilingual effect**: is "Chinese text governs" acceptable; is the English version reference only?
+
+## V. Disputes not written into the terms
+
+21. **Can "use" become an independent controlled act?** Training is "use," but copyright lists reproduction, distribution, adaptation, performance. Making "use" itself controlled requires legislation (the EU TDM exception is an example), not drafting. If not, every constraint must land through reproduction/adaptation.
+22. **Are weights adaptations?** If yes, are models with mixed licenses undistributable (every model an adaptation of millions of works)? If no, does "release the Training Result" reduce to contractual promise only?
+23. **Can the subject element defeat the "learning" analogy?** Does "personal" in PRC Copyright Law Art. 24(1) mean natural person, private, non-commercial only (is company-initiated training outside its scope from the start)? How to answer the "reading like a human" analogy in US decisions?
+24. **How does the idea/expression dichotomy apply to weights?** The "learned regularities" are unprotected, but "expression copied during training" is protected — how to divide them evidentially? Who bears the burden of proving "only ideas were learned"?
+25. **How to attribute acts of fully autonomous systems that exceed design goals?** Can "unforeseeable and unstoppable" break attribution? Does liability fall on designers, deployers, operators, or nobody? Who bears risk-creation and oversight duties — needs legislation/precedent; the license can pre-agree that "acts of systems you deploy or control are your acts," but cannot handle true loss of control.
+26. **How are contagion tiers measured and proven?** Section 4.4 grades by "contribution" across four tiers, but token share, dedup share, capability attribution and output similarity each measure something else; no agreed metric. Distributor self-reports; if disputed and no proof of a lower tier, the higher tier applies — is that reverse burden workable? How to verify "distillation may not downgrade"?
+27. **Are "different terms" enough in US law?** AICPL expressly reserves training rights, distinguishing it from old MIT/GPL/CC licenses. Can that support "beyond scope" infringement, §504(c) willfulness, and the licensing-market argument under fair use factor four? How to answer "the market is self-created"? What evidence (real license deals, industry adoption, notice methods) keeps a court from treating it as a paper statement?
+
+---
+
+New questions: one-sentence question + why it blocks + who can answer. Open an issue.

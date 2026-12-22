@@ -1,174 +1,174 @@
-# 分析与边界
+# Analysis and Boundaries
 
-本文整理 2026 年 12 月发起讨论时的法律与工程判断。**不是法律意见。** 所有法律信息来自公开裁判与文件，日期截至 2026 年 12 月；每一条都可能被推翻，欢迎带判例来打。
-
----
-
-## 1. 先把"披露"拆开
-
-同一个词里混了四件事，混着谈就会一直谈不清：
-
-1. **训练前后交一份清单**——用了哪些来源、什么版本、什么许可、什么比例。
-2. **事后证明"我确实用过"**——在模型里找到你这段文本的痕迹。
-3. **事后证明"我没用"**——这是企业一定会要的一条。
-4. **训练产物（后训练数据、合成数据、蒸馏数据）也披露**。
-
-第 1 件是工程纪律问题。第 2、3 件是统计问题，且**不对称**：能偶尔证明"用过"，基本不可能证明"没用过"。第 4 件立刻撞上隐私与第三方合同，而且存在一个目前堵不住的技术漏洞（见 §5）。
+This document collects the legal and engineering judgments from the December 2026 launch discussion. **It is not legal advice.** All legal information comes from public decisions and documents as of December 2026; every item may be overturned — bring case law.
 
 ---
 
-## 2. 法律支点：条件、承诺、财产权
+## 1. First, split "disclosure" apart
 
-GPL 有效，不是因为文本写得好，而是因为它的条件挂在一个**专有权控制的行为**上：分发副本。你不接受许可，分发就是侵权。不需要签字、不需要合同相对方、可以对全世界主张，可申请禁令——这叫"条件"（condition），是财产权的作用方式。
+One word mixes four things; mixed together they never get discussed clearly:
 
-"你承诺不用于训练"则是另一回事：它是"承诺"（covenant），违约救济，要证明损失，算不出钱，只约束签字的人。
+1. **A list filed before or after training** — which sources, which version, which license, what share.
+2. **Proving ex post "I did use it"** — finding traces of your text inside a model.
+3. **Proving ex post "I did not use it"** — companies will certainly demand this one.
+4. **Disclosing training products too** (post-training data, synthetic data, distilled data).
 
-**关键更正**：训练是"用途"，但训练必然伴随**复制**（抓取落盘、去重、分词、训练时的批处理）。所以正确的写法不是限制"使用"，而是把限制翻译进复制权：
-
-> 许可复制，但许可的复制不包括用于训练目的的复制。
-
-写成这样，它就落在专有权上，是条件。**唯一能击穿它的不是法理，是例外条款**：如果某法域把"为训练而复制"认定为合理使用或 TDM 豁免，这份复制根本不需要许可，条件没有上场机会。
-
-- 中国著作权法：许可范围之外的使用属于侵权，而非违约。走复制权这条路在中国法上是通的。
-- 写作要求：写成"许可范围之外未获授权"并配**自动终止**；一旦写成"你承诺不用于训练"，立刻退化成 covenant，救济降级。
-
-### 2.1 为什么走复制权，而不是改编权
-
-结论先说：**"学习知识"不能作为抗辩；但"权重就是改编作品"也不成立。** 两条都不成立时，唯一站得住的落点是复制权。
-
-**主体。** 法律上承担行为的人只能是自然人、法人或非法人组织；机器不承担行为，行为归属于开发者。所以"机器不能学习"推不出"所以这是改编"，它推出的是"所以这是**公司**做的一件事"。协议把义务加在"你"（自然人、法人或非法人组织）身上，而不是模型身上，理由就在这里。
-
-**"学习"不是一项权利，也不是一项抗辩。** 它只在一个很窄的例外里出现：中国《著作权法》第二十四条第(一)项"为**个人**学习、研究或者欣赏，使用他人已经发表的作品"。主体是自然人、私域、非商业。一个由公司发起、面向全量语料的工业化训练，不在这句话的射程内，连门票都没有。美国判决里出现过"像人阅读"的类比（Bartz），那是要打的靶子，不是既成规则。
-
-**思想/表达二分保护的是"你学到了思想不构成侵权"，不保护"你在学思想的过程中复制了表达还不侵权"。** 而训练必然制作副本。这一句足以让"学习"抗辩在要件上落空。
-
-**那为什么不是改编：**
-
-- 改编权、衍生作品要求结果中能识别出原作品的表达（实质相似）。权重里没有可识别的表达；规律、方法属于思想，不受保护。改编说要成立，得先有"权重承载表达"的判决。
-- 若权重被认定为改编作品，每一个模型都是几百万部作品的改编，混着互不相容的许可，谁都发不出去。法院会回避这个结论。
-- 国内实务亦然：亿睿科案对模型结构和参数的保护走的是反不正当竞争（竞争利益），不是著作权。
-
-所以"改编说"是需要新规则的主张，不是现行法的读法。草案因此把落点放在复制（第 2.2 条）与输出（第 1.6(b) 条），不放在"权重 = 改编"。
-
-### 2.2 自动化与 RSI：归属不因无人逐步批准而中断
-
-设想一个 RSI 式循环：系统按目标抓取资料 → 自动复制、解析、清洗 → 生成训练数据 → 自动微调、蒸馏 → 发布模型、权重或服务并取得收益，全程无人逐步点"批准"。法律上不能写成"AI 自己干的，与主人无关"。
-
-**归属的判断点不在"有没有人按下按钮"，而在谁把决定固化成了流程：** 谁设计并启动循环；谁控制预算、算力与发布开关；谁选择训练目标、数据策略与上线标准；谁从产出获益；谁有权关停。落到的主体是模型所有者/运营者、部署者、组织，以及具体实施人员所属主体。自动化只是把人作出的决定变成持续运行的流程，并不制造一个无主的法律责任区。
-
-**但归属与侵权认定是两件事。** "是你的行为"之后还要看：是否未经许可复制了受保护表达；是否超出授权条件；是否落入合理使用、TDM 例外等法定抗辩；输出是否逐字复现或实质相似；是否构成改编、衍生或信息网络传播；抓取是否同时违反合同、平台规则或技术访问规则；适用哪一法域。所以更准确的说法是"仍可能承担违约、侵权等责任，但最终是否侵权按实际行为和适用法判断"，而不是"自主运行所以侵权"。
-
-**现行法上没有名为"RSI 归责"的专门条文。** 能用的是三样旧工具：行为归属（代理、雇员、雇主责任、由你控制之物）、过错（选任、监督、风险制造与安全义务）、获益（赔偿与不当得利上的关联）。草案在第 1.3 条把"你"扩到"由你部署、启动或控制的自动化系统所实施的行为"，就是把第一样固定进文本；它不改变第二样的判断，也解决不了"系统完全脱离控制"的极端情形。
-
-**一个尚未有答案的边界**：若系统确实越出设计目标、无法预见也无法关停，当事人可能主张缺乏具体控制。这也不当然免责——仍要看谁制造风险、谁保留关停权、谁获利、有无安全边界与监督义务；但这部分在现行法下没有判决，草案不假装解决（见 open-questions 第 25 条）。
+Item 1 is engineering discipline. Items 2 and 3 are statistical, and **asymmetric**: one can occasionally prove "used"; proving "did not use" is essentially impossible. Item 4 runs straight into privacy and third-party contracts, and contains a technical hole nobody has closed (see §5).
 
 ---
 
-## 3. 传染性：四跳，每跳一个支点
+## 2. The legal pivot: condition, covenant, property right
 
-"义务往下游传"要单独拆开看。每一跳依赖的东西不同：
+GPL works not because its text is elegant, but because its condition hangs on an act controlled by an **exclusive right**: distributing copies. If you do not accept the license, distribution infringes. No signature, no counterparty needed, assertable against the world, injunctive relief available — this is a **condition**, the way a property right operates.
 
-| 跳 | 机制 | 现状 |
+"You promise not to use it for training" is something else: a **covenant**, remedied in contract, requiring proof of loss, hard to quantify, binding only signatories.
+
+**Key correction**: training is a "use," but training necessarily involves **reproduction** (crawling to disk, deduplication, tokenization, batches during training). So the right drafting is not to restrict "use" but to translate the restriction into the reproduction right:
+
+> Reproduction is licensed, but licensed reproduction does not include reproduction for training purposes.
+
+Drafted this way it lands on an exclusive right and is a condition. **The only thing that can defeat it is not doctrine, but an exception clause**: if a jurisdiction treats "reproduction for training" as fair use or a TDM exemption, that reproduction needs no license, and the condition never gets on the field.
+
+- PRC Copyright Law: use beyond the license scope is infringement, not breach of contract. The reproduction route is viable in Chinese law.
+- Drafting requirement: write "not licensed outside the scope" plus **automatic termination**; once written as "you promise not to use for training," it degrades to a covenant and remedies downgrade.
+
+### 2.1 Why reproduction, not adaptation
+
+Bottom line first: **"learning knowledge" is no defense; but "weights are adaptation" also fails.** When both fail, the only defensible landing point is the reproduction right.
+
+**Subject.** Only natural persons, legal persons or unincorporated organizations can act in law; machines do not act, and acts are attributed to developers. So "the machine cannot learn" does not imply "therefore adaptation"; it implies "therefore this is something **the company** did." This is why the license puts obligations on "you" (natural person, legal person, unincorporated organization), not on the model.
+
+**"Learning" is neither a right nor a defense.** It appears only in a narrow exception: PRC Copyright Law Art. 24(1), "for **personal** study, research or appreciation, using a published work of another." The subject is a natural person, private, non-commercial. An industrial training run initiated by a company over a full corpus is outside that sentence; it does not even get a ticket. US decisions have used the "reading like a human" analogy (Bartz) — a target to argue against, not settled law.
+
+**The idea/expression dichotomy protects "you learned the idea without infringing"; it does not protect "you reproduced the expression while learning the idea."** And training necessarily makes copies. That sentence is enough to defeat the "learning" defense on the elements.
+
+**Why not adaptation:**
+
+- Adaptation and derivative works require the original expression to be identifiable in the result (substantial similarity). Weights contain no identifiable expression; laws and methods are ideas, unprotected. The adaptation theory needs a precedent holding that weights carry expression.
+- If weights were adaptations, every model would be an adaptation of millions of works under mutually incompatible licenses, and no one could release anything. Courts will avoid that conclusion.
+- Chinese practice is the same: in the Yiruike case, model structure and parameters were protected through unfair competition (competitive interests), not copyright.
+
+So the "weights are adaptation" view needs new rules; it is not a reading of current law. The draft therefore lands on reproduction (Section 2.2) and output (Section 1.6(b)), not on "weights = adaptation."
+
+### 2.2 Automation and RSI: attribution does not break because no one approves step by step
+
+Imagine an RSI-style loop: the system crawls data toward a goal → automatically reproduces, parses, cleans → generates training data → automatically fine-tunes, distills → releases models, weights or services and collects revenue, with no human clicking "approve" at any step. In law this cannot be written as "AI did it on its own, nothing to do with its owner."
+
+**Attribution does not turn on "did someone press a button," but on who hardened decisions into a process:** who designed and started the loop; who controls budget, compute and the release switch; who chose the training objective, data strategy and launch criteria; who profits from the output; who can shut it down. The subjects are model owners/operators, deployers, organizations, and the entities employing the individuals who actually performed the crawl and training. Automation only turns human decisions into a continuously running process; it does not create an ownerless zone of legal responsibility.
+
+**But attribution and infringement are two different questions.** After "it is your act," one still asks: was protected expression reproduced without a license; was the license scope exceeded; do fair use or TDM exceptions apply; do outputs reproduce verbatim or substantially similar; is there adaptation, derivative work or communication to the public; does crawling also breach contract, platform rules or technical access rules; which jurisdiction applies. So the accurate statement is "may still bear contract, tort or other liability, but whether infringement is made out is decided by actual acts and applicable law," not "it ran autonomously, therefore infringement."
+
+**Current law has no provision called "RSI attribution."** Three old tools are available: attribution (agency, employment, employer liability, things under your control), fault (selection, supervision, risk creation, safety duties), and benefit (nexus for damages and unjust enrichment). Section 1.3 extends "you" to "acts performed by an automated system you deploy, start or control," fixing the first tool in the text; it does not change judgments under the second, and cannot resolve a system that fully escapes control.
+
+**An unanswered boundary**: if a system truly exceeds its design goals and cannot be foreseen or shut down, the party may argue lack of specific control. That is not an automatic shield either — who created the risk, who kept the kill switch, who profited, whether safety boundaries and oversight duties existed still matter. There is no decision on this yet, and the draft does not pretend to settle it (see open-questions #25).
+
+---
+
+## 3. Contagion: four hops, each with its own pivot
+
+"Obligations travel downstream" needs to be taken apart. Each hop depends on something different:
+
+| Hop | Mechanism | Status |
 |---|---|---|
-| 公共知识 → 训练者 | 许可条件 | 前提是训练需要许可。欧盟可行（机器可读保留）；美国可被合理使用绕过；中国靠举证倒逼 |
-| 训练者 → 模型 | 合同承诺 或 演绎作品认定 | 承诺能绑住接许可的人；要绑下游，须先认定模型为衍生作品（无判例） |
-| 模型 → 微调 / 蒸馏 | 义务传递 | 版权跟客体走不跟人走；蒸馏一跳，来源在生成那步消失 |
-| 模型 → 输出 / 服务 | 复制权 | 唯一不需要新判例的一环：输出与原文实质相似即构成复制 |
+| Public knowledge → trainer | License condition | Premise: training needs a license. Viable in EU (machine-readable reservation); defeatable by fair use in US; China uses burden of proof |
+| Trainer → model | Contractual promise, or derivative-work finding | A promise binds licensees; binding downstream needs a finding that the model is a derivative work (no precedent) |
+| Model → fine-tune / distill | Passing obligations | Copyright follows the object, not the person; distillation breaks provenance at generation |
+| Model → output / service | Reproduction right | The only link needing no new precedent: output substantially similar to the original is reproduction |
 
-结论：**合同式传染现在就有；版权式传染要等判决。** 治愈"传染性"不是一句话，是要给这四跳各自造支点。
+Conclusion: **contractual contagion exists today; copyright contagion waits for a judgment.** Curing "infectiousness" is not one sentence; it means building a pivot under each of the four hops.
 
-### 3.1 为什么必须按"传染性"分级，而不是按"权利"分级
+### 3.1 Why contagion must be graded — and not into tiers of rights
 
-GPL 的 0/1 传染成立于一个前提：一个程序通常只包含一个（或少数同许可的）来源，衍生作品成立就整体适用。模型的输入是百万份许可互不相容的作品（这份要求开源，那份禁止商用，第三份只许研究），若沿用 0/1 传染，结论不是"模型全开放"，而是"混合了互斥许可的模型谁都发不出去"。那是禁令，不是 copyleft。
+GPL's 0/1 contagion rests on a premise: a program usually contains one source (or a few under the same license), so a derivative work triggers the whole. A model's input is millions of works under mutually incompatible licenses (this one requires open source, that one forbids commercial use, a third permits research only). With 0/1 contagion the result is not "the model is all open" but "a model mixing incompatible licenses cannot be released by anyone." That is a prohibition, not copyleft.
 
-**另一种错误的分法是把许可切成权利等级**：基础版给这些权利，进阶版给那些权利，按规模或用途收不同价。那会落入使用领域歧视（OSI 第 6 条），也背离 copyleft 的根本——copyleft 从不允许对下游按用途分档。所以草案的做法是：**权利只有一档（所有人依本协议取得同样的复制、改编、分发许可）；分级的是义务沿下游传递的深度。**
+**The other wrong cut is turning the license into tiers of rights**: a base edition granting some rights, a pro edition granting others, priced by scale or use. That falls into field-of-use discrimination (OSI criterion 6) and betrays copyleft — which never allows tiering downstream by purpose. So the draft does the opposite: **one tier of rights (everyone receives the same reproduction, adaptation and distribution license); what is graded is how far obligations travel downstream.**
 
-分级维度取"本作品对训练成果的贡献程度"：痕迹（评测/检索/去重后极低占比）→ 成分（实质进入但未显著）→ 实质（显著贡献）→ 主导（主要来源或权重/输出实质复现）。级别越高，义务越完整：披露是底线；二级起要求同条款授权、公开成果与继续传递；三级加对应材料；四级封死蒸馏降级。级别不是分发者说了算——披露中须自报级别，有争议而拿不出记录证明属于较低级别的，按较高一级处理（第 4.4 条末段，和 3.5 条的记录义务咬合）。
+The grading dimension is "the Work's contribution to the Training Result": trace (evaluation/retrieval/negligible share after dedup) → component (substantively in the data, not significant) → substantial (significant contribution) → dominant (primary source, or weights/outputs substantially reproduce). Higher tier, fuller obligations: disclosure is the floor; from tier 2, same-terms licensing, public release and pass-through; tier 3 adds corresponding materials; tier 4 seals off downgrade through distillation. The distributor does not decide unilaterally — it must state its tier in the disclosure, and if disputed and it cannot prove a lower tier with records, the higher tier applies (Section 4.4 last paragraph, interlocking with the Section 3.5 record duty).
 
-**这套结构有两个自己承认的弱点**：其一，"贡献"没有公认的测量指标（占比、能力归因、输出相似度各测各的），所以草案只定定性边界，数值留空；其二，"蒸馏不得降级"目前没有验证手段，它在文本上是阻断洗白路径的唯一办法，在执法上仍是纸面规则（见 §5 蒸馏断链）。
+**The structure admits two weaknesses**: first, "contribution" has no agreed metric (share, capability attribution, output similarity each measure something different), so only qualitative boundaries are set and numbers are blank; second, "distillation may not downgrade" has no verification mechanism — textually the only way to block the cheapest laundering path, but still a paper rule in enforcement (see §5, distillation break).
 
 ---
 
-## 4. 三道闸门、三个法域
+## 4. Three gates, three jurisdictions
 
-任何"训练须另行许可，或按本协议履行"的条款要生效，必须过三道闸门：
+Any clause of the form "training needs a separate license, or comply with this license" must pass three gates:
 
-1. **训练是否落在你的专有权控制范围内。** 否 → 条件从未被触发。
-2. **对方是否接受了你的许可。** 抓取方不点、不读、不签。GPL 强在不需要同意；这类条款需要对方"真的进门"。
-3. **违反时能否主张侵权救济。** 写成条件 + 自动终止 → 侵权；写成承诺 → 违约。
+1. **Is training within the scope of your exclusive rights?** If not → the condition never triggers.
+2. **Did the other side accept your license?** Crawlers do not click, read or sign. GPL's strength is needing no consent; this kind of clause needs the other side to actually walk in the door.
+3. **Can you claim infringement remedies on breach?** Condition + automatic termination → infringement; covenant → breach of contract.
 
-法域现状（2026 年 12 月）：
+Jurisdictional status (December 2026):
 
-| 法域 | 公开文件 | 对"训练需要许可"的影响 |
+| Jurisdiction | Public documents | Effect on "training needs a license" |
 |---|---|---|
-| 美国 | Bartz v. Anthropic（N.D. Cal. 2025 简易判决：合法取得书训练属合理使用，盗版书库部分不是；2026-07 批准 15 亿美元和解）；Kadrey v. Meta（N.D. Cal. 2025：合理使用）；Thomson Reuters v. Ross（3d Cir. 2026-09-29 维持原判：非生成式、竞争性使用，拒绝合理使用）；DOJ 利益陈述（2026-09-01，NYT v. OpenAI：训练属高度转化）；版权局 2025-05 报告：部分合理，部分不合理 | 合理使用可绕开我们的保留；只剩合同与输出两条腿 |
-| 欧盟 | DSM 指令第 4 条 TDM 例外；权利人可通过机器可读方式保留权利；慕尼黑法院 2026-07（GEMA v. OpenAI，据公开报道认定记忆与侵权） | **最强抓手**：保留之后训练落回复制权，需要许可 |
-| 中国 | 最高人民法院法发〔2026〕10 号《关于依法审理涉人工智能纠纷案件的意见》（2026-09-07）。第 12 条：开发者提不侵权抗辩的，应责令其提供训练数据来源、训练过程记录、模型运行模式以及科学理论依据等予以佐证；第 13 条：开源相关责任认定考量许可协议类型、权利限制、信息披露程度；第 17 条：控制证据方无正当理由拒不提交，可作不利推定 | 不直接判定训练侵权，但把"披露"变成诉讼里必须过的一关；披露义务已有司法支点 |
+| US | Bartz v. Anthropic (N.D. Cal. 2025 summary judgment: training on lawfully acquired books is fair use, pirated library is not; $1.5bn settlement approved 2026-07); Kadrey v. Meta (N.D. Cal. 2025: fair use); Thomson Reuters v. Ross (3d Cir. 2026-09-29 affirmed: non-generative, competing use, fair use rejected); DOJ statement of interest (2026-09-01, NYT v. OpenAI: training is highly transformative); Copyright Office report 2025-05: partly fair, partly not | Fair use can bypass our reservation; only contract and output legs remain |
+| EU | DSM Directive Art. 4 TDM exception; rightsholders may reserve rights in machine-readable form; Munich court 2026-07 (GEMA v. OpenAI, reportedly finding memorization and infringement) | **Strongest lever**: after reservation, training falls back under reproduction right and needs a license |
+| China | SPC Opinions on Adjudicating AI Disputes, 法发〔2026〕10号 (2026-09-07). Art. 12: where a developer raises a non-infringement defense, order production of training data sources, training process records, model operating mode, scientific rationale; Art. 13: open-source liability considers license type, rights restrictions, degree of disclosure; Art. 17: refusal to produce controlled evidence without justification permits adverse inference | Does not directly hold training infringing, but turns "disclosure" into a mandatory gate in litigation; disclosure obligations already have a judicial hook |
 
-补充：模型权重本身受不受著作权保护，没有定论；国内有以反不正当竞争保护模型结构与参数的思路（据律所公开解读的案例），而不是著作权。这再次说明"交出成果"现在主要靠合同，不靠版权。
+Supplement: whether weights themselves are protected by copyright is unsettled; Chinese practice has used unfair competition to protect model structure and parameters (per law-firm commentary), not copyright. This again shows that "handing over results" currently rests mainly on contract, not copyright.
 
-### 4.1 美国方向的一个入口：条款差异本身
+### 4.1 A possible US opening: the terms themselves as a distinguishing fact
 
-"模型/机器能不能作为法律主体去学习知识"这个 gap，在美国法上并不需要先被填上——把动作落回公司之后，真正缺的是把"超出许可范围"从一个价值判断变成可识别的事实。**一份与旧许可不同的条款，本身就可能提供这个事实。**
+The gap "can a model/machine be a legal subject that learns knowledge" does not first need to be filled in US law — once the act is attributed back to the company, what is missing is turning "beyond the license scope" from a value judgment into an identifiable fact. **Terms that differ from older licenses may themselves supply that fact.**
 
-**旧许可是怎样的。** MIT、BSD、Apache、GPL、CC 都没有训练限制。一个从开源仓库抓走代码与文档的模型公司，可以主张它面对的是"普遍允许使用"的语料环境：条款没有保留训练，业界惯例是照用不误。对这批作品，很难说"明知越界"。
+**What older licenses look like.** MIT, BSD, Apache, GPL, CC have no training restriction. A model company that scrapes code and docs from open-source repos can argue it faced a corpus environment where use was generally permitted: the terms reserved no training right, and industry practice was to train freely. For those works it is hard to say "knew it was beyond scope."
 
-**AICPL 载体不同。** 同一份代码、同一篇文档，一旦依 AICPL 发布，它的条款里明确写着：训练目的的复制不在授权范围内。用这份载体的人面对的不再是"默认开放"，而是"明确保留"。这个差异至少在三处能被主张：
+**An AICPL carrier is different.** The same code or document, once released under AICPL, says expressly: reproduction for training purposes is outside the grant. A user of that carrier no longer faces "open by default" but "expressly reserved." The difference can be asserted in at least three places:
 
-1. **侵权进路（条件而非违约）。** 美国版权法 §106(1) 的复制权、§501 的侵权之诉；许可只是抗辩，**超出许可范围就是没有抗辩**。若法院不认合理使用，权利人不需要证明"机器学了什么"，只需证明被告制作了训练副本且该副本不在授权范围内。条件写在复制上，这一跳不依赖衍生作品认定。
-2. **明知与赔偿加重。** 美国 §504(c) 的法定赔偿对**故意**侵权最高可判到每部作品 15 万美元（非故意为 750–30,000 美元）。条款写了限制，之后的复制就很难说"不知情"；这会改变合规部门的成本计算，也正是"预期"起作用的地方。旧许可给不了这层"明知"。
-3. **合理使用第四要素。** 是否存在许可市场、被告的行为是否损害潜在许可收入，是合理使用第四要素的核心。当一批载体明确"训练须另谈"，就出现了一个真实的、可定价的许可市场，"使用者无法以合理费用获得许可"这个论证会被削弱。
+1. **Infringement route (condition, not covenant).** 17 U.S.C. §106(1) reproduction right, §501 infringement action; a license is a defense, and **beyond its scope there is no defense**. If the court does not find fair use, the rightsholder need not prove what the machine "learned," only that defendant made training copies outside the granted scope. The condition sits on reproduction; this hop does not depend on a derivative-work finding.
+2. **Knowledge and enhanced damages.** §504(c) statutory damages for **willful** infringement reach up to $150,000 per work (non-willful $750–$30,000). Once terms state the restriction, later copying is hard to call "innocent"; this changes compliance departments' cost calculations — exactly where "expectation" works. Old licenses cannot supply this knowledge.
+3. **Fair use factor four.** Whether a licensing market exists and whether defendant's conduct harms potential license revenue is central to factor four. When a body of carriers expressly says "training must be separately licensed," a real, priceable licensing market appears, weakening the argument that "no affordable license was available."
 
-**但这是一条论证，不是判决，三处会被反打：**
+**But this is an argument, not a holding, and can be countered on three fronts:**
 
-- **合理使用是抗辩，不因合同而自动消失。** 美国有判例分歧，权利人不能仅凭许可条款就排除合理使用；若法院仍认定训练属合理使用，上述三点都被跨过。
-- **"这个市场是自己造的"之反驳。** 法院可能认为，权利人单方面写一条"不得训练"，不当然创造可受保护的许可市场（否则任何人都能用一句声明阻止合理使用）。所以条款差异能加强的是**事实基础**，不能独自完成论证；需要真实存在的许可交易、行业采用与采购约束来证明市场不是纸面的。
-- **抓取者没读你的许可。** 对批量爬取者，"明知"取决于是否接触过条款、是否收到通知（robots.txt、ai.txt、许可元数据、采购文件）。这正是为什么要同时走行业合同与采购清单，而不是只靠仓库根目录的一份 LICENSE。
+- **Fair use is a defense that contract does not automatically remove.** US courts are divided; a rightsholder cannot exclude fair use by license terms alone. If the court still finds training fair use, all three points are bypassed.
+- **"The market is self-created" objection.** A court may hold that a rightsholder's unilateral statement "no training" does not by itself create a protectable licensing market (otherwise anyone could block fair use with one sentence). So the terms difference strengthens the **factual record** but cannot complete the argument alone; it needs real license transactions, industry adoption and procurement constraints showing the market is not paper.
+- **Crawlers never read your license.** For bulk crawlers, "knowledge" depends on whether they encountered the terms or received notice (robots.txt, ai.txt, license metadata, procurement documents). That is why industry contracts and procurement lists must be pursued alongside a LICENSE in the repo root.
 
-**所以这个入口的准确位置**：它把"我是照惯例用开源"的抗辩从"默认成立"降为"需要逐案证明"，同时给故意加重的赔偿和第四要素提供事实抓手；它不需要、也不等待"AI 是不是法律主体"被回答。是否足够，取决于 1.0 之前能不能拿出真实的许可市场与采用证据（见 open-questions 第 27 条）。
+**So the precise place of this opening**: it downgrades "I followed open-source custom" from a default to something requiring case-by-case proof, and gives factual footing to willful damages and factor four; it does not need, and does not wait for, an answer to "is AI a legal subject." Whether it suffices depends on producing real licensing-market and adoption evidence before 1.0 (see open-questions #27).
 
 ---
 
-## 5. 技术可行性：能测什么，不能测什么
+## 5. Technical feasibility: what can be measured, what cannot
 
-| 手段 | 能回答的问题 | 现状 |
+| Tool | Question it answers | Status |
 |---|---|---|
-| 数据清单 / 模型卡（SBOM 的对应物） | 你声称用了什么 | 现在就能做，成本在工程纪律不在钱；自己申报，无法验证完整性 |
-| 训练前承诺清单哈希 + 事后审计 | 有没有事后改口 | 成本极低；防不了清单事先就写假 |
-| 数据源里埋 canary / 放射性标记 | 这份数据有没有进过这个模型 | 对定向对象有效；正常去重、改写、过滤就洗掉了 |
-| 输出水印 / 模型指纹 | 这段输出来自哪个模型 | 部分可用，微调或蒸馏后可去除；与开放权重冲突 |
-| 记忆化抽取 / 成员推断 | 模型里是否含这段文本 | 能偶尔证明"含"，假阳性高；抽不出不等于没用过 |
-| 影响函数 / datamodels | 哪条数据导致了哪个行为 | 研究阶段，前沿规模不可用 |
+| Data inventory / model card (the SBOM analogue) | What you claim to have used | Doable now; cost is engineering discipline, not money; self-declared, integrity unverifiable |
+| Pre-training commitment hash + post-hoc audit | Whether you changed your story | Very low cost; cannot prevent a lie written in advance |
+| Canary / radioactive marks in data sources | Whether this data entered this model | Works against targeted items; normal dedup, rewriting and filtering wash it out |
+| Output watermarking / model fingerprinting | Which model produced this output | Partially works; removable by fine-tuning or distillation; conflicts with open weights |
+| Memorization extraction / membership inference | Whether this text is in the model | Occasionally proves "present," high false positives; failure to extract does not prove non-use |
+| Influence functions / datamodels | Which datum caused which behavior | Research stage; infeasible at frontier scale |
 
-**真正的缺口不在检测，在训练管道缺三样东西**：现代软件的可追溯性来自 lockfile、SBOM 与 CI 门禁——构建时强制生成、强制校验。训练管道到今天基本没有这三样：数据边下边滤，配比写在代码里或干脆不写，快照不留哈希，换一版分词器就复现不了。所以"要求披露"的技术落点，是逼训练管道长出依赖管理。
+**The real gap is not detection but three missing things in the training pipeline**: modern software traceability comes from lockfiles, SBOMs and CI gates — generated and verified by force at build time. Training pipelines still lack all three: data is downloaded and filtered on the fly, mixtures live in code or nowhere, snapshots have no hashes, a tokenizer change makes runs irreproducible. So the technical landing point of "requiring disclosure" is forcing training pipelines to grow dependency management.
 
-**两个硬边界：**
+**Two hard boundaries:**
 
-- **证明"没用过"不可能。** 检测只能当威慑与抽查。
-- **蒸馏是绕过方式，目前堵不住。** 用模型 A 生成数据训模型 B，来源链在"生成"这一步断了，合规成本低到可忽略。任何以"训练数据"为对象的披露义务都能被这条路径绕开。**这可能比"要不要开放权重"更硬。**
+- **Proving "did not use" is impossible.** Detection serves deterrence and spot audits only.
+- **Distillation is a bypass nobody can currently block.** Model A generates data to train model B; the provenance chain breaks at generation, at negligible compliance cost. Any disclosure obligation aimed at "training data" can be bypassed this way. **This may be harder than "must weights be open."**
 
-另外，"把训练数据原文披露"经常不合法（个人信息、买来的数据、保密条款）。能落地的形态是清单、区间、摘要；原文披露基本无解。
-
----
-
-## 6. 这份草案自己的软肋
-
-写出来，是为了下一次讨论能直接修改：
-
-- **第 2.2 条**在合理的法域会被绕过；在美国它的效力可能只剩合同法。
-- **第 4.4 条各级边界留空，且"贡献"没有公认测法。** 不设分级，混着互斥许可的模型谁都发不出去——不是 copyleft，是禁令；设了分级但测不出贡献，级别就只是自报。分界线与判定指标是 1.0 之前必须答的题。
-- **第 4.2 条**依赖"模型是衍生作品"或合同承诺这条腿；前者无判例，后者只绑签字的人。
-- **第 3.3 条披露**只能做到清单级，做不到逐条。
-- **第 4.5 条**的蒸馏条款目前没有执行力验证。
-- **与 OSI 开源定义冲突**（文件须允许进入任何领域）；本协议不寻求 OSI 认证，也不自称开源许可。
-- **未经律师审查。**
+Also, "disclosing raw training data" is often unlawful (personal data, purchased data, NDAs). What can land is inventory, ranges and summaries; raw-text disclosure is essentially unsolvable.
 
 ---
 
-## 7. 引用来源
+## 6. This draft's own weak points
 
-- 最高人民法院《关于依法审理涉人工智能纠纷案件的意见》，法发〔2026〕10 号，2026-09-07：https://www.court.gov.cn/zixun/xiangqing/511101.html
-- Bartz v. Anthropic / Kadrey v. Meta 的裁判要点与美国政策动态，见美国国会研究服务局报告 LSB10922：https://www.congress.gov/crs_external_products/LSB/PDF/LSB10922/LSB10922.11.pdf
-- Thomson Reuters v. Ross 与 Getty v. Stability 的比较分析（2026）：https://koasas.kaist.ac.kr/bitstream/10203/347778/1/148650.pdf
-- 慕尼黑法院 GEMA v. OpenAI 判决与各国 TDM 规则，见国家版权局报道，2026-12：https://www.ncac.gov.cn/xxfb/yjdt/202612/t20261217_1020255.html
-- 中伦律师事务所《大模型时代的开源许可证》：https://www.zhonglun.com/news/trade/56259.html
+Written down so the next discussion can edit directly:
+
+- **Section 2.2** can be bypassed in fair-use jurisdictions; in the US its force may be only contract law.
+- **Section 4.4 tiers have blank boundaries, and "contribution" has no agreed metric.** Without tiers, a model mixing incompatible licenses cannot be released by anyone — not copyleft but prohibition; with tiers but no measurement, tiers are self-reported. Boundaries and metrics must be answered before 1.0.
+- **Section 4.2** leans on "the model is a derivative work" or on contractual promise; the former has no precedent, the latter binds only signatories.
+- **Section 3.3 disclosure** can only be inventory-level, not item-by-item.
+- **Section 4.5** distillation clause has no verified enforcement.
+- **Conflict with the OSI definition** (a license must allow any field of use); this license does not seek OSI approval and does not call itself open source.
+- **Not reviewed by counsel.**
+
+---
+
+## 7. Sources
+
+- SPC Opinions on Adjudicating AI-related Disputes, 法发〔2026〕10号, 2026-09-07: https://www.court.gov.cn/zixun/xiangqing/511101.html
+- Bartz v. Anthropic / Kadrey v. Meta and US policy developments, CRS report LSB10922: https://www.congress.gov/crs_external_products/LSB/PDF/LSB10922/LSB10922.11.pdf
+- Comparative analysis of Thomson Reuters v. Ross and Getty v. Stability (2026): https://koasas.kaist.ac.kr/bitstream/10203/347778/1/148650.pdf
+- Munich court GEMA v. OpenAI and national TDM rules, NCAC report, 2026-12: https://www.ncac.gov.cn/xxfb/yjdt/202612/t20261217_1020255.html
+- Zhonglun Law Firm, Open-Source Licenses in the Age of Large Models: https://www.zhonglun.com/news/trade/56259.html
