@@ -140,6 +140,8 @@ This also means: the project refuses to argue anything from "machines cannot lea
 
 **Keep logic and attribution apart.** Logically, if AI can be a legal subject, it can of course be a "learner" — there is no contradiction, and this project neither denies nor needs to deny that possibility. We set the topic aside not because of logic but because of present reality: the model is owned, controlled and deployed by people, and the revenue goes to people. So "can it learn" and "who answers for this use" are two questions, and the answer to the second does not depend on the first. Even if a legislature someday confers some form of personhood on a model, ownership and control do not disappear — who controls, who benefits, who answers still stands.
 
+**One step further back: this question eventually slides into ethical and governance review, which is not for this project to adjudicate.** We may point out where the gap is, which link in the legal chain it blocks, and why terms must rest on attribution rather than on minds; but whether AI should receive subject status is not voted on here, and no license should decide it. **We discover; we do not adjudicate.** Having found it, we state where it is and why it affects the chain of rights, then leave it where it belongs.
+
 ---
 
 ## 9. Non-goals
