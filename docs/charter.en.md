@@ -80,6 +80,8 @@ a person or organization operates, controls, releases and exploits results
 whether the scope was exceeded falls on those subjects
 ```
 
+This chain does not rest on "AI cannot learn." If AI someday became a legal subject, it could logically learn; but who owns, controls, deploys and benefits from the model still pulls the answer back to people (see Section 8).
+
 So "the model learned" decomposes into five questions: who reproduced the work; who processed the expression; who decided to include it in training; who released the weights or service; who derived benefit from later use.
 
 "Does using what it learned infringe" stops hanging in the air. We do not ask whether AI learned; we ask three things: what authorization the people behind it obtained; what copyright-controlled act was actually performed; whether outputs or results fall within the license conditions, statutory exceptions, or infringement.
@@ -135,6 +137,8 @@ The license deals only with contracting parties: natural persons, legal persons 
 Any reading of this project as "pro-AI personhood" or "anti-AI personhood" is irrelevant to its position.
 
 This also means: the project refuses to argue anything from "machines cannot learn." That is a stance; a license does not need it. A license needs only attribution: who copies, who distributes, who charges.
+
+**Keep logic and attribution apart.** Logically, if AI can be a legal subject, it can of course be a "learner" — there is no contradiction, and this project neither denies nor needs to deny that possibility. We set the topic aside not because of logic but because of present reality: the model is owned, controlled and deployed by people, and the revenue goes to people. So "can it learn" and "who answers for this use" are two questions, and the answer to the second does not depend on the first. Even if a legislature someday confers some form of personhood on a model, ownership and control do not disappear — who controls, who benefits, who answers still stands.
 
 ---
 
