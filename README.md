@@ -57,7 +57,7 @@ Chinese: [README.zh.md](README.zh.md) · [charter.zh.md](docs/charter.zh.md) · 
 | 1 Trace | Evaluation set, retrieval/index corpus, or negligible share after deduplication | Disclosure + attribution; no contagion |
 | 2 Component | Substantially in the training data, not yet significant | + same terms to downstream + public release + pass-through; no corresponding materials |
 | 3 Substantial | Significant contribution to specific capability or overall performance | + corresponding materials or access to them |
-| 4 Dominant · highest-reciprocity zone | Bound expression substantially absorbed into the model and passed downstream through weights, adapters, distillation, synthetic data, outputs or services; or primary source of capability, or weights/outputs substantially reproducing the work | Same as tier 3; full-chain pass-through, no downgrade |
+| 4 Dominant · highest-reciprocity zone | Bound expression substantially absorbed into the model and passed downstream through weights, adapters, distillation, synthetic data, reproducing outputs or services; or primary source of capability, or weights/reproducing outputs substantially reproducing the work | Same as tier 3; full-chain pass-through, no downgrade |
 
 5. **Breach means out.** The license terminates automatically; whether subsequent use infringes is determined by copyright law, without notice.
 
