@@ -98,7 +98,7 @@ Tier 4 同时是反向门槛：模型作者可以主动把自己新训出的权�
 
 ## 如何参与
 
-开 issue。反对意见优先，尤其是带判例、带数据、带工程细节的反对意见。不受欢迎的：站队、人身攻击、把项目当诉讼工具。详见 [`CONTRIBUTING.zh.md`](CONTRIBUTING.zh.md)。
+开 issue，或到 [Discussions](https://github.com/toneywoo/ai-copyleft/discussions) 的 [RFC 帖](https://github.com/toneywoo/ai-copyleft/discussions/2) 下直接批评。反对意见优先，尤其是带判例、带数据、带工程细节的反对意见。不受欢迎的：站队、人身攻击、把项目当诉讼工具。详见 [`CONTRIBUTING.zh.md`](CONTRIBUTING.zh.md)。
 
 0.1 阶段不设执行主体，也不是诉讼工具；谁来执行留待讨论（见 open-questions 第 13 条）。
 

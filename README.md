@@ -97,7 +97,7 @@ Tier 4 also works in reverse: a model author may release its own newly trained w
 
 ## How to participate
 
-Open an issue. Dissent first, especially dissent with case law, data or engineering detail. Not welcome: taking sides, personal attacks, treating the project as a litigation tool. See [`CONTRIBUTING.md`](CONTRIBUTING.md).
+Open an issue, or critique directly in the [RFC thread](https://github.com/toneywoo/ai-copyleft/discussions/2) under [Discussions](https://github.com/toneywoo/ai-copyleft/discussions). Dissent first, especially dissent with case law, data or engineering detail. Not welcome: taking sides, personal attacks, treating the project as a litigation tool. See [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 In draft 0.1 there is no enforcement body and this is not a litigation vehicle; who enforces (if anyone) is left open (open-questions #13).
 
