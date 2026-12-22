@@ -362,8 +362,10 @@ Section 8  Draft status, versions and miscellaneous
 8.1  This License is draft version 0.1, not reviewed by counsel and not
      legal advice; adopters assume all risk.
 
-8.2  The text of this License itself may be freely copied, distributed and
-     cited, not subject to its own terms, solely to facilitate adoption.
+8.2  The text of this License itself may be freely copied, distributed,
+     cited and modified, not subject to its own terms, solely to facilitate
+     adoption; a modified version shall be identified as modified and shall
+     not be presented as the official AICPL text.
 
 8.3  Matters left open for later versions include: ratios and metrics for
      each contagion tier (Section 4.4); periods for disclosure and records;

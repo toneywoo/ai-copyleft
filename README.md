@@ -29,6 +29,8 @@ It is a project that **poses a question**: it turns "public accumulation gets ab
 
 The drafter is not a lawyer, only common sense. The value of this text is in posing the question and marking the blanks; legal precision is left to the lawyers, maintainers and engineers willing to take it on.
 
+**This is a reference implementation, not the only version.** Its purpose is to show that "this path can be written as a text." Anyone may take one clause and write their own version for their own work, jurisdiction and enforcement capacity — the license text may be freely copied, distributed, cited and modified under Section 8.2. For the choices you have to make yourself, see [design-space.md](docs/design-space.md).
+
 ---
 
 ## Document map
@@ -38,10 +40,11 @@ The drafter is not a lawyer, only common sense. The value of this text is in pos
 | [`docs/charter.md`](docs/charter.md) | **Charter**: why we start, what we inherit, the core contradiction, long-term goals, the attribution chain, automation and RSI, non-goals, boundaries we admit, manifesto |
 | [`LICENSE.en.md`](LICENSE.en.md) | **AI Copyleft Public License 0.1 draft** (English translation for reference; the [Chinese text](LICENSE) governs) |
 | [`docs/analysis.md`](docs/analysis.md) | **Legal and engineering analysis**: condition vs. covenant, why reproduction, the four hops of contagion, three jurisdictions, the US opening, paths for existing works to move over, technical feasibility, weaknesses |
-| [`docs/open-questions.md`](docs/open-questions.md) | **Open questions** (29 items) for lawyers, maintainers and engineers |
+| [`docs/design-space.md`](docs/design-space.md) | **Design space**: the trade-offs you must decide if writing your own version |
+| [`docs/open-questions.md`](docs/open-questions.md) | **Open questions** (30 items) for lawyers, maintainers and engineers |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | How to take part |
 
-Chinese: [README.zh.md](README.zh.md) · [charter.zh.md](docs/charter.zh.md) · [analysis.zh.md](docs/analysis.zh.md) · [open-questions.zh.md](docs/open-questions.zh.md)
+Chinese: [README.zh.md](README.zh.md) · [charter.zh.md](docs/charter.zh.md) · [analysis.zh.md](docs/analysis.zh.md) · [design-space.zh.md](docs/design-space.zh.md) · [open-questions.zh.md](docs/open-questions.zh.md)
 
 ---
 
@@ -106,7 +109,7 @@ Everything here — this README and every document under `docs/` — is released
 
 That means: you may read, quote and distribute it; **if you want to train on it, it likewise falls outside Section 2** and you must go through Section 3. Documents included.
 
-The license text itself may be copied freely under Section 8.2, so anyone can adopt it.
+The license text itself may be copied and modified freely under Section 8.2 — anyone can write their own version from it, as long as a modified version says so.
 
 **No retroactive effect.** AICPL binds only works released and marked under it. Existing works released under GPL, MIT, BSD, Apache, CC or any other license are not automatically amended or pulled into AICPL; adopting it requires the necessary consent of the rights holders (LICENSE 2.5).
 

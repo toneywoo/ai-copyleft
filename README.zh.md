@@ -29,6 +29,8 @@
 
 起草者不是律师，只有常识。这份文本的价值在于把问题立住、把空白标出来，法律精度留给愿意接手的律师、维护者与工程师。
 
+**这是一份参考实现，不是唯一版本。** 它的用途是证明"这条路径可以写成文本"。任何人可以只取其中一条，按自己的作品、法域与执行能力另写一版——协议文本依第 8.2 条可自由复制、分发、引用与修改。需要自己决定的取舍，见 [design-space.zh.md](docs/design-space.zh.md)。
+
 ---
 
 ## 文档地图
@@ -39,10 +41,11 @@
 | [`LICENSE`](LICENSE) | **AI Copyleft Public License 0.1 草案**（中文，为准） |
 | [`LICENSE.en.md`](LICENSE.en.md) | 同上，英文参考译本（不具约束力） |
 | [`docs/analysis.zh.md`](docs/analysis.zh.md) | **法律与工程分析**：条件/承诺、为什么走复制权、传染四跳、三法域现状、美国入口、存量作品转向路径、技术可行性、草案软肋 |
-| [`docs/open-questions.zh.md`](docs/open-questions.zh.md) | **未决问题清单**（29 条），留给律师、维护者、工程师 |
+| [`docs/design-space.zh.md`](docs/design-space.zh.md) | **设计空间**：自己写一版时必须决定的几个取舍与代价 |
+| [`docs/open-questions.zh.md`](docs/open-questions.zh.md) | **未决问题清单**（30 条），留给律师、维护者、工程师 |
 | [`CONTRIBUTING.zh.md`](CONTRIBUTING.zh.md) | 如何参与 |
 
-English: [README.md](README.md) · [charter.md](docs/charter.md) · [analysis.md](docs/analysis.md) · [open-questions.md](docs/open-questions.md)
+English: [README.md](README.md) · [charter.md](docs/charter.md) · [analysis.md](docs/analysis.md) · [design-space.md](docs/design-space.md) · [open-questions.md](docs/open-questions.md)
 
 ---
 
@@ -107,7 +110,7 @@ Tier 4 同时是反向门槛：模型作者可以主动把自己新训出的权�
 
 也就是说：你可以读、可以引用、可以分发；**但你要拿它去训练，同样落在第 2 条之外**，要走第 3 条。文档也不例外。
 
-协议文本本身依第 8.2 条可自由复制，不受本协议约束，便于任何人采用。协议以中文文本为准，英文译本（`LICENSE.en.md`）仅供参考（第 8.6 条）。
+协议文本本身依第 8.2 条可自由复制与修改，不受本协议约束——任何人可以在这份文本上改出自己的版本，标明系修改版即可。协议以中文文本为准，英文译本（`LICENSE.en.md`）仅供参考（第 8.6 条）。
 
 **不溯及既往。** AICPL 只约束依它发布并标注它的作品。此前依 GPL、MIT、BSD、Apache、CC 或其他许可发布的存量作品，不会被自动变更或拉进 AICPL；采用它需要有权权利人的必要同意（见 `LICENSE` 第 2.5 条）。
 
