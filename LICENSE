@@ -106,11 +106,11 @@ Version 0.1 — 草案（Draft）
          义务：第 3.3 款披露；第 4.2 款(甲)(乙)(丙)；适用第 5.2 款。不适用第 4.2 款(丁)。
      三级（实质）：本作品对训练成果的特定能力或总体表现构成显著贡献。
          义务：第 3.3 款披露；第 4.2 款(甲)(乙)(丙)(丁)；适用第 5.2 款。
-     四级（主导）：本作品是训练成果的主要能力来源，或训练成果的权重、输出实质复现本作品。
-         义务：同三级；并适用第 4.5 款的不得降级规则。
+     四级（主导 / 最高互惠区）：受本协议约束的公共表达被实质吸收进训练成果，并随权重、适配器、蒸馏、合成数据、输出或服务继续向下游传递；或者本作品是训练成果的主要能力来源，或训练成果的权重、输出实质复现本作品。
+         义务：同三级；并适用第 4.5 款的完整链路与不得降级规则。
      分发者应当在披露中说明所依据的级别与理由。对级别存在争议，分发者不能依第 3.5 款记录证明其属于较低一级的，按较高一级处理。各级的具体比例与判定指标由后续版本确定（第 8.3 款）。
 
-4.5  训练成果以蒸馏方式产生，或以其他模型生成的数据再训练产生的，不影响本条适用；其分发者仍为第 4 条意义上的分发者，且其传染级别不得低于所蒸馏或再训练之来源训练成果的级别。为本款目的，"吸收"的方式不影响义务的归属。
+4.5  训练成果以微调、适配器、蒸馏、合成数据或其他模型生成的数据再训练产生的，或以权重、输出、服务等方式向下游提供的，不影响本条适用；其分发者或提供服务者仍为第 4 条意义上的分发者，且其传染级别不得低于其来源训练成果的级别。为本款目的，"吸收"与"传递"采用何种载体不影响义务的归属。
 
 
 --------------------------------------------------------------------
@@ -174,8 +174,9 @@ separate licence (3.1) or comply with this licence (3.2) — disclose what was
 used (3.3), keep records (3.5), pass the same terms downstream (5), and if you
 distribute the resulting model, comply with the tier of propagation in 4.4:
 tier 1 (trace) notice only; tier 2 (component) same terms + public release;
-tier 3 (substantial) adds corresponding materials; tier 4 (dominant) cannot
-be lowered by distillation (4.5). The tiers scale how far the condition
+tier 3 (substantial) adds corresponding materials; tier 4 (dominant / highest-reciprocity zone) covers the full chain —
+weights, adapters, distillation, synthetic data, outputs and services — and
+cannot be lowered (4.5). The tiers scale how far the condition
 travels downstream; they do not create tiers of rights. Breach terminates the
 licence automatically (6.1). The licence text itself may be copied freely
 (8.2). The Chinese text governs.
