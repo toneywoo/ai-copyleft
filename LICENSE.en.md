@@ -137,12 +137,12 @@ Section 2  Scope of grant; training is not licensed
      holders able to license that work to decide. This License is not
      GPL-compatible.
 
-2.6  Effect of marking. A marking under this License may be made only by a
-     person entitled to release the work under this License, within the
-     scope of its authority. A marking made without authority produces no
-     license effect under this License and grants the marking party no
-     rights; this Section does not affect the rights of the true rightsholder
-     under the prior license or law.
+2.6  Effect of marking. The license effect of a marking under this License
+     extends only to a marking made by a person entitled to release the
+     work under this License, within the scope of its authority. A marking
+     made without authority produces no license effect under this License
+     and grants the marking party no rights; this Section does not affect
+     the rights of the true rightsholder under the prior license or law.
 
 
 --------------------------------------------------------------------
