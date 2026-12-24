@@ -41,11 +41,12 @@ The drafter is not a lawyer, only common sense. The value of this text is in pos
 | [`LICENSE`](LICENSE) | **AI Copyleft Public License 0.1 draft** (Chinese official text) |
 | [`LICENSE.en.md`](LICENSE.en.md) | **AI Copyleft Public License 0.1 draft** (English official text) |
 | [`docs/analysis.md`](docs/analysis.md) | **Legal and engineering analysis**: condition vs. covenant, why reproduction, the four hops of contagion, three jurisdictions, the US opening, paths for existing works to move over, technical feasibility, weaknesses |
+| [`docs/comparison-aicl.md`](docs/comparison-aicl.md) | **Comparison with AICL**: input-side authorization vs. post-deployment weights/data choice, stage lineage, RAG/evaluation and cure mechanics |
 | [`docs/design-space.md`](docs/design-space.md) | **Design space**: the trade-offs you must decide if writing your own version |
 | [`docs/open-questions.md`](docs/open-questions.md) | **Open questions** (30 items) for lawyers, maintainers and engineers |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | How to take part |
 
-Chinese: [README.zh.md](README.zh.md) · [charter.zh.md](docs/charter.zh.md) · [analysis.zh.md](docs/analysis.zh.md) · [design-space.zh.md](docs/design-space.zh.md) · [open-questions.zh.md](docs/open-questions.zh.md)
+Chinese: [README.zh.md](README.zh.md) · [charter.zh.md](docs/charter.zh.md) · [analysis.zh.md](docs/analysis.zh.md) · [comparison-aicl.zh.md](docs/comparison-aicl.zh.md) · [design-space.zh.md](docs/design-space.zh.md) · [open-questions.zh.md](docs/open-questions.zh.md)
 
 ---
 

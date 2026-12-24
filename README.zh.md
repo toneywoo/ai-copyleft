@@ -41,11 +41,12 @@
 | [`LICENSE`](LICENSE) | **AI Copyleft Public License 0.1 草案**（中文正式文本） |
 | [`LICENSE.en.md`](LICENSE.en.md) | 同上，英文正式文本 |
 | [`docs/analysis.zh.md`](docs/analysis.zh.md) | **法律与工程分析**：条件/承诺、为什么走复制权、传染四跳、三法域现状、美国入口、存量作品转向路径、技术可行性、草案软肋 |
+| [`docs/comparison-aicl.zh.md`](docs/comparison-aicl.zh.md) | **与 AICL 的路径对比**：输入侧授权保留与部署后权重/数据二选一、阶段血缘、RAG/评测和补救机制的差异 |
 | [`docs/design-space.zh.md`](docs/design-space.zh.md) | **设计空间**：自己写一版时必须决定的几个取舍与代价 |
 | [`docs/open-questions.zh.md`](docs/open-questions.zh.md) | **未决问题清单**（30 条），留给律师、维护者、工程师 |
 | [`CONTRIBUTING.zh.md`](CONTRIBUTING.zh.md) | 如何参与 |
 
-English: [README.md](README.md) · [charter.md](docs/charter.md) · [analysis.md](docs/analysis.md) · [design-space.md](docs/design-space.md) · [open-questions.md](docs/open-questions.md)
+English: [README.md](README.md) · [charter.md](docs/charter.md) · [analysis.md](docs/analysis.md) · [comparison-aicl.md](docs/comparison-aicl.md) · [design-space.md](docs/design-space.md) · [open-questions.md](docs/open-questions.md)
 
 ---
 
