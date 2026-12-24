@@ -49,6 +49,44 @@ Opposing counsel is likely to attack, in this order:
 
 Version 0.2 already contains substantial obligations. Version 0.3 should focus on **provability, contract chains, substitute performance, dispute resolution and adoption evidence**, rather than merely repeating anti-circumvention language.
 
+### 4. Closed-loop test for the data-cleaning intermediary path
+
+The test is not whether the cleaner retained the original text. It is whether eight stages connect:
+
+| Stage | Required closure | 0.3 response |
+|---|---|---|
+| 1. Source entry | Datasets, APIs, repositories, vendors and crawls carry license, source, version, access terms and machine-readable identifiers; access breaches may also be governed by contract and data rules. | Sections 2.5, 2.6 and 2.8; manifests and data-processing agreements |
+| 2. Cleaning and processing | Deduplication, filtering, translation, annotation, extraction, aggregation, synthesis, tokenization, vectorization, indexing and retrieval snapshots are identified as reproduction, extraction, adaptation, database exploitation or model processing; contractor and cloud acts are attributed. | Sections 1.4, 1.6, 1.10, 1.3, 2.7 and 2.8 |
+| 3. Derived outputs | Derived datasets, vectors, indexes, snapshots, prompts, evaluation sets, synthetic samples and cleaning rules are classified by protected expression, substantial extraction, facts or independent generation; hashes, versions, lineage and processing steps are retained. | Proposed Sections 1.14, 1.15 and 3.8 |
+| 4. Sale or free distribution | Sale, free transfer, sharing, hosting, APIs, RAG and retrieval services are distribution of protected derived materials or model-processing capabilities, subject to source retention, same-term transfer, no conflicting restrictions and commercial licensing where proprietary terms are sought. | Sections 2.1, 5.1 and proposed 5.4 |
+| 5. Buyer training | Copy ownership, API access or retrieval results do not grant training, fine-tuning, distillation, evaluation, RAG, knowledge-base or model-service rights; the buyer must use Path A or Path B, and commercial training, resale, sublicense and affiliate scope must be express. | Sections 2.2, 2.7, 3.1, 3.2 and proposed 5.4 |
+| 6. Services and outputs | API, chat, Agent, RAG and knowledge-base services that provide reproduced outputs or retrieval capabilities cannot evade obligations by returning text only, withholding weights or relying on a third-party base model; delivered indexes, knowledge bases, adapters and retrieval chains must be reproducible or commercially licensed. | Sections 1.8, 1.12, 4.6 and 4.7 |
+| 7. Evidence and cessation | Cleaners, vendors and buyers retain source, training logs, data manifests, processing records, disclosures, downstream contracts, deletion and withdrawal records; after notice they stop new processing, training, indexing updates, distribution and services and isolate or delete where legally required. | Proposed Sections 3.3, 3.5, 3.8, 3.9 and 6.7 |
+| 8. Non-copyrightable material | Pure facts, general methods, independent generation and information outside database rights cannot be controlled solely through copyright; access contracts, API terms, database rights, confidentiality, personal-information, data-security, unfair-competition and commercial licenses remain necessary. | Proviso to proposed Section 1.14, Section 2.8 and commercial contracts |
+
+The closure standard is not that every cleaned result is an adaptation. It is:
+
+> Whenever a data product or service still carries original expression, substantial extraction, reproducible derived information, model-processing materials or content governed by access and data contracts, the source, training authorization, downstream transfer, disclosure, cessation and remedies must be traceable. Pure facts and independent generation remain outside copyright, while contract and data-compliance rules handle the rest.
+
+If a cleaner removes source identifiers, renames datasets, splits sales, provides only APIs or retrieval results, or uses affiliates and outsourcers to break the contract chain, the response should combine Derived Data Materials definitions, Data Distributor obligations, buyer-training authorization, affiliate and contractor attribution, downstream transfer, evidence preservation, cessation and compensation. A general anti-circumvention sentence is not enough.
+
+### 5. Core path: cleaned or modified materials must continue under the same license chain
+
+The main rule is not to prohibit all data cleaning. It is:
+
+> **Where a dataset, vector store, index, snapshot, knowledge base, prompt, evaluation set or other model-processing material resulting from cleaning, annotation, translation, extraction, aggregation, vectorization, indexing, synthesis or another modification still contains protected expression, substantial data extraction, identifiable source information, Model Processing Materials or information necessary for reproduction, its republication, transfer, sharing, hosting, API access, RAG, knowledge-base or model-service provision must continue through the same license chain.**
+
+The clause should close these points:
+
+1. Within the scope it has the right to license, the Data Processor or Data Distributor grants the relevant Derived Data Materials to recipients under the same terms and retains source, version, license notices and machine-readable metadata.
+2. Recipients that further clean, process, train, fine-tune, evaluate, distill, use RAG, build databases, provide APIs, host services, redistribute or sublicense remain bound by Path A/B, disclosure, complete reproduction, attribution, cessation and anti-circumvention obligations.
+3. The chain cannot be broken by changing formats, removing sources, renaming datasets, splitting sales, delivering only APIs or retrieval results, imposing conflicting terms, or using affiliates, contractors, cloud providers, data intermediaries or reorganization successors.
+4. Obtaining a data copy, API access or retrieval results does not grant training, fine-tuning, distillation, RAG, knowledge-base, model-service, sublicense or data-product resale rights. Without a written commercial license or full Path B compliance, “the data was cleaned” and “the buyer trained it itself” are not defenses.
+5. Where third-party copyright, personal information, trade secrets, data security, access contracts, legal restrictions or technical limitations prevent source attribution, downstream transfer, disclosure, deletion, isolation or substitute materials, the processor or distributor cannot continue Path B merely by saying the data was anonymized or that the buyer is responsible. It must stop the relevant distribution, service, training or index updates, obtain necessary authorization, or obtain a separate commercial license.
+6. Pure facts, general methods, independently generated content and information outside database rights are not automatically infected by copyright. But a data product that still contains protected expression, substantial extraction, identifiable sources or Model Processing Materials, or remains subject to access contracts, API terms, confidentiality, personal-information or data-compliance rules, cannot break the chain merely because it is presented as a new cleaned dataset.
+
+Thus, “same license chain” means that every control node at which covered derived data or model-processing materials are republished, accessed, resold, turned into a service or used for training retains source identification, authorization status, usage conditions, downstream transfer obligations and cessation mechanisms. It does not require mechanically publishing unprotected facts, unauthorized third-party data or personal information that cannot lawfully be disclosed.
+
 ---
 
 ## 2. Candidate clauses for data cleaning and derived-data chains
@@ -95,9 +133,11 @@ A source manifest is not necessarily the original training corpus. Raw corpora u
 
 ### 2.5 Downstream transfer for data intermediaries
 
-Add in Section 5:
+Add the following core transfer rule in Section 5:
 
-> A Data Processor or Data Distributor that distributes Derived Data Materials, datasets, indexes, vector stores, retrieval snapshots, knowledge bases, prompts, evaluation sets or other Model Processing Materials must:
+> **Core transfer rule:** Where a Data Processor or Data Distributor publishes, transfers, shares, hosts, provides access to or makes available as a service Derived Data Materials covered by this License, the recipient's processing, training, fine-tuning, evaluation, distillation, retrieval augmentation, knowledge-base construction, redistribution, sublicensing or model-service use of those materials and resulting Model Processing Materials remains subject to the same terms of this License. Cleaning, format conversion, merging, splitting, annotation, translation, vectorization, indexing, synthesis, generation of retrieval results, or provision only through an API, retrieval interface, RAG, knowledge base or hosted service does not break the license chain, change the license scope or remove downstream obligations. Where legal prohibition, third-party rights, personal information, data security, access contracts, confidentiality or lack of necessary authorization prevents source attribution, downstream transfer, disclosure, deletion, isolation or substitute provision, the relevant entity may not continue distribution, access provision, training or related services under Path B; it must obtain a written commercial license or other necessary authorization, or stop the relevant conduct and bear liability under applicable law.
+
+In addition, a Data Processor or Data Distributor that distributes Derived Data Materials, datasets, indexes, vector stores, retrieval snapshots, knowledge bases, prompts, evaluation sets or other Model Processing Materials must:
 >
 > (a) retain original copyright notices, license notices, source identifiers and necessary machine-readable license metadata;
 >
@@ -109,7 +149,29 @@ Add in Section 5:
 
 A data intermediary that wants a closed data product, prohibited downstream training, restricted redistribution, training-license fees or independent commercial terms must obtain a written commercial license. Whether that license covers affiliates, contractors, cloud providers, API customers, sublicensees, assignees and reorganization successors should be expressly listed; absent express agreement, Section 3.1's default limitations apply.
 
-### 2.6 Independent-facts exception and other legal liability
+### 2.6 Ordinary open-source distribution, corresponding materials and permissively licensed components
+
+Section 5.1 already contains GPL-style transfer obligations for ordinary distribution: a distributor of the Work or an adaptation must license recipients under this License, retain copyright and license notices, provide the license text or a stable link, and cannot add conflicting or stricter restrictions. Section 1.9 also treats network provision of interactive use as distribution. Code, documentation, datasets, model cards, metadata, container images, installers, APIs, hosted services and RAG or knowledge-base services therefore cannot escape Section 5 merely because they are not source code or training results.
+
+Version 0.3 should clarify corresponding materials and network service availability:
+
+> When distributing the source code, datasets, binaries, container images, firmware, installers, models, indexes, knowledge bases, retrieval snapshots, interfaces or other executable or accessible forms of the Work or an adaptation, the distributor should also provide, or make lawfully obtainable, the source code, data formats and samples, build scripts, dependency versions, configuration instructions, API documentation, model or index materials and access routes reasonably necessary for recipients to modify, rebuild, run, verify or reproduce their functionality. Keys, credentials, personal information, trade secrets, third-party data and data restricted by law may be handled through redaction, substitution, confidential review, independent verification or lawful alternative materials. Where legal prohibition, third-party rights, personal-information rules, data security, trade secrets, technical limitations or inability to obtain authorization prevent provision, there is no exemption; the distributor must obtain necessary authorization or alternative materials under Sections 3.4 and 4.2, or stop the relevant distribution, service and model processing.
+>
+> Providing network services, APIs, SaaS, hosted datasets, retrieval interfaces, RAG or model services to the public or to customers constitutes distribution or provision of access under Section 1.9. The provider should make the relevant materials or lawful access routes available through the service interface, documentation, download page or stable address. Temporary copies necessary for internal use, personal use, one-time questions, normal transmission, browsing, security, billing, logging, failure recovery or backup do not automatically trigger this paragraph; provision of access to affiliates, contractors, customers, third parties or the public does.
+
+This should not require disclosure of every backend configuration, credential, customer dataset or third-party proprietary model. The test is whether a recipient can lawfully obtain the components and data needed to understand, modify, rebuild, run, verify and exercise the license. Undisclosed materials should be handled through lawful alternatives, confidential verification, a commercial license or cessation of the service, rather than allowing continued use merely because of trade secrets, personal information or a third-party base model.
+
+The candidate should also clarify aggregation and permissive components:
+
+> This License does not automatically apply to independent works merely aggregated with the Work without copying, extraction, adaptation or substantial functional dependence. The Work, adaptations, Derived Data Materials, indexes, knowledge bases and service chains included in the aggregation remain subject to this License, and the chain cannot be avoided by splitting directories, separate sales, API isolation, layered containers, proxy forwarding, data cleaning or service packaging.
+>
+> Pre-existing works released under MIT, BSD, Apache, ISC or similar permissive licenses are not automatically changed by this License. Until their copyright holders, contributors or authorized successors choose adoption, they remain usable, copyable, modifiable and distributable under their original licenses. When permissively licensed components are incorporated into an AICPL work, required copyright notices, license notices, disclaimers, patent grants or NOTICE files must be retained. The AICPL applies to the adaptation and to portions the AICPL licensor has the right to license, but does not change the rights independently available in the original permissively licensed components.
+>
+> If the same version is released by the rights holder under both AICPL and a permissive license such as MIT, a recipient choosing MIT for that copy is not bound by AICPL training restrictions or same-term transfer obligations. To keep AI-use, data-cleaning, model-service and downstream-transfer constraints effective, the same release should not be dual-licensed as a selectable AICPL/MIT option. The alternatives are AICPL-only release, a commercial license, parallel AICPL and commercial licensing, or retaining permissive terms only for clearly independent third-party components.
+
+MIT and similar licenses are not automatic loopholes for an AICPL chain. They remain effective for code and data still governed by the original permissive license. Once a particular version, modification, dataset, model-processing material or service chain is licensed by an AICPL rights holder under AICPL, the recipient cannot redistribute that covered portion under MIT, BSD or conflicting terms without a commercial license or full Path B compliance. But AICPL cannot retroactively impose itself on upstream MIT works, and it cannot prevent original MIT recipients from continuing under MIT.
+
+### 2.7 Independent-facts exception and other legal liability
 
 Add in Section 1 or 2:
 
@@ -125,7 +187,7 @@ Add in Section 1 or 2:
 
 This limits overbroad claims that would attempt to monopolize facts, ideas and general model capabilities.
 
-### 2.7 Withdrawal, deletion, cessation and downstream notice
+### 2.8 Withdrawal, deletion, cessation and downstream notice
 
 Near Sections 3.2 and 6.1, add:
 
