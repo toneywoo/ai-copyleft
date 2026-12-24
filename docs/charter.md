@@ -171,7 +171,7 @@ Honesty is part of this draft. Every item below may be overturned:
 - **Distillation breaks the chain.** Model A generates data to train model B; provenance disappears at generation. Current clauses bite only through broad definitions and the no-downgrade rule; enforceability is untested.
 - **No precedent says a model is a derivative work.** Section 4 (treatment of Training Results) walks on the contract leg, not the copyright-control leg.
 - **Training data cannot be disclosed item by item.** Only as inventories and ranges.
-- **"Contribution" has no agreed metric.** The contagion tiers have qualitative boundaries only; numbers and metrics are blank.
+- **The strong threshold is high.** Uniform obligations do not tier by contribution: any external evaluation, RAG or index service must fully reproduce the whole chain; where a closed base model or unavailable data cannot support that, only commercial licensing remains. This is the version's trade-off; lower-obligation versions are left for separate release later.
 - **"Fully out of control" automation has no answer.** Attribution when a system exceeds design goals and cannot be stopped has no specific rule.
 - **No lawyer review.** This is a 0.2 draft, not legal advice.
 

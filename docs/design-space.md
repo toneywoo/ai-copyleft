@@ -13,13 +13,13 @@ This page lays out the decisions that have to be made first. Each item gives the
 | What to reserve | (a) only "reproduction for training is outside the grant"; (b) reserve, plus conditions such as disclosure; (c) disclosure only, no reservation | (b): reservation is the premise, obligations are conditions |
 | Legal hook | Scope of the grant (reproduction right) / contractual covenant / both | Both, with the scope of the grant first |
 | Who bears the obligations | Trainer / distributor / service provider / downstream recipient | Trainer and distributor; service providers treated as distributors (now express in Sections 1.7 and 4.5) |
-| Tiering | None / two tiers / four tiers | Four tiers |
+| Tiering | None / two tiers / four tiers | None in this version; uniform strong obligations |
 | Enforcement and governance | Automatic termination / notice-and-cure / registration / no enforcement body | Automatic termination + 30-day cure; no enforcement body |
 
 ## 1. What to reserve
 
 - **Reserve only (a)**: shortest, easiest to explain, closest to "all rights reserved by default." Cost: no disclosure or pass-through; the only question is whether the training copies were separately licensed, and proof and enforcement rest entirely on litigation.
-- **Reserve plus conditions (b)**: this draft's choice. Reservation is the gate; disclosure, same-terms licensing, public release and corresponding materials are tiered conditions. Cost: the heavier the obligations, the weaker the enforceability and the higher the barrier to adoption; public release of the Training Result (including weights) and "corresponding materials" are the two heaviest clauses in the text.
+- **Reserve plus conditions (b)**: this draft's choice. Reservation is the gate; disclosure, records, same-terms licensing, public release of a fully reproducible result and corresponding materials are uniform conditions. Cost: the heavier the obligations, the weaker the enforceability and the higher the barrier to adoption; public release of the Training Result (including weights) and "corresponding materials" are the two heaviest clauses in the text.
 - **Disclosure only (c)**: closer to the US CLEAR / TRAIN bills and CC Signals' SourceConnection. It is easy to align with legislation and industry practice; the cost is that it does not stop training, only makes it visible, and it needs a registry or platform cooperation.
 
 When changing this: reservation (a) and disclosure (c) can coexist, but do not make disclosure a precondition of permission, or you slide back to "approve first, train later" and lose the difference that conditions apply automatically.
@@ -35,17 +35,17 @@ When changing this: reservation (a) and disclosure (c) can coexist, but do not m
 
 - **Trainer**: closest to the act, but only useful if you can find and prove it.
 - **Distributor**: the main bearer in this draft. Distribution is visible and traceable (weights, adapters, checkpoints, services).
-- **Service provider**: Section 1.9 counts "making available to the public for interactive use over a network" as distribution, and Section 4.5 now expressly says "a provider of services remains a distributor." On the current text, a provider delivering a Training Result by API triggers Section 4.2; Section 4.2(C) requires, from tier 2, public release of the Training Result including weights, parameters and other necessary materials sufficient to load, run and reproduce all functionality of the Training Result, and an API alone does not satisfy it; distributing a Training Result also presupposes that recipients can fully reproduce it under Section 1.12, failing which distribution under Path B is not permitted. Whether later versions should relax this is left to open questions 10 and 32.
+- **Service provider**: Section 1.9 counts "making available to the public for interactive use over a network" as distribution, and Section 4.5 now expressly says "a provider of services remains a distributor." On the current text, a provider delivering a Training Result by API triggers Section 4.2; Section 4.2(C) requires public release of the Training Result including weights, parameters and other necessary materials sufficient to load, run and reproduce all functionality of the Training Result, and an API alone does not satisfy it; distributing a Training Result also presupposes that recipients can fully reproduce it under Section 1.12, failing which distribution or external service under Path B is not permitted. Whether later versions should relax this or offer a separate lower-obligation version is left to open questions 10 and 32.
 - **Affiliates and subcontractors**: Section 1.3 brings Affiliates that control, are controlled by or are under common control with you, and contractors, subcontractors and cloud providers, into "You"; their acts are deemed yours. Section 3.7 bars evasion by swapping entities, clouds, API resale, asset transfers or reorganization. The cost is privity: an Affiliate that has not accepted the License is not automatically a party, and what is enforceable is a breach claim against the contracting party, so Affiliates must accept the License or sign a commercial license before using the Work in their own name.
 - **Downstream recipient**: Section 6.6 protects good-faith recipients: where an upstream party is deemed never to have obtained a license under Section 3.6, their authorization is unaffected. The cost is that Section 3.6 deters the false discloser and knowing downstream, not the good-faith recipient.
 - **How to choose**: placing duties on the person closest to the model or on the person closest to the revenue decides whether the clause can be enforced — and whether small projects are scared off. Most variants will pick only one or two of these actors.
 
 ## 4. Whether to tier
 
-- **No tiers (0/1)**: one work in, the whole model under one set of obligations. The problem is not that it is too strict but that **nothing can be released**: a model typically mixes works under incompatible licenses, and 0/1 contagion makes every model undistributable by anyone. That is a prohibition, not copyleft.
-- **Two tiers**: trace (light obligations, without public release or corresponding materials) and substantial (full obligations). Easiest to explain and closest to measurable; the cost is that there is no place for the middle ground (component).
-- **Four tiers**: this draft's choice: trace / component / substantial / dominant. Obligations escalate; Section 4.5 applies to every tier, and no tier may be lowered through retraining, distillation, adapters, synthetic data or services. The cost is that "contribution" has no agreed metric; tiers are self-reported, and in dispute the higher tier applies — the biggest weakness the draft itself admits (open question 26).
-- **How to measure**: share, share after dedup, capability attribution and output similarity each measure something different. If you are writing a version for your own use, keep only the dimension you can actually measure; do not copy four tiers by reflex.
+- **This version: no tiers (uniform strong obligations)**. Once the Work enters Training, obligations do not vary by share, purpose, contribution or separability of modules; any external distribution of a Training Result or provision of an Affected Service must perform all of Section 4.2 and satisfy Full Reproducibility. The early 0.2 draft had four tiers (trace/component/substantial/dominant), but tiers 1 and 2 did not require public release or corresponding materials, directly conflicting with "any external distribution must be fully reproducible" and being invoked to refuse opening; the old Section 4.4 also allowed "separable parts" to be graded separately, reopening the adapter-only gap. The strong version removes all lower tiers.
+- **Why two/four tiers no longer sit inside one license**: lower tiers (disclosure-only evaluation/RAG, component tier without corresponding materials) are indeed easier to adopt, but they are a different bargain and belong in a separate light license, not as exceptions inside the strong one. Mixing them makes enforcement first argue about "which tier applies" and explains the mutually exclusive clause away.
+- **Cost**: "contribution" no longer needs measurement, but the threshold is high — evaluation, RAG and index services provided externally must also fully reproduce the whole chain; where a closed base model or unavailable data cannot support that, only a Section 3.1 commercial license remains. This is the strong version's choice.
+- **How to measure**: this version does not measure by tier; disclosure still requires share range, stage and scale. If a lower-obligation version is released later, metrics such as share, share after dedup, capability attribution or output similarity can be determined separately; do not copy them into the strong version.
 
 ## 5. Enforcement and governance
 
@@ -69,12 +69,12 @@ If all you want is to state a position, three clauses are enough; there is no ne
 2. A distributor of a Training Result produced under this license shall offer it on the same terms and retain source attribution;
 3. No warranty; breach terminates.
 
-These three keep the core proposition; the cost is no tiering, no disclosure, no downstream protection — every specific question is left to be added in use.
+These three keep the core proposition; the cost is no lower-obligation track, no disclosure, no downstream protection — every specific question is left to be added in use.
 
 ## Three ways to write it badly
 
 - **Write it as a prohibition**: unconditionally requiring everything to be open makes models with mixed licenses undistributable; the end is not protecting public knowledge but nobody daring to use it.
-- **Unmeasurable obligations**: everyone self-reports tiers and every metric measures something else, so the clause is only a confession; keep at least one dimension you can prove.
+- **Unsustainable obligations**: set the threshold too high with no low-obligation exit, and adopters will all drift to commercial licensing; either accept low adoption or release an explicit lower-obligation version — do not secretly tier inside the same text.
 - **Put identity into the operative rule**: making "closed source" the rule's criterion conflicts with "the license applies equally to everyone"; keep mobilizing language in the manifesto, not in the obligations.
 
 ---
