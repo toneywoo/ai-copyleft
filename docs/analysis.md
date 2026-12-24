@@ -326,7 +326,7 @@ Written down so the next discussion can edit directly:
 
 - **Section 2.2** can be bypassed in fair-use jurisdictions; in the US its force may be only contract law.
 - **Section 4.4 carries uniform strong obligations and a high threshold for external services.** Any evaluation, RAG or index service provided externally must fully reproduce the whole chain; where a closed base model or unavailable data prevents that, only commercial licensing remains. This will push some users away — a deliberate trade-off of this version; lower-obligation versions are left for separate release later.
-- **LICENSE Section 4.2** leans on "the model is a derivative work" or on contractual promise; the former has no precedent, the latter binds only signatories.
+- **LICENSE.en.md Section 4.2** leans on "the model is a derivative work" or on contractual promise; the former has no precedent, the latter binds only signatories.
 - **Section 3.3 disclosure** can only be inventory-level, not item-by-item.
 - **Section 4.5** distillation clause has no verified enforcement.
 - **Conflict with the OSI definition** (a license must allow any field of use); this license does not seek OSI approval and does not call itself open source.

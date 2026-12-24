@@ -80,4 +80,4 @@
 
 ---
 
-相关：[总纲](charter.zh.md) · [法律与工程分析](analysis.zh.md) · [未决问题](open-questions.zh.md) · [协议文本](../LICENSE)
+相关：[总纲](charter.zh.md) · [法律与工程分析](analysis.zh.md) · [未决问题](open-questions.zh.md) · [协议文本](../LICENSE.zh.md)（[英文](../LICENSE.en.md)）

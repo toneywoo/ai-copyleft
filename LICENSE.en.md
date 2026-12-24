@@ -3,7 +3,8 @@ Version 0.2 — Draft
 December 2026
 
 This is a discussion draft, not reviewed by counsel, and not legal advice.
-The Chinese text in LICENSE and this English text are both official texts
+The English text in LICENSE.en.md is the default version. The English and
+Chinese texts in LICENSE.en.md and LICENSE.zh.md are both official texts
 and are both in effect (Section 8.6).
 
 Copyright (c) 2026 toneywoo
@@ -12,13 +13,13 @@ released under version 0.2 (draft) of this License.
 
 [Usage note — not part of the terms]
 The Chinese and English texts of this License are both official; when adopting
-it, include both LICENSE and LICENSE.en.md (or state where the other text can
-be found) so both can be cited together.
-Place the full text in the LICENSE file at the project root; add to the head
-of each source file:
+it, include both LICENSE.en.md and LICENSE.zh.md (or state where the other text
+can be found) so both can be cited together.
+Place the full text at the project root as LICENSE.en.md and LICENSE.zh.md;
+add to the head of each source file:
 
     Copyright (c) <year> <holder>
-    Licensed under AI Copyleft Public License 0.2 (draft), see LICENSE.
+    Licensed under AICPL 0.2 (draft), see LICENSE.en.md or LICENSE.zh.md.
 
 and make sure the documentation carries the same notice.
 

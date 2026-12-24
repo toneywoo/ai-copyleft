@@ -80,4 +80,4 @@ These three keep the core proposition; the cost is no lower-obligation track, no
 
 ---
 
-See also: [Charter](charter.md) · [Analysis](analysis.md) · [Open questions](open-questions.md) · [License text](../LICENSE)
+See also: [Charter](charter.md) · [Analysis](analysis.md) · [Open questions](open-questions.md) · [License text](../LICENSE.en.md) ([Chinese](../LICENSE.zh.md))
