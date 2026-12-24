@@ -5,7 +5,7 @@
 Working name, provisional. This is Draft 0.2, December 2026.  
 Languages: [中文](README.zh.md) | **English**
 
-Everything in this repository is released under the [AI Copyleft Public License 0.2 (draft)](LICENSE.en.md) — the [English](LICENSE.en.md) (default) and [Chinese](LICENSE.zh.md) texts are both official and effective simultaneously.
+Everything in this repository is released under the [AI Copyleft Public License 0.2 (draft)](LICENSE.en.md). The license is provided in [English](LICENSE.en.md) and [Chinese](LICENSE.zh.md).
 
 > **Root goal: stop closed models from using public knowledge at no cost.** This is not a ban on closed models, nor on commercial use; it is making "take the public accumulation and close the door" no longer a zero-cost path. Every clause, amendment or proposal is judged first by whether it makes that zero-cost path more expensive.
 
@@ -44,8 +44,8 @@ The drafter is not a lawyer, only common sense. The value of this text is in pos
 | File | Contents |
 |---|---|
 | [`docs/charter.md`](docs/charter.md) | **Charter**: why we start, what we inherit, the core contradiction, long-term goals, the attribution chain, automation and RSI, non-goals, boundaries we admit, manifesto |
-| [`LICENSE.en.md`](LICENSE.en.md) | **AI Copyleft Public License 0.2 draft** (English official text, default) |
-| [`LICENSE.zh.md`](LICENSE.zh.md) | **AI Copyleft Public License 0.2 draft** (Chinese official text) |
+| [`LICENSE.en.md`](LICENSE.en.md) | **AI Copyleft Public License 0.2 draft** (English text) |
+| [`LICENSE.zh.md`](LICENSE.zh.md) | **AI Copyleft Public License 0.2 draft** (Chinese text) |
 | [`docs/analysis.md`](docs/analysis.md) | **Legal and engineering analysis**: condition vs. covenant, why reproduction, the four hops of contagion, three jurisdictions, the US opening, paths for existing works to move over, technical feasibility, weaknesses |
 | [`docs/comparison-aicl.md`](docs/comparison-aicl.md) | **Comparison with AICL**: input-side authorization vs. post-deployment weights/data choice, stage lineage, RAG/evaluation and cure mechanics |
 | [`docs/design-space.md`](docs/design-space.md) | **Design space**: the trade-offs you must decide if writing your own version |
@@ -112,6 +112,10 @@ Everything here — this README and every document under `docs/` — is released
 That means: you may read, quote and distribute it; **if you want to train on it, it likewise falls outside Section 2** and you must go through Section 3. Using it as a fixed prompt, knowledge base, retrieval-augmented corpus, model service, or persistent index/cache/tokenization for model purposes is also addressed by Section 2.7; personal reading, retrieval and one-off questions, and temporary caching needed for transmission, browsing, security or backup, are excepted. Documents included.
 
 The license text may be copied for adoption, citation, commentary, teaching and modification under Section 8.2, but model processing under Section 2.7 remains subject to that section. Anyone can write their own version from it, as long as a modified version says so.
+
+### Copyright and release note
+
+For drafting, revision, interpretation, publication and the maintainers' external dispute handling, this repository uses the Chinese text as its working text; English is a reading companion. This is the repository's own copyright and release arrangement, not an AICPL license term, and it does not decide which language an adopter uses for its own project.
 
 **No retroactive effect.** AICPL binds only works released and marked under it. Existing works released under GPL, MIT, BSD, Apache, CC or any other license are not automatically amended or pulled into AICPL; adopting it requires the necessary consent of the rights holders (LICENSE.en.md 2.5).
 

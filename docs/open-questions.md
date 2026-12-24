@@ -36,7 +36,7 @@ Ordered by "what blocks us soonest."
 
 18. **Who may amend the license?** Currently "project maintainers"; needs a clearer process.
 19. **Versioning**: released versions remain valid; how are new versions adopted?
-20. **Language versions and enforceability**: with multiple language texts and localized versions simultaneously effective and the user able to choose (see LICENSE.en.md 8.6), does that affect incorporation or valid notice in jurisdictions where neither language is local? For counsel-reviewed local versions in major markets, how should their territory be marked and differences from the general texts handled?
+20. **Language versions and enforceability**: the current AICPL text intentionally leaves language versions, adopter choice and conflicts unregulated; the README only states the maintainers' own Chinese working-language arrangement. If counsel-reviewed jurisdiction-specific official versions are later issued, how should their territory, relationships, notice methods and conflict rules be marked?
 
 ## V. Disputes not written into the terms
 

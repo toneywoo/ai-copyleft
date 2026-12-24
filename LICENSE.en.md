@@ -3,23 +3,16 @@ Version 0.2 — Draft
 December 2026
 
 This is a discussion draft, not reviewed by counsel, and not legal advice.
-The English text in LICENSE.en.md is the default version. The English and
-Chinese texts in LICENSE.en.md and LICENSE.zh.md are both official texts
-and are both in effect (Section 8.6).
 
 Copyright (c) 2026 toneywoo
 All content in this repository in which the copyright holder holds rights is
 released under version 0.2 (draft) of this License.
 
 [Usage note — not part of the terms]
-The Chinese and English texts of this License are both official; when adopting
-it, include both LICENSE.en.md and LICENSE.zh.md (or state where the other text
-can be found) so both can be cited together.
-Place the full text at the project root as LICENSE.en.md and LICENSE.zh.md;
-add to the head of each source file:
+Add to the head of each source file:
 
     Copyright (c) <year> <holder>
-    Licensed under AICPL 0.2 (draft), see LICENSE.en.md or LICENSE.zh.md.
+    Licensed under AICPL 0.2 (draft).
 
 and make sure the documentation carries the same notice.
 
@@ -703,16 +696,3 @@ Section 8  Draft status, versions and miscellaneous
 
 8.5  If any provision is held invalid or unenforceable, the validity of the
      remaining provisions is unaffected.
-
-8.6  The Chinese and English texts of this License are both official and
-     effective simultaneously. The project maintainers may issue further
-     official versions in other languages or for specific jurisdictions,
-     marked with their scope of application; such a version is effective
-     simultaneously with the general texts within the marked scope.
-     Translations not marked as official are for reference only and do not
-     constitute terms. A user shall select one official text as a whole for a
-     particular Work and its particular version and use relationship; where
-     official texts differ, the user may choose the text more favorable to
-     the user as a whole, but may not select provisions piecemeal from
-     different texts. Once selected, that text applies to all of the user's
-     relations concerning that version of the Work.

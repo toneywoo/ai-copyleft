@@ -17,7 +17,7 @@
 | 名称 | AI Copyleft Public License 0.2（草案） | AI Copyleft License v0.1 Public Draft |
 | 仓库 | [toneywoo/ai-copyleft](https://github.com/toneywoo/ai-copyleft) | [Andy7yan/ai-copyleft-license](https://github.com/Andy7yan/ai-copyleft-license) |
 | 公开时间信息 | 本文撰写时为 2026 年 12 月；基线提交 `e88d60f` | 仓库创建于 2026-12-22 01:13 UTC，即北京时间 2026-12-22 09:13 |
-| 文本与文档许可 | 仓库内容依 AICPL 0.2 草案发布；中英文均为正式文本 | AICL 许可证文本和文档依 CC BY 4.0 发布；仓库中的其他材料以其各自声明为准 |
+| 文本与文档许可 | 仓库内容依 AICPL 0.2 草案发布；协议提供中英文文本，不规定语言选择或冲突规则，仓库维护安排另见 README 版权与发布声明 | AICL 许可证文本和文档依 CC BY 4.0 发布；仓库中的其他材料以其各自声明为准 |
 | 法律确定性 | 明确承认美国合理使用、合同成立、中欧美法律适用和权重/输出侵权认定等仍有不确定性 | 明确表示尚未经过生产级法律验证，不声称获得 OSI 批准或保证可执行；权重版权、下游权利、隐私和第三方数据等问题仍待解决 |
 
 ## 3. AICL 的主要路径

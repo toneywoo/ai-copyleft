@@ -2,17 +2,16 @@ AI Copyleft Public License (AICPL)
 Version 0.2 — 草案（Draft）
 2026 年 12 月
 
-本协议为讨论稿，未经法律审查，不构成法律意见。本仓库以英文文本 LICENSE.en.md 为默认版本，中文文本见 LICENSE.zh.md；两份文本均为正式文本、同时有效（第 8.6 条）。
+本协议为讨论稿，未经法律审查，不构成法律意见。
 
 Copyright (c) 2026 toneywoo
 本仓库中由该权利人享有著作权的全部内容，依本协议 0.2 版（草案）发布。
 
 【使用说明，不属于条款】
-本协议的中文与英文文本均为正式文本；采用时建议同时附上 LICENSE.en.md 与 LICENSE.zh.md（或注明另一文本的地址），使两者可同时被引用。
-将本协议全文置于项目根目录的 LICENSE.en.md 与 LICENSE.zh.md 文件；在每个源文件头部加：
+在每个源文件头部加：
 
     Copyright (c) <year> <holder>
-    Licensed under AI Copyleft Public License 0.2 (draft), see LICENSE.en.md or LICENSE.zh.md.
+    Licensed under AI Copyleft Public License 0.2 (draft).
 
 并确认文档中亦有同样的声明。
 
@@ -211,40 +210,3 @@ Copyright (c) 2026 toneywoo
 
 8.5  本协议任何条款被认定为无效或不可执行的，不影响其他条款的效力。
 
-8.6  本协议的中文与英文文本均为正式文本，同时有效。项目维护者可另行发布其他语言或特定法域的正式版本，并标明适用范围；该版本在标注范围内与通用文本同时有效。未标明为正式版本的译本仅供参考，不构成条款。使用者应就特定作品及其特定版本、特定使用关系整体选择适用一个正式文本；正式文本之间不一致的，使用者可就整份文本选择对其更有利者，但不得逐条挑选适用。选定后，该文本适用于该使用者与该版本作品有关的全部关系。
-
-
---------------------------------------------------------------------
-以下英文摘要仅便于快速理解，不用于解释条款；完整英文正式文本见 LICENSE.en.md，解释与冲突规则见第 8.6 条。
-
-English summary (non-binding, for reference only)
---------------------------------------------------------------------
-
-You may copy, adapt and distribute the Work. Copies made for training are
-NOT licensed: they fall outside the grant in 2.2. To train, you either sign a
-separate licence (3.1) or choose Path B and comply with this licence (3.2) —
-disclose what was used (3.3), keep records (3.5), pass the same terms
-downstream (5), and if you distribute the resulting model, comply with all
-obligations in 4.2: attribution and same-terms downstream licensing, public
-release of the Training Result including weights, parameters and other
-materials sufficient for full reproduction, and corresponding materials. No
-obligation may be lowered, split or evaded through fine-tuning, adapters,
-distillation, synthetic data, outputs, services or separate modules (4.4,
-4.5). Rights are granted
-only within what the Licensor holds or may license (1.1); anyone distributing
-a Training Result must make it fully reproducible by recipients (1.12, 4.2)
-and may not split, condition or withdraw it by invoking third-party rights
-(4.2, 5.2). A third-party model merely evaluated or retrieved from is an
-Affected Service, not a Training Result, and its weights need not be opened;
-but a delivered index, adapter, checkpoint, retrieval pipeline or service
-that cannot be fully reproduced without a base recipients cannot lawfully
-obtain may not be provided under Path B (1.8, 1.12, 4.7). Evaluation
-reports, metrics and articles are not themselves Training Results, though
-materials they embed remain governed (1.7, 4.4). Serving Reproducing Outputs
-through an API or chat service is an Affected Service and does not evade
-full reproduction (4.6, 4.7). Original corpora unrelated to reproduction
-need not be opened, but derived data and pipelines needed to reproduce are
-covered (1.10, 4.2). Model processing that is not Training requires a
-separate written licence (2.7, 3.1). Breach terminates the licence
-automatically (6.1). The licence text itself may be copied freely (8.2). The
-Chinese and English texts are both official; see 8.6.

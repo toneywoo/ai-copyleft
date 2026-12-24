@@ -4,7 +4,7 @@
 
 工作名称，暂定。讨论稿（Draft 0.2），2026 年 12 月。
 
-本文说明思想根源、现实矛盾、价值立场与目标，不写成条款。条款见 [`../LICENSE.zh.md`](../LICENSE.zh.md)（中文）与 [`../LICENSE.en.md`](../LICENSE.en.md)（英文，默认），两者均为正式文本、同时有效；法律与工程约束见 [`analysis.md`](analysis.zh.md)；未决问题见 [`open-questions.md`](open-questions.zh.md)。
+本文说明思想根源、现实矛盾、价值立场与目标，不写成条款。条款同时提供 [`中文文本`](../LICENSE.zh.md) 与 [`英文文本`](../LICENSE.en.md)；本仓库维护者的中文工作语言说明见 README 的版权与发布声明。法律与工程约束见 [`analysis.md`](analysis.zh.md)；未决问题见 [`open-questions.md`](open-questions.zh.md)。
 
 > **根本目的：阻止闭源模型无代价地使用公共知识。** 不是禁止闭源，也不是禁止商用；是让“拿了公共积累就关门”不再是一条零成本的路。这也是评判本纲领、许可条款与后续修订的第一标准。
 
