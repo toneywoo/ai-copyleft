@@ -147,6 +147,38 @@ Section 2  Scope of grant; training is not licensed
      and grants the marking party no rights; this Section does not affect
      the rights of the true rightsholder under the prior license or law.
 
+2.7  Model processing, prompts and caching. The reproduction, adaptation and
+     distribution license granted by Section 2.1 does not cover the
+     following model processing or commercial uses unless a separate
+     written license is obtained under Section 3.1; where the conduct
+     constitutes Training under Section 1.5, the licensee may also
+     comply with Section 3.2:
+
+     (a) using all or a substantial part of the Work for training,
+         fine-tuning, distillation, alignment, evaluation, retrieval
+         augmentation, vector indexing, knowledge-base construction,
+         synthetic-data generation, or other processing aimed at model
+         capability;
+
+     (b) using the Work as a system prompt, fixed instruction, prompt
+         template, few-shot example, agent rule, built-in product prompt,
+         or a component of a model service;
+
+     (c) persistent caching, reproduction, storage, tokenization,
+         embedding, indexing, or creation of searchable copies for the
+         foregoing purposes.
+
+     Making necessary copies for personal reading, retrieval, commentary,
+     teaching, or asking a one-off question to a model is not deemed
+     Training under Section 1.5 and does not trigger the Training license
+     obligations in Section 3; however, this sentence does not apply where
+     the Work is provided to others through a model service, retrieval
+     augmentation, knowledge base, agent, or built-in product feature.
+     Temporary caching, logs and backups necessary for normal
+     transmission, browsing, security, billing, troubleshooting or
+     disaster recovery, and not used for the model purposes above, do not
+     breach this Section.
+
 
 --------------------------------------------------------------------
 Section 3  Two paths to training, and disclosure
@@ -365,10 +397,15 @@ Section 8  Draft status, versions and miscellaneous
 8.1  This License is draft version 0.1, not reviewed by counsel and not
      legal advice; adopters assume all risk.
 
-8.2  The text of this License itself may be freely copied, distributed,
-     cited and modified, not subject to its own terms, solely to facilitate
-     adoption; a modified version shall be identified as modified and shall
-     not be presented as the official AICPL text.
+8.2  The text of this License itself may be freely copied, distributed and
+     modified for purposes of adoption, citation, commentary, teaching or
+     modification; a modified version shall be identified as modified and
+     shall not be presented as the official AICPL text. The free-use
+     arrangement in this Section does not apply to use of the License text
+     for Training, model services, retrieval augmentation, knowledge
+     bases, fixed prompts or other model processing under Section 2.7,
+     except for copies necessary for adoption, citation, commentary,
+     teaching or one-off questions.
 
 8.3  Matters left open for later versions include: ratios and metrics for
      each contagion tier (Section 4.4); periods for disclosure and records;
