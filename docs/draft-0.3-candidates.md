@@ -201,6 +201,8 @@ Near Sections 3.2 and 6.1, add:
 
 ## 3. Adversarial enforcement and remedies
 
+> **Maintainer position, 25 December 2026:** AICPL is not designed to guarantee winning every case, nor is it a litigation manual. Deterrence primarily comes from the default absence of a license, Training and data-chain conditions, disclosure and records, cessation and deletion, automatic termination, same-term downstream transfer and commercial licensing. Detailed litigation or arbitration mechanics—such as audits, burden-of-proof shifts, liquidated damages, interim measures, governing law, arbitration, jurisdiction or service of process—should not be imposed as uniform license terms on every open-source adopter. Where needed, they belong in separate commercial contracts, data-processing agreements or a future legally reviewed version. Items 3.2, 3.3, 3.6, 3.7 and 3.8 below are retained only as discussion history and are not adopted in the 0.3 license text. The substantive rules in 3.4 and 3.5 concerning entity attribution, cessation, deletion and substitute performance have partly entered 0.3; contract lists, indemnities, audits and dispute resolution remain for commercial agreements.
+
 ### 3.1 License formation, notice and adoption evidence
 
 Expand Sections 2.5 and 2.6:
@@ -301,17 +303,17 @@ This does not force retroactive migration of existing open-source projects; it e
 
 | Topic | Proposed location | Relationship to 0.2 |
 |---|---|---|
-| Derived Data Materials, Data Processor, Data Distributor | New Section 1 definitions | Expands Sections 1.4, 1.6 and 1.10 |
-| Cleaning, indexing, RAG, data services and indirect distribution | Sections 2.7–2.8 | Extends model-processing rules to data products and intermediaries |
-| Data lineage, source manifests and processing records | Sections 3.3, 3.5 and 3.8 | Moves from result disclosure to verifiable data-flow evidence |
-| Downstream transfer for data products | Sections 5.1, 5.2 and 5.4 | Covers datasets, indexes, retrieval materials and API services |
-| Buyer training rights, commercial licenses and resale boundaries | Sections 3.1 and 5.4 | Clarifies that ownership of a copy does not grant training or sublicensing rights |
-| Personal data, third-party data and impossibility | Sections 3.2, 3.4 and 4.2 | Adds substitute performance, isolation, deletion, confidential review and cessation |
-| Affiliates, outsourcing, cloud, data vendors and reorganization | Sections 1.3, 3.1 and 3.7 | Adds entity lists, joinder, transfer restrictions and commercial contracts |
-| Evidence preservation, limited audit and compliance statements | Sections 3.5 and 6.7 | Avoids unlimited audit rights and emphasizes minimum necessary access |
-| Remedies, liquidated damages and interim measures | New Section 6 provisions | Separates statutory remedies from commercial penalties |
-| Governing law, jurisdiction, arbitration and service | Section 8.6 or a standalone dispute clause | Replaces the open item in Section 8.3; forum and institution remain pending |
-| Multi-contributor authorization and CLA evidence | Sections 2.5, 2.6 and 8.7 | Strengthens the rights chain before adoption |
+| Derived Data Materials, Data Processor, Data Distributor | New Section 1 definitions | Adopted in 0.3; expands Sections 1.4, 1.6 and 1.10 |
+| Cleaning, indexing, RAG, data services and indirect distribution | Sections 2.7–2.8 | Adopted in 0.3; extends model-processing rules to data products and intermediaries |
+| Data lineage, source manifests and processing records | Sections 3.3, 3.5 and 3.8 | Adopted in 0.3 through disclosure, source lists, record retention, withdrawal/deletion and cessation |
+| Downstream transfer for data products | Sections 5.1–5.2 | Adopted in 0.3; covers datasets, indexes, retrieval materials and API services |
+| Buyer training rights, commercial licenses and resale boundaries | Sections 3.1 and 5.2 | Adopted in 0.3; clarifies that ownership of a copy does not grant training or sublicensing rights |
+| Personal data, third-party data and impossibility | Sections 3.2, 3.4, 3.8 and 4.2 | Adopted in 0.3 for cessation, deletion, isolation, lawful substitutes and commercial licensing; separate data-processing agreements remain necessary |
+| Affiliates, outsourcing, cloud, data vendors and reorganization | Sections 1.3, 3.1 and 3.7 | Entity attribution, anti-circumvention and transfer restrictions are adopted; detailed entity lists, indemnities, audits and reorganization contracts remain for commercial agreements |
+| Evidence preservation, limited audit and compliance statements | Section 3.5 only for reasonable record summaries | **Audit, evidence preservation, third-party verification or remote-scanning mechanics are not in 0.3**; where needed, use commercial contracts subject to privacy, data-security and proportionality limits |
+| Remedies, liquidated damages and interim measures | Section 6 retains general remedies and termination | **No unified liquidated damages, damages formula, injunctive or preservation clause is added**; statutory remedies apply under applicable law, while commercial fees and compensation are separately negotiated |
+| Governing law, jurisdiction, arbitration and service | Section 8.3 remains open | **0.3 chooses no governing law, forum, arbitration institution, service rule or cross-border enforcement mechanism**; adopters and commercial contracts may choose, and future license additions require legal review |
+| Multi-contributor authorization and CLA evidence | Sections 2.5–2.6 retain principle-level requirements | **0.3 does not add a CLA, contributor warranty, signature process or complete evidence checklist**; rights-chain verification remains a project-level adoption process or separate CLA/document |
 
 Numbering is provisional and should be adjusted after the table of contents and cross-references are updated.
 
@@ -326,10 +328,10 @@ Numbering is provisional and should be adjusted after the table of contents and 
    Do not treat all synthetic data as a Training Result. Assess whether it copies, extracts, simulates or contains protected expression, source information or reproducible materials.
 
 3. **Should unified liquidated damages or a calculation formula be set?**  
-   Open-source Path B is better suited to actual damages, reasonable enforcement costs and statutory remedies; license fees, training-volume charges and API revenue shares belong in commercial contracts.
+   The 0.3 decision is **not to set them**. The open-source license retains statutory remedies, automatic termination, cessation duties and necessary records; license-fee multiples, training-volume charges, API revenue shares, continuing-infringement fees or liquidated damages belong in separate commercial contracts based on deal size and parties.
 
 4. **Court or arbitration?**  
-   For mainly Chinese users, Chinese courts or arbitration may be assessed. For cross-border enforcement and international model companies, neutral arbitration seats such as Hong Kong or Singapore may be considered.
+   Version 0.3 **does not choose for all adopters**, and Section 8.3 leaves governing law and dispute resolution open. Courts, arbitration institutions, governing law, service, interim measures and cross-border enforcement may be agreed separately by adopters or in commercial contracts; any future license clause requires jurisdictional, standard-term and cross-border-enforcement review.
 
 5. **Should machine-readable source and training restrictions be required?**  
    Yes, but allow community standards, JSON-LD, SPDX, custom manifests, model cards, data cards or other formats rather than locking into one tool.
@@ -344,6 +346,7 @@ Numbering is provisional and should be adjusted after the table of contents and 
 - Do not define every cleaned dataset, statistical fact, general parameter or model output as a derivative work.
 - Do not require publication of raw personal data, trade secrets, confidentially restricted data or unavailable third-party base weights.
 - Do not create unlimited audit, remote-scanning or raw-data-delivery rights.
+- Do not write burden-of-proof shifts, unified liquidated damages, damages formulas, jurisdiction or arbitration, service of process, evidence preservation or behavioral preservation into uniform open-source obligations; leave them to applicable law, separate commercial contracts or a legally reviewed future version.
 - Do not make every minor disclosure defect immediately and permanently non-curable; the non-intentional 30-day cure mechanism in Section 6.2 remains useful.
 - Do not claim that a standalone "training right" has been expressly recognized in every jurisdiction. The safer formulation is that the licensor has not granted copying, extraction, storage, indexing or service rights needed for training, and may allocate them through license scope, access terms and contracts.
 - Do not describe AICPL as litigation-validated in the United States, Europe, China or any other jurisdiction.

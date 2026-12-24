@@ -48,7 +48,7 @@ The drafter is not a lawyer, only common sense. The value of this text is in pos
 | [`LICENSE.en.md`](LICENSE.en.md) | **AI Copyleft Public License 0.3 draft** (English text; reference translation) |
 | [`docs/analysis.md`](docs/analysis.md) | **Legal and engineering analysis**: condition vs. covenant, why reproduction, the four hops of contagion, three jurisdictions, the US opening, paths for existing works to move over, technical feasibility, weaknesses |
 | [`docs/comparison-aicl.md`](docs/comparison-aicl.md) | **Comparison with AICL**: input-side authorization vs. post-deployment weights/data choice, stage lineage, RAG/evaluation and cure mechanics |
-| [`docs/draft-0.3-candidates.md`](docs/draft-0.3-candidates.md) | **0.3 draft candidates**: data-cleaning chains, derived data, data intermediaries, evidence preservation, disputes and contributor rights chains |
+| [`docs/draft-0.3-candidates.md`](docs/draft-0.3-candidates.md) | **0.3 candidate archive**: data-cleaning chains, derived data and intermediaries were adopted; audit, proof, damages, disputes and contributor-chain details remain unadopted commercial/legal discussion |
 | [`docs/design-space.md`](docs/design-space.md) | **Design space**: the trade-offs you must decide if writing your own version |
 | [`docs/open-questions.md`](docs/open-questions.md) | **Open questions** (33 items) for lawyers, maintainers and engineers |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | How to take part |
