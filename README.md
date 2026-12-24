@@ -21,6 +21,12 @@ This project exists to put a ledger back on that chain.
 
 ---
 
+## A word for the ordinary author
+
+> You do not need a lawyer or an organization. Put AICPL on your work: training on it is allowed only if you say what you used, keep the source, and pass the terms on — or come and talk. Taking it silently is not allowed.
+
+---
+
 ## What this is
 
 It is not an "anti-AI license," not a gate for one company to shut out rivals, and not a finished scheme.
