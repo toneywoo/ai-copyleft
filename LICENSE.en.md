@@ -144,9 +144,10 @@ Section 1  Definitions
      weights, parameters or source code to be opened; however, where an
      index, knowledge base, adapter, checkpoint, retrieval pipeline or model
      service that you actually deliver or provide externally cannot be fully
-     reproduced without base-model weights, data, interfaces, keys or
-     server-side environments that recipients cannot lawfully obtain or whose
-     original licenses do not permit the uses under this License, it may not
+     reproduced without base-model weights, data needed for operation or
+     retrieval, interfaces, keys or server-side environments that recipients
+     cannot lawfully obtain or whose original licenses do not permit the uses
+     under this License, it may not
      be provided externally under Path B unless you obtain a separate written
      license under Section 3.1.
 
@@ -164,16 +165,16 @@ Section 1  Definitions
      Materials, datasets, indices, retrieval snapshots and annotation
      materials necessary for using, modifying or verifying the Training
      Result, retrieval results or service behaviour. Corresponding Materials
-     are provided under Section 4.2(D); any part that is also a deliverable
-     component or a component required for Full Reproducibility under
-     Section 1.12 shall still be made publicly available under
-     Section 4.2(C).
+     are provided under Section 4.2(D); any part that is also a Deliverable
+     Component under Section 1.17 or a component required for Full
+     Reproducibility under Section 1.12 shall still be made publicly
+     available under Section 4.2(C).
 
 1.11  "Disclose" / "Disclosure" means the public statement made under
      Section 3.3.
 
 1.12  "Full Reproducibility" is assessed with respect to the Training Result
-     itself (including deliverable components such as model weights,
+     itself (including Deliverable Components such as model weights,
      parameters, adapters, indices, knowledge bases and Derived Data
      Materials) and means that a recipient can independently load, run and
      modify the Training Result and, under the same or an identifiable model
@@ -275,8 +276,18 @@ Section 1  Definitions
 1.16  "Source of Data Rights" means, other than the Licensor, a person that
      under law has rights in, or authority to dispose of, specified content
      of the Work, personal information, datasets, Derived Data Materials or
-     other materials; a personal-information subject only as to their own
-     personal information.
+     other materials; a personal-information subject is a Source of Data
+     Rights only as to their own personal information.
+
+1.17  "Deliverable Component" means a part constituting the Training Result
+     itself that shall be made publicly available to recipients under
+     Section 4.2(C), including model weights, parameters, adapters, indices,
+     knowledge bases, retrieval snapshots, and Derived Data Materials that
+     constitute the Training Result; cleaning pipelines, training records,
+     configuration summaries and source lists provided only as Corresponding
+     Materials under Section 4.2(D) are not Deliverable Components, but any
+     of them necessary for Full Reproducibility remains subject to
+     Section 4.2(C).
 
 
 --------------------------------------------------------------------
@@ -286,7 +297,7 @@ Section 2  Scope of grant; training is not licensed
 2.1  Subject to compliance with this License, the Licensor grants you a
      worldwide, royalty-free, non-exclusive license to reproduce, adapt and
      distribute the Work and adaptations thereof, except as provided in
-     Section 2.2, Section 2.7 and Section 3.
+     Section 2.2, Section 2.7, Section 2.8 and Section 3.
 
 2.2  The reproduction license granted by this License does not include
      reproduction for training purposes. Unless a separate written license is
@@ -434,11 +445,16 @@ Section 3  Two paths to training, and disclosure
      records and not being components necessary for Full Reproducibility are
      not governed by the preceding sentence on not beginning or continuing
      under Path B, but the provision of Corresponding Materials remains
-     subject to Section 4.2(D). As to Derived Data Materials, where those
-     materials or their processing pipeline and source lists cannot be
-     provided in full, or the data or components they rely on cannot lawfully
-     be obtained, you likewise may not process, distribute or provide them
-     under Path B.
+     subject to Section 4.2(D). As to Derived Data Materials, where the
+     Derived Data Materials provided or delivered cannot be fully reproduced,
+     or the data or components on which their reproduction relies cannot
+     lawfully be obtained, you likewise may not process, distribute or provide
+     them under Path B; the processing pipeline, configuration and source
+     lists necessary for their reproduction shall be made publicly available
+     under Section 4.2(C), and the remainder that constitutes Corresponding
+     Materials under Section 1.10 is provided under Section 4.2(D), with any
+     part that cannot be provided in restricted form governed by Section 3.4
+     and not by itself preventing Path B.
      Where you know or should know that the above conditions cannot be met,
      or upon notice from the Licensor, you shall immediately stop any new
      Training, fine-tuning, evaluation, indexing, caching, data processing,
@@ -484,7 +500,15 @@ Section 3  Two paths to training, and disclosure
      or lawful substitute data, you may not continue the relevant Training,
      distribution or external provision of services; you shall stop the
      relevant conduct, obtain the necessary authorization, or obtain a
-     separate written license under Section 3.1.
+     separate written license under Section 3.1. The provisions of this
+     Section on ceasing Training, distribution or external provision of
+     services apply only where Section 3.3 disclosure cannot be made, or
+     Deliverable Components or components necessary for Full Reproducibility
+     cannot be provided; other Corresponding Materials provided only under
+     Section 4.2(D) may be provided in redacted, summarized, banded or
+     confidential-review form, and where genuinely impossible to provide do
+     not by themselves trigger the cessation provisions of this Section, but
+     are governed by Section 4.2(D) and Section 1.12.
 
 3.5  Records. A licensee under Path B, and any distributor of a Training
      Result under Section 4, shall keep internal records sufficient to
@@ -583,17 +607,18 @@ Section 4  Treatment of Training Results
          provided in redacted, summarized, banded or confidential-review
          form, and any part that genuinely cannot be provided is governed by
          Section 3.4; however, such restricted forms apply only to
-         Corresponding Materials that are not deliverable components or
-         components required for Full Reproducibility under Section 1.12.
-         Components that are deliverable components enabling the Training
-         Result to be loaded, run and modified, or that are required for
-         Full Reproducibility, shall be made publicly available under
-         Section 4.2(C) and may not be replaced by redaction, summary,
-         banding or confidential review; where they cannot be made publicly
-         available, Path B does not hold. This License does not require the
-         original training corpus unrelated to Full Reproducibility to be
-         opened; derived data, datasets, cleaning pipelines or annotation
-         materials that are not delivered as the Training Result and are
+         Corresponding Materials that are not Deliverable Components under
+         Section 1.17 or components required for Full Reproducibility under
+         Section 1.12.
+         Deliverable Components, or components required for Full
+         Reproducibility under Section 1.12, shall be made publicly
+         available under Section 4.2(C) and may not be replaced by redaction,
+         summary, banding or confidential review; where they cannot be made
+         publicly available, Path B does not hold. This License does not
+         require the original training corpus unrelated to Full
+         Reproducibility to be opened; derived data, datasets, cleaning
+         pipelines or annotation materials that are not delivered as the
+         Training Result and are
          provided only as Corresponding Materials do not by themselves make
          Path B unperformable merely because they are provided only in
          restricted form. Where a component required for
@@ -652,10 +677,10 @@ Section 4  Treatment of Training Results
      1.12; no party may claim a lower obligation or exemption from any item
      of Section 4.2 on the ground of small contribution, low share, use for
      evaluation, retrieval or indexing, or separability of modules.
-     Recipients obtain the same baseline rights under this License. Any
-     lower-obligation version shall be released separately and shall not
-     operate as an exception within this License. This paragraph applies
-     only to what constitutes a Training Result under Section 1.7; an
+     Every recipient of a Training Result obtains the same rights under this
+     License. Any lower-obligation version shall be released separately and
+     shall not operate as an exception within this License. This paragraph
+     applies only to what constitutes a Training Result under Section 1.7; an
      evaluation report, metric table, leaderboard or analysis article does
      not itself become a Training Result merely because the Work served as an
      evaluation set, but where it contains Derived Data Materials, indices,
@@ -720,9 +745,10 @@ Section 4  Treatment of Training Results
      weights, parameters or source code to be opened; however, where an
      index, knowledge base, adapter, checkpoint, retrieval pipeline or model
      service that you actually deliver or provide externally cannot be fully
-     reproduced without base-model weights, data, interfaces, keys or
-     server-side environments that recipients cannot lawfully obtain or whose
-     original licenses do not permit the uses under this License, it must
+     reproduced without base-model weights, data needed for operation or
+     retrieval, interfaces, keys or server-side environments that recipients
+     cannot lawfully obtain or whose original licenses do not permit the uses
+     under this License, it must
      still satisfy Full Reproducibility under Section 1.12 and Section 4.2
      applies; where Full Reproducibility cannot be achieved, the service may
      not be provided externally under Path B, and you shall obtain a separate
@@ -785,8 +811,12 @@ Section 6  Termination and remedies
      conduct before cure is not excused by the cure. This Section does not
      reinstate the license where legal prohibition, third-party rights or
      objective impossibility prevents obtaining the necessary authorizations,
-     providing lawful substitute materials or achieving Full Reproducibility;
-     the stop obligations in Section 3.2 apply in that case.
+     providing lawful substitute materials necessary for Full Reproducibility,
+     or achieving Full Reproducibility; the stop obligations in Section 3.2
+     apply in that case. Corresponding Materials that may be provided under
+     Section 4.2(D) in redacted, summarized, banded or confidential-review
+     form are not subject to the preceding sentence where they cannot be
+     provided, and are governed by Section 3.4.
 
 6.3  After termination, continuing to reproduce, adapt or distribute the
      Work, an adaptation, a Training Result or Derived Data Materials is
