@@ -50,7 +50,7 @@
 | [`docs/comparison-aicl.zh.md`](docs/comparison-aicl.zh.md) | **与 AICL 的路径对比**：输入侧授权保留与部署后权重/数据二选一、阶段血缘、RAG/评测和补救机制的差异 |
 | [`docs/draft-0.3-candidates.zh.md`](docs/draft-0.3-candidates.zh.md) | **0.3 候选条款留档**：数据清洗链、派生数据和数据中间商已进入 0.3；审计、举证、违约金、争议解决和贡献者授权细节仅作为未采纳的商业/法律议题 |
 | [`docs/design-space.zh.md`](docs/design-space.zh.md) | **设计空间**：自己写一版时必须决定的几个取舍与代价 |
-| [`docs/open-questions.zh.md`](docs/open-questions.zh.md) | **未决问题清单**（35 条），留给律师、维护者、工程师 |
+| [`docs/open-questions.zh.md`](docs/open-questions.zh.md) | **未决问题清单**（36 条），留给律师、维护者、工程师 |
 | [`CONTRIBUTING.zh.md`](CONTRIBUTING.zh.md) | 如何参与 |
 
 English: [README.md](README.md) · [charter.md](docs/charter.md) · [analysis.md](docs/analysis.md) · [comparison-aicl.md](docs/comparison-aicl.md) · [draft-0.3-candidates.md](docs/draft-0.3-candidates.md) · [design-space.md](docs/design-space.md) · [open-questions.md](docs/open-questions.md)

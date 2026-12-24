@@ -418,6 +418,17 @@ Section 3  Two paths to training, and disclosure
      sublicensees, nor to assignees or successors by corporate reorganization
      or bankruptcy; absent express provision, no sublicense, API resale or
      assignment is permitted.
+     Whether to grant a written license, and on what conditions, is for the
+     Licensor to decide; the specific terms and consideration are agreed by
+     the parties in the written agreement. A refusal or failure to respond
+     does not affect the other provisions of this License, does not waive or
+     limit any rights under this License or imply any license, does not
+     create an obligation to contract and does not commit the Licensor to
+     grant licenses in other cases; this paragraph is not an offer by the
+     Licensor. You may not claim a license under Section 3.2, or that the
+     Licensor has breached this License, on the ground that the Licensor
+     refused or failed to respond; a license under Section 3.2 depends
+     solely on performance of the conditions of that Section.
 
 3.2  Path B (comply with this License). Without a separate agreement, you
      may choose to fully perform the obligations in Section 3.3, Section 4
