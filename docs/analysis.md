@@ -52,7 +52,27 @@ So the "weights are adaptation" view needs new rules; it is not a reading of cur
 
 **A connected question: where does a downstream license come from?** This License does not adopt the GPLv3 §10 structure under which each recipient receives a license directly from the original licensor; instead authorization travels hop by hop through Section 4.2(B) and Section 5.2. Section 6.5 blocks only "upstream breach causing termination," not Section 3.6's "upstream never obtained a license" — if upstream never had one, the authorization it gives under Section 4.2(B) has no source. Section 6.6 fills that gap: where an upstream party is deemed never to have obtained a license under Section 3.6, a good-faith downstream recipient's authorization is unaffected, and the Licensor agrees not to assert infringement claims against it on that basis; after notice, however, the recipient must stop further distribution and provide records. The cost is that Section 3.6 deters the false discloser and knowing downstream, not the good-faith recipient.
 
-### 2.2 Automation and RSI: attribution does not break because no one approves step by step
+### 2.2 Commercial licensing is not open-source-only: non-open works can start from the same license scope
+
+Reserving training, RAG, knowledge bases, fixed prompts and model services from the default grant is not a mechanism available only to copyleft open-source projects. At its core it is a **copyright-property and license-scope question**: a rightsholder can separately define traditional uses such as reading, running, copying and distribution, and AI-processing uses such as training, fine-tuning, distillation, retrieval augmentation, vector indexing, knowledge-base construction, prompt injection, model services and model-purpose caching.
+
+For open-source projects, this can create two parallel tracks:
+
+1. **Reciprocal licensing**: accept AICPL’s disclosure, record-keeping, attribution, result flow-down and contagion obligations.
+2. **Commercial licensing**: enterprises that do not want to disclose training data, weights, prompts, evaluation sets, API chains or downstream results can negotiate a separate commercial license covering fees, territory, user scale, deployment model, permitted training data, output ownership, confidentiality, audit, indemnity, SLA, retention and deletion.
+
+Non-open projects, datasets, corpora, documentation, APIs, SaaS offerings, proprietary model weights and enterprise data can use the same logic in an EULA, data license, SaaS agreement, model license, data-processing agreement or enterprise procurement contract. For example, the contract may state that the work may not be used for training, fine-tuning, distillation, evaluation, RAG, knowledge bases, vector indexes, fixed prompts, agent context, retraining on model outputs or external model services without a separate written authorization. When authorization is granted, it may be limited to specified models, territories, users, terms, deployment environments and processing purposes.
+
+This turns AI licensing from “may the software be used” into a rights transaction covering whether content may become model capability, a retrieval system, a knowledge base or a paid API. It is therefore not only an adversarial clause for open-source communities; it is a layered licensing tool for any party holding copyright, database rights, contractual rights or data-processing authority.
+
+There is an important difference in enforcement strength:
+
+- **Open reciprocal texts** attempt to bind downstream recipients through license chains, result flow-down and tiered contagion.
+- **Ordinary commercial contracts** usually bind only the parties. Binding an unsigned model developer, affiliate, contractor, API customer or end user may still require license scope, contractual flow-down, affiliate terms, technical protection measures, platform rules, output-infringement claims, confidentiality obligations or other lawful mechanisms.
+
+The accurate formulation is therefore not that copyright automatically creates a brand-new “training right.” Rather, **the rightsholder has not licensed the copying, storage, extraction, indexing or service provision needed for training and related model processing, and may therefore negotiate the scope, price and remedies through a license or commercial agreement.** Statutory exceptions, fair use, TDM rules, standard-form contract controls, consumer protection, data compliance, antitrust and third-party rights may still limit these arrangements; a commercial license cannot cure rights the licensor does not have.
+
+### 2.3 Automation and RSI: attribution does not break because no one approves step by step
 
 Imagine an RSI-style loop: the system crawls data toward a goal → automatically reproduces, parses, cleans → generates training data → automatically fine-tunes, distills → releases models, weights or services and collects revenue, with no human clicking "approve" at any step. In law this cannot be written as "AI did it on its own, nothing to do with its owner."
 

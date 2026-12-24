@@ -68,6 +68,8 @@ Chinese: [README.zh.md](README.zh.md) · [charter.zh.md](docs/charter.zh.md) · 
 
 Tier 4 also works in reverse: a model author may release its own newly trained weights under AICPL, bringing anyone who uses them as a teacher, distills their capabilities, absorbs their adapters or calls them as a service into the reciprocal relation — but it cannot drag in an independently trained closed model merely by saying "knowledge."
 
+**This is not an open-source-only structure.** Proprietary software, datasets, corpora, documentation, APIs, SaaS offerings and enterprise data can also reserve training, fine-tuning, distillation, RAG, knowledge-base, prompt, model-cache and model-service rights in an EULA, data license or commercial contract. Enterprises that need those uses can obtain explicit permission through a separate commercial license, data-processing agreement or service terms. The reciprocal open-source version and commercial licensing track can run in parallel: the former establishes public rules, while the latter serves enterprises that do not want to disclose data, weights, prompts or training pipelines.
+
 ---
 
 ## Manifesto

@@ -132,19 +132,22 @@ Relicensing a legacy project requires rights-holder consent, multi-contributor a
 
 They are not mutually exclusive. A possible combination is:
 
-1. **Use AICPL as the baseline input-side authorization layer.**  
+1. **Use AICPL as the baseline input-side authorization layer.**
    Define when training, RAG, knowledge bases, prompts, vector indexes, caching and model services require permission, and preserve exceptions for personal use and ordinary infrastructure caching.
 
-2. **Use AICL’s lineage and parameter/data choice as an optional strong-reciprocity module.**  
+2. **Use AICL’s lineage and parameter/data choice as an optional strong-reciprocity module.**
    Projects willing to bear full data or weight disclosure can add stage records, deployment deadlines, final-checkpoint rules, delta rules, distillation rules and data-reconstruction requirements.
 
-3. **Separate disclosure obligations from complete data-release obligations.**  
+3. **Separate disclosure obligations from complete data-release obligations.**
    Disclosure and record-keeping may be easier for small projects and can better accommodate privacy, trade-secret and third-party copyright constraints. Full data release is stronger but carries higher privacy, security, cost and authorization risks.
 
-4. **Engineer evidence for APIs, agents and RAG.**  
+4. **Engineer evidence for APIs, agents and RAG.**
    Records should distinguish requested context, persistent knowledge-base storage, feedback training, cache retention, retrieval-source versions, vector-index versions and model versions. Output similarity alone is weak evidence of input-side use.
 
-5. **Handle compatibility through consent and license merging.**  
+5. **The same logic supports commercial licensing for non-open works.**
+   Proprietary software, datasets, corpora, documentation, APIs, SaaS offerings and enterprise data do not need copyleft contagion, but can exclude training, RAG, knowledge bases, fixed prompts, model caching and model services in an EULA, data license, SaaS agreement or enterprise procurement contract. A separate commercial license, data-processing agreement, audit and indemnity terms can then govern permitted use. The reciprocal open-source track sets public rules; the commercial track serves enterprises that do not want to disclose training data, weights, prompts or pipelines.
+
+6. **Handle compatibility through consent and license merging.**
    Shared spirit does not mean the licenses can be combined, are GPL-compatible, or bind every downstream model automatically. Conflicting deadlines, termination, cure, privacy, third-party data, contributor consent and cross-border enforcement must be resolved.
 
 ## 7. Legal layers that should not be conflated
