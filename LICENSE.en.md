@@ -127,6 +127,12 @@ Section 1  Definitions
      Work, without the Work's expression entering its weights, parameters or
      other attributable representations, is not a Training Result; such use
      is governed by Section 1.8 and Section 4.7.
+     Evaluation reports, metric tables, leaderboards, analysis articles and
+     their summaries are not in themselves Training Results; however, where
+     they contain substantial portions of the Work, derived datasets,
+     indices, embeddings, checkpoints, prompts, retrieval snapshots or other
+     executable processing materials, those parts remain subject to this
+     License, and Reproducing Outputs are governed by Section 4.6.
 
 1.8  "Affected Service" means a service providing retrieval augmentation, a
      knowledge base, agent, model service or other interactive use to others
@@ -134,10 +140,14 @@ Section 1  Definitions
      third-party model or system forms part of the service, this License
      applies only to the service's use of the Work; that third-party model or
      system is not a Training Result, and this License does not require its
-     weights, parameters or source code to be opened; the Training Result
-     used or delivered by the service must, however, remain fully
-     reproducible (Section 1.12), and the service may not be provided under
-     Path B where it is not.
+     weights, parameters or source code to be opened; however, where an
+     index, knowledge base, adapter, checkpoint, retrieval pipeline or model
+     service that you actually deliver or provide externally cannot be fully
+     reproduced without base-model weights, data, interfaces, keys or
+     server-side environments that recipients cannot lawfully obtain or whose
+     original licenses do not permit the uses under this License, it may not
+     be provided externally under Path B unless you obtain a separate written
+     license under Section 3.1.
 
 1.9  "Distribute" means providing copies of, access to, or interactive use
      of the Work, an adaptation or a Training Result to others in any form,
@@ -148,8 +158,10 @@ Section 1  Definitions
      Training Result to be understood, reproduced and modified, including:
      model architecture and configuration, training code, key
      hyperparameters, data processing and cleaning pipeline, a list of
-     training data sources (identifying the Work and its location), and the
-     checkpoints on which Training relied.
+     training data sources (identifying the Work and its location), derived
+     data, datasets, indices, retrieval snapshots and annotation materials
+     necessary to reproduce the Training Result, retrieval results or service
+     behaviour, and the checkpoints on which Training relied.
 
 1.11  "Disclose" / "Disclosure" means the public statement made under
      Section 3.3.
@@ -428,7 +440,17 @@ Section 4  Treatment of Training Results
          third-party confidential information or others' rights, they may be
          provided in redacted, summarized, banded or confidential-review
          form, and any part that genuinely cannot be provided is governed by
-         Section 3.4.
+         Section 3.4. This License does not require the original training
+         corpus unrelated to Full Reproducibility to be opened; however,
+         derived data, datasets, indices, retrieval snapshots, cleaning
+         pipelines and annotation materials necessary to reproduce the
+         Training Result, the index, the retrieval results or service
+         behaviour form part of the Corresponding Materials or the components
+         required for Full Reproducibility. Where they cannot be provided
+         because of personal information, third-party rights, trade secrets
+         or legal prohibitions, no exemption arises; Path B cannot be
+         performed, and you shall obtain a separate written license under
+         Section 3.1 or stop the relevant conduct.
      When distributing a Training Result under this Section, you must be
      able to make it fully reproducible by recipients and be entitled to
      make the grants above. This License does not obtain or provide for you
@@ -482,7 +504,11 @@ Section 4  Treatment of Training Results
      evaluation, retrieval or indexing, or separability of modules.
      Recipients obtain the same baseline rights under this License. Any
      lower-obligation version shall be released separately and shall not
-     operate as an exception within this License.
+     operate as an exception within this License. This paragraph applies
+     only to what constitutes a Training Result under Section 1.7; an
+     evaluation report, metric table, leaderboard or analysis article does
+     not itself become a Training Result merely because the Work served as an
+     evaluation set.
 
 4.5  This Section applies to every Training Result. A Training Result
      produced through fine-tuning, through the use of adapters, through
@@ -501,8 +527,18 @@ Section 4  Treatment of Training Results
      a distributor of Reproducing Outputs shall retain the Work's source
      attribution. Section 4.2(B)(C)(D) and Section 5.2 do not apply to
      Reproducing Outputs themselves; however, using Reproducing Outputs for
-     retraining is subject to Section 4.5. The Licensor may still assert
-     rights under copyright law.
+     retraining is subject to Section 4.5. This Section only determines the
+     status of Reproducing Outputs themselves and does not affect the
+     application of Section 4.7. A party providing others, through a model
+     service, chat interface, agent, retrieval augmentation or other
+     interactive means, with the ability to generate Reproducing Outputs is
+     providing an Affected Service under Section 1.8; even if it returns only
+     text and delivers no weights, index, knowledge base or training data, it
+     must still satisfy Full Reproducibility under Section 1.12 and Section
+     4.2 applies under Section 4.7, and it may not evade this by "providing
+     only outputs." Distributing Reproducing Outputs by way of articles,
+     reports, datasets or other non-interactive means is governed by this
+     Section. The Licensor may still assert rights under copyright law.
 
 4.7  Obligations for Affected Services. A party providing an Affected Service
      to others using Model Processing Materials or a Training Result shall:
@@ -511,19 +547,33 @@ Section 4  Treatment of Training Results
          attribution, and state in the service interface, documentation or
          model card that the Work is used for retrieval, knowledge base,
          prompt or other purposes;
-     (C) keep downstream recipients or redistributors bound by this License;
+     (C) keep downstream recipients or redistributors of the Training
+         Result, index, knowledge base or service bound by this License; an
+         end user who merely receives Reproducing Outputs is governed by
+         Section 4.6;
      (D) not use technical measures to prevent others from exercising the
          rights granted by this License.
+     Path B applies only to processing that constitutes Training under
+     Section 1.5, including retrieval augmentation, vector indexing,
+     knowledge-base construction, evaluation, fine-tuning and distillation;
+     fixed prompts, system instructions, model context, persistent caches and
+     other model processing that do not constitute Training may only be used
+     under a separate written license obtained under Section 3.1, and may not
+     proceed under Section 3.2 or Path B.
      Where a third-party foundation model or system included in the service
      is not itself a Training Result, this License does not require its
      weights, parameters or source code to be opened; however, where an
-     Affected Service is provided externally under Path B using Model
-     Processing Materials or a Training Result, it must still satisfy Full
-     Reproducibility under Section 1.12 and Section 4.2 applies; where Full
-     Reproducibility cannot be achieved, the service may not be provided
-     externally under Path B, and you shall obtain a separate written license
-     under Section 3.1 or stop the relevant conduct. This Section does not
-     create a lower-obligation track independent of Section 4.2.
+     index, knowledge base, adapter, checkpoint, retrieval pipeline or model
+     service that you actually deliver or provide externally cannot be fully
+     reproduced without base-model weights, data, interfaces, keys or
+     server-side environments that recipients cannot lawfully obtain or whose
+     original licenses do not permit the uses under this License, it must
+     still satisfy Full Reproducibility under Section 1.12 and Section 4.2
+     applies; where Full Reproducibility cannot be achieved, the service may
+     not be provided externally under Path B, and you shall obtain a separate
+     written license under Section 3.1 or stop the relevant conduct. This
+     Section does not create a lower-obligation track independent of Section
+     4.2.
 
 
 --------------------------------------------------------------------
@@ -643,8 +693,9 @@ Section 8  Draft status, versions and miscellaneous
 8.3  Matters left open for later versions include: whether to release
      separate lower-obligation versions graded by use scenario or
      contribution and their metrics; whether license fees or other
-     consideration must be disclosed; whether the training data itself must
-     be open; dispute resolution and jurisdiction.
+     consideration must be disclosed; the delivery format and list standards
+     for derived data, indices and cleaning pipelines necessary for
+     reproduction; dispute resolution and jurisdiction.
 
 8.4  Amendments are made by the project maintainers through a public
      discussion process; released versions remain valid.
