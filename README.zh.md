@@ -5,7 +5,7 @@
 工作名称，暂定。当前为讨论稿（Draft 0.2），2026 年 12 月。  
 语言：[中文](README.zh.md) | [English](README.md)
 
-本仓库全部内容依 [AI Copyleft Public License 0.2（草案）](LICENSE.en.md) 发布。协议提供 [英文文本](LICENSE.en.md) 与 [中文文本](LICENSE.zh.md)。
+本仓库全部内容依 [AI Copyleft Public License 0.2（草案）](LICENSE.zh.md) 发布。协议有 [中文文本](LICENSE.zh.md) 与 [英文文本](LICENSE.en.md) 两个语言版本；本仓库自身的授权以中文文本为准，英文文本为对照。采用者可自行选择其项目使用的语言版本。
 
 > **根本目的：阻止闭源模型无代价地使用公共知识。** 不是禁止闭源，也不是禁止商用；是让“拿了公共积累就关门”不再是一条零成本的路。评判任何条款、修订或建议，先看它有没有让这条零成本路径变贵。
 
@@ -44,8 +44,8 @@
 | 文件 | 内容 |
 |---|---|
 | [`docs/charter.zh.md`](docs/charter.zh.md) | **项目总纲**：为什么发起、继承什么、根本矛盾、长期目标、责任链、自动化与 RSI、非目标、我们承认的边界、宣言 |
-| [`LICENSE.en.md`](LICENSE.en.md) | **AI Copyleft Public License 0.2 草案**（英文文本） |
-| [`LICENSE.zh.md`](LICENSE.zh.md) | **AI Copyleft Public License 0.2 草案**（中文文本） |
+| [`LICENSE.zh.md`](LICENSE.zh.md) | **AI Copyleft Public License 0.2 草案**（中文文本，本仓库自身以此为准） |
+| [`LICENSE.en.md`](LICENSE.en.md) | **AI Copyleft Public License 0.2 草案**（英文文本，对照） |
 | [`docs/analysis.zh.md`](docs/analysis.zh.md) | **法律与工程分析**：条件/承诺、为什么走复制权、传染四跳、三法域现状、美国入口、存量作品转向路径、技术可行性、草案软肋 |
 | [`docs/comparison-aicl.zh.md`](docs/comparison-aicl.zh.md) | **与 AICL 的路径对比**：输入侧授权保留与部署后权重/数据二选一、阶段血缘、RAG/评测和补救机制的差异 |
 | [`docs/design-space.zh.md`](docs/design-space.zh.md) | **设计空间**：自己写一版时必须决定的几个取舍与代价 |
@@ -115,7 +115,7 @@ English: [README.md](README.md) · [charter.md](docs/charter.md) · [analysis.md
 
 ### 版权与发布声明
 
-本仓库的起草、修订、解释、发布及维护者对外争议处理，以中文文本为准；英文仅为对照阅读文本。这是本仓库自身的版权与发布安排，不是 AICPL 许可条款，也不替采用者决定其项目使用哪种语言文本。
+就本仓库自身作品的授权而言，以[中文文本](LICENSE.zh.md)为准，[英文文本](LICENSE.en.md)为对照。这是本仓库作为许可人对其自身作品作出的语言选择，不是 AICPL 的许可条款，也不约束采用者：采用者可以自行选择中文或英文文本，同时附上两文时自行指定优先文本。
 
 **不溯及既往。** AICPL 只约束依它发布并标注它的作品。此前依 GPL、MIT、BSD、Apache、CC 或其他许可发布的存量作品，不会被自动变更或拉进 AICPL；采用它需要有权权利人的必要同意（见 `LICENSE.zh.md` 第 2.5 条）。
 

@@ -3,5 +3,10 @@ Version 0.2 — Draft
 
 The license texts are provided in:
 
-- LICENSE.en.md
-- LICENSE.zh.md
+- LICENSE.zh.md (Chinese)
+- LICENSE.en.md (English)
+
+For this repository's own content, the Chinese text governs and the English
+text is a reference translation. That choice belongs to this repository as
+licensor and does not bind adopters, who may choose either language version
+for their own projects.

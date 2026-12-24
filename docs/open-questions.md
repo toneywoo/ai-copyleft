@@ -36,7 +36,7 @@ Ordered by "what blocks us soonest."
 
 18. **Who may amend the license?** Currently "project maintainers"; needs a clearer process.
 19. **Versioning**: released versions remain valid; how are new versions adopted?
-20. **Language versions and enforceability**: the current AICPL text intentionally leaves language versions, adopter choice and conflicts unregulated; the README only states the maintainers' own Chinese working-language arrangement. If counsel-reviewed jurisdiction-specific official versions are later issued, how should their territory, relationships, notice methods and conflict rules be marked?
+20. **Language versions and enforceability**: the current AICPL text intentionally leaves language versions, adopter choice and conflicts unregulated; the README only states that this repository's own content is governed by the Chinese text. If counsel-reviewed jurisdiction-specific official versions are later issued, how should their territory, relationships, notice methods and conflict rules be marked?
 
 ## V. Disputes not written into the terms
 
