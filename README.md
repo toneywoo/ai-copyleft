@@ -59,16 +59,16 @@ Chinese: [README.zh.md](README.zh.md) · [charter.zh.md](docs/charter.zh.md) · 
 ## What AICPL 0.1 says
 
 1. **No license for training by default.** The license grants copying, adaptation and distribution, but "reproduction for the purpose of training" falls outside the grant.
-2. **Two paths.** Either sign a separate written license with the licensor, or comply with the license's obligations (disclosure + release of results + passing terms downstream) and thereby obtain a training license automatically.
-3. **Three legs of obligation.** Disclose what was used, which version, what share range, at which stage; when distributing the training result, release it under the same terms and provide corresponding materials; downstream recipients stay bound by the same terms.
+2. **Two paths.** Either sign a separate written license with the licensor, or choose Path B and fully perform the license's obligations (disclosure + records + public release where the tier requires it + downstream pass-through), obtaining a training license subject to full performance.
+3. **Three legs of obligation.** Disclose what was used, which version, what share range, at which stage; when distributing a training result at the applicable tier, license it under the same terms, release it publicly and provide corresponding materials; downstream recipients stay bound by the same terms.
 4. **Contagion is graded by contribution, not by tiers of rights.** Four tiers scale how far the obligation travels; every recipient receives the same set of rights.
 
 | Tier | When it applies (qualitative) | Downstream obligations |
 |---|---|---|
-| 1 Trace | Evaluation set, retrieval/index corpus, or negligible share after deduplication | Disclosure + attribution; no contagion |
-| 2 Component | Substantially in the training data, not yet significant | + same terms to downstream + public release + pass-through; no corresponding materials |
-| 3 Substantial | Significant contribution to specific capability or overall performance | + corresponding materials or access to them |
-| 4 Dominant · highest-reciprocity zone | Bound expression substantially absorbed into the model and passed downstream through weights, adapters, distillation, synthetic data, reproducing outputs or services; or primary source of capability, or weights/reproducing outputs substantially reproducing the work | Same as tier 3; full-chain pass-through, no downgrade |
+| 1 Trace | Evaluation set, retrieval/index corpus, or negligible share after deduplication | Disclosure + attribution + same-terms downstream licensing + pass-through; no public release, no corresponding materials |
+| 2 Component | Substantially in the training data, not yet significant | Same-terms downstream licensing + public release of the training result (including weights and parameters) + pass-through; no corresponding materials |
+| 3 Substantial | Significant contribution to specific capability or overall performance | Same as tier 2 + corresponding materials or access to them |
+| 4 Dominant · highest-reciprocity zone | Bound expression substantially absorbed into the model and passed downstream through weights, adapters, distillation, synthetic data, reproducing outputs or services; or primary source of capability, or weights/reproducing outputs substantially reproducing the work | Same as tier 3; full-chain rule in Section 4.5, and no tier may be lowered |
 
 5. **Breach means out.** The license terminates automatically; whether subsequent use infringes is determined by copyright law, without notice.
 

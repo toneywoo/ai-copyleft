@@ -12,14 +12,14 @@ This page lays out the decisions that have to be made first. Each item gives the
 |---|---|---|
 | What to reserve | (a) only "reproduction for training is outside the grant"; (b) reserve, plus conditions such as disclosure; (c) disclosure only, no reservation | (b): reservation is the premise, obligations are conditions |
 | Legal hook | Scope of the grant (reproduction right) / contractual covenant / both | Both, with the scope of the grant first |
-| Who bears the obligations | Trainer / distributor / service provider / downstream recipient | Trainer and distributor; service providers treated as distributors (not express; see open question 10) |
+| Who bears the obligations | Trainer / distributor / service provider / downstream recipient | Trainer and distributor; service providers treated as distributors (now express in Sections 1.7 and 4.5) |
 | Tiering | None / two tiers / four tiers | Four tiers |
 | Enforcement and governance | Automatic termination / notice-and-cure / registration / no enforcement body | Automatic termination + 30-day cure; no enforcement body |
 
 ## 1. What to reserve
 
 - **Reserve only (a)**: shortest, easiest to explain, closest to "all rights reserved by default." Cost: no disclosure or pass-through; the only question is whether the training copies were separately licensed, and proof and enforcement rest entirely on litigation.
-- **Reserve plus conditions (b)**: this draft's choice. Reservation is the gate; disclosure, same-terms licensing, public release and corresponding materials are tiered conditions. Cost: the heavier the obligations, the weaker the enforceability and the higher the barrier to adoption; tier 4 and "corresponding materials" are the two heaviest clauses in the text.
+- **Reserve plus conditions (b)**: this draft's choice. Reservation is the gate; disclosure, same-terms licensing, public release and corresponding materials are tiered conditions. Cost: the heavier the obligations, the weaker the enforceability and the higher the barrier to adoption; public release of the Training Result (including weights) and "corresponding materials" are the two heaviest clauses in the text.
 - **Disclosure only (c)**: closer to the US CLEAR / TRAIN bills and CC Signals' SourceConnection. It is easy to align with legislation and industry practice; the cost is that it does not stop training, only makes it visible, and it needs a registry or platform cooperation.
 
 When changing this: reservation (a) and disclosure (c) can coexist, but do not make disclosure a precondition of permission, or you slide back to "approve first, train later" and lose the difference that conditions apply automatically.
@@ -35,15 +35,15 @@ When changing this: reservation (a) and disclosure (c) can coexist, but do not m
 
 - **Trainer**: closest to the act, but only useful if you can find and prove it.
 - **Distributor**: the main bearer in this draft. Distribution is visible and traceable (weights, adapters, checkpoints, services).
-- **Service provider**: Section 1.7 counts "making available to the public for interactive use over a network" as distribution, and Section 4.5 says "a provider of services remains a distributor." On the current text, an API-only provider triggers Section 4.2 — a hard consequence (public release from tier 2, weights from tier 4); whether to write it expressly is left to open question 10.
+- **Service provider**: Section 1.7 counts "making available to the public for interactive use over a network" as distribution, and Section 4.5 now expressly says "a provider of services remains a distributor." On the current text, an API-only provider triggers Section 4.2; Section 4.2(C) requires, from tier 2, public release of the Training Result including weights and parameters sufficient to load and run it, and an API alone does not satisfy it. Whether later versions should relax this is left to open question 10.
 - **Downstream recipient**: Section 6.6 protects good-faith recipients: where an upstream party is deemed never to have obtained a license under Section 3.6, their authorization is unaffected. The cost is that Section 3.6 deters the false discloser and knowing downstream, not the good-faith recipient.
 - **How to choose**: placing duties on the person closest to the model or on the person closest to the revenue decides whether the clause can be enforced — and whether small projects are scared off. Most variants will pick only one or two of these actors.
 
 ## 4. Whether to tier
 
 - **No tiers (0/1)**: one work in, the whole model under one set of obligations. The problem is not that it is too strict but that **nothing can be released**: a model typically mixes works under incompatible licenses, and 0/1 contagion makes every model undistributable by anyone. That is a prohibition, not copyleft.
-- **Two tiers**: trace (no contagion) and substantial (full obligations). Easiest to explain and closest to measurable; the cost is that there is no place for the middle ground (component).
-- **Four tiers**: this draft's choice: trace / component / substantial / dominant. Obligations escalate; tier 4 seals off downgrade through distillation. The cost is that "contribution" has no agreed metric; tiers are self-reported, and in dispute the higher tier applies — the biggest weakness the draft itself admits (open question 26).
+- **Two tiers**: trace (light obligations, without public release or corresponding materials) and substantial (full obligations). Easiest to explain and closest to measurable; the cost is that there is no place for the middle ground (component).
+- **Four tiers**: this draft's choice: trace / component / substantial / dominant. Obligations escalate; Section 4.5 applies to every tier, and no tier may be lowered through retraining, distillation, adapters, synthetic data or services. The cost is that "contribution" has no agreed metric; tiers are self-reported, and in dispute the higher tier applies — the biggest weakness the draft itself admits (open question 26).
 - **How to measure**: share, share after dedup, capability attribution and output similarity each measure something different. If you are writing a version for your own use, keep only the dimension you can actually measure; do not copy four tiers by reflex.
 
 ## 5. Enforcement and governance

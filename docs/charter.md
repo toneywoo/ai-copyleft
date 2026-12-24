@@ -169,7 +169,7 @@ Honesty is part of this draft. Every item below may be overturned:
 - **Effect depends on jurisdiction.** In the US, training on lawfully acquired data is currently likely fair use; if so, our "no training license" reservation has nothing to stand on, leaving contract. The EU machine-readable reservation is the real lever. Chinese judicial practice turns disclosure into a burden of proof. One text, three effects.
 - **Proving "not used" is impossible.** We can occasionally prove "used." Detection serves deterrence and audit, not as the main enforcement tool.
 - **Distillation breaks the chain.** Model A generates data to train model B; provenance disappears at generation. Current clauses bite only through broad definitions and the no-downgrade rule; enforceability is untested.
-- **No precedent says a model is a derivative work.** Section 4 (release of results) walks on the contract leg, not the copyright-control leg.
+- **No precedent says a model is a derivative work.** Section 4 (treatment of Training Results) walks on the contract leg, not the copyright-control leg.
 - **Training data cannot be disclosed item by item.** Only as inventories and ranges.
 - **"Contribution" has no agreed metric.** The contagion tiers have qualitative boundaries only; numbers and metrics are blank.
 - **"Fully out of control" automation has no answer.** Attribution when a system exceeds design goals and cannot be stopped has no specific rule.
