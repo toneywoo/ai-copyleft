@@ -80,26 +80,26 @@ AICPL distinguishes:
 1. whether a use is within the default license grant; and
 2. what downstream obligations apply once the use is authorized or conditions are met.
 
-For new versions explicitly released under AICPL, training, fine-tuning, distillation, evaluation, RAG, vector indexes, knowledge-base construction, fixed prompts, system instructions, few-shot examples, agent rules, model-service context, and persistent caching, tokenization, embedding and indexing for those purposes are outside the Section 2.1 default grant or subject to specific Section 2.7 restrictions.
+For new versions explicitly released under AICPL, training, fine-tuning, distillation, evaluation, RAG, vector indexes, knowledge-base construction, fixed prompts, system instructions, few-shot examples, agent rules, model-service context, and persistent caching, tokenization, embedding and indexing for those purposes are excluded from the Section 2.1 default grant by Section 2.7.
 
-This does not prohibit every retrieval, evaluation or one-off question. AICPL provides exceptions for personal reading, retrieval, commentary, teaching and one-off questions, as well as temporary caching needed for transmission, browsing, security, logging, billing, failure recovery and backup. **A training-authorization question and a downstream-contagion question are separate.** A retrieval corpus or evaluation set may require authorization at one level while still being assigned only a low reciprocity tier once authorized. The exact treatment depends on AICPL Sections 1.5, 2.1, 2.7, 3 and 4.
+This does not prohibit every retrieval, evaluation or one-off question. AICPL provides exceptions for personal reading, retrieval, commentary, teaching and one-off questions, as well as temporary caching needed for transmission, browsing, security, logging, billing, failure recovery and backup. Retrieval augmentation, vector indexing, knowledge-base construction and evaluation are now expressly treated as Training under Section 1.5, so the path to authorization is the same as for other training; the tier, however, is determined under Section 4.4 and usually falls in the lowest tier (trace), requiring only disclosure and attribution, not release of the result. **Authorization and downstream contagion strength are separate questions.**
 
 ### 4.2 Two paths for using the work
 
 AICPL currently offers two principal paths:
 
 1. a separate written license from the licensor; or
-2. compliance with AICPL’s disclosure, record-keeping, attribution, result release and downstream flow-down obligations.
+2. compliance with AICPL’s disclosure, record-keeping, attribution, result release where the tier requires it and downstream flow-down obligations.
 
-Disclosure may identify the works used, versions, approximate share ranges, training stages, and whether the use involved training, fine-tuning, distillation, evaluation or model services. Exact data granularity, burden of proof and record retention remain engineering and legal open questions.
+Disclosure identifies whether the work was used, the version used, its approximate share of the training data, the training stages involved (pre-training, fine-tuning, alignment, distillation, retrieval, evaluation), and the type and scale of the training result; model services and the like fall within the Section 2.7 license scope, not the Section 3.3 disclosure items. Exact data granularity, burden of proof and record retention remain engineering and legal open questions.
 
 ### 4.3 Four contribution-based tiers
 
 AICPL uses four tiers to scale obligations:
 
-- **Tier 1 — Trace:** evaluation, retrieval/index corpus or negligible share after deduplication; primarily disclosure and attribution, without necessarily triggering contagion.
-- **Tier 2 — Component:** materially included in training data but not yet significant; may trigger same-term downstream licensing, release and pass-through obligations.
-- **Tier 3 — Substantial:** significant contribution to a specific capability or overall performance; may require corresponding materials or access.
+- **Tier 1 — Trace:** evaluation, retrieval/index corpus or negligible share after deduplication; disclosure and attribution only, with no strong contagion.
+- **Tier 2 — Component:** materially included in training data but not yet significant; same-term downstream licensing, release and pass-through obligations apply.
+- **Tier 3 — Substantial:** significant contribution to a specific capability or overall performance; corresponding materials or access must be provided.
 - **Tier 4 — Dominant/highest reciprocity zone:** bound expression is substantially absorbed and propagated through weights, adapters, distillation, synthetic data, reproducing outputs or services, or is the primary source of capability; obligations flow through the full chain without downgrade.
 
 The boundaries around “significant contribution,” “substantial absorption,” “reproducing output” and model-service context remain imprecise. The tiers provide a risk structure for discussion, not a court-confirmed rule.
@@ -116,14 +116,14 @@ Relicensing a legacy project requires rights-holder consent, multi-contributor a
 |---|---|---|
 | Primary legal move | Retain or condition training, RAG, knowledge bases, prompts, model-service context and model-purpose caching in the input-side grant | Initially grant training, then impose post-deployment disclosure and reciprocity |
 | Main trigger | Training/model processing, RAG, knowledge bases, prompts, model services and related use; obligations also depend on tier and distribution/service form | Deployment of models, adapters, hosted inference or commercial internal production; private testing excluded |
-| Core remedy/return | Disclosure, training records, attribution, result release and downstream flow-down; higher tiers may require materials or access | Within 30 days per stage, choose parameters or data/feedback release, with provenance and reconstruction materials |
+| Core remedy/return | Disclosure, training records, attribution, result release where the tier requires it and downstream flow-down; higher tiers may require materials or access | Within 30 days per stage, choose parameters or data/feedback release, with provenance and reconstruction materials |
 | Relationship of weights and data | Does not make derivative-work status of weights a prerequisite for license conditions; weights, outputs and services remain subject to the tier and text | Does not assume copyright in weights; relies on license conditions, deployment obligations and a parameter/data choice |
 | Data-release intensity | Focuses on source, version, share range, stage, records and flow-down; full corpus release depends on tier and specific terms | Route B requires substantial stage inputs, feedback, synthetic data, sources, filters and reconstruction instructions; independent third-party corpus is not automatically required merely because a base model was obtained |
 | RAG, retrieval and evaluation | Section 2.7 specifically addresses RAG, vector indexes, knowledge-base construction and evaluation, with exceptions for one-off questions and ordinary temporary caching; authorization scope and contagion tier must be separated | Evaluation and retrieval alone are excluded, but feeding protected passages or demonstrations into a learning update can be Training |
 | Prompts and caching | Fixed prompts, system instructions, few-shot examples, agent rules, model-service context and model-purpose persistent caching, tokenization, embedding and indexing are expressly addressed | The reviewed text does not provide equally granular prompt, vector-store or cache rules; these are handled mainly through Training, Deployment, stage inputs and data-disclosure concepts |
 | Software source code | Software derivative, distribution and source obligations depend on AICPL Sections 3–4 and the actual work/product form | Executable software distribution requires editable source, build scripts and related instructions |
 | Downstream transfer | License chain follows copies, distribution, sublicensing, services and results; Tier 4 requires full-chain pass-through without downgrade | Pass-through applies to works, parameters, datasets and adapted products; additional restrictions are prohibited, with specific rules for model and data releases |
-| Breach handling | License terminates automatically; post-termination infringement, exceptions, damages and injunctions are determined under applicable law | First violation has a 30-day cure period; cure restores permission, but does not extend disclosure deadlines |
+| Breach handling | License terminates automatically; a first non-willful violation is reinstated if cured within 30 days after notice; intentional false disclosure and the like are deemed never to have obtained a license under Section 3.6 and cannot be cured. Post-termination infringement, statutory exceptions and damages are determined by the competent authority under applicable law | First violation has a 30-day cure period; cure restores permission, but does not extend disclosure deadlines |
 | Legacy licenses | No automatic retroactivity for GPL/MIT and similar old releases; relicensing requires valid authorization or consent | No automatic upgrade; no blanket compatibility assumption with GPL, CC BY-SA or similar licenses |
 | Enforcement difficulties | Proving training facts, shares, vector indexes, caching, service calls and downstream use; multi-jurisdiction fair-use and TDM exceptions | Training lineage, merging/pruning/partial initialization, affiliates and contractors, privacy, third-party rights, hosting cost and anonymous mirrors |
 | Engineering work | Bilingual text, analysis, open questions and machine-readable metadata discussion; SPDX structuring remains open | Test cases, scenarios, machine-readable reservations and open questions are published |
@@ -162,7 +162,7 @@ Fourth, **contract formation, standard terms, consumer protection, server/user l
 
 ## 8. Questions for the next revision
 
-- How can technical fields distinguish retrieval, persistent knowledge-base use and feedback training?
+- Retrieval augmentation, vector indexing, knowledge-base construction and evaluation are already treated as Training; the remaining boundary is how technical fields distinguish personal reading, retrieval and one-off questions from provision to others through model services, RAG or knowledge bases?
 - When do fixed prompts and agent rules become user input rather than a licensor-provided model-service component?
 - How should retention, deletion and audit rules differ for ordinary caches, model-purpose caches, vector indexes and training datasets?
 - What evidence chain can connect output similarity, missing source notices, API logs, prompts and training records?
