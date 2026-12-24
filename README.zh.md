@@ -50,7 +50,7 @@
 | [`docs/comparison-aicl.zh.md`](docs/comparison-aicl.zh.md) | **与 AICL 的路径对比**：输入侧授权保留与部署后权重/数据二选一、阶段血缘、RAG/评测和补救机制的差异 |
 | [`docs/draft-0.3-candidates.zh.md`](docs/draft-0.3-candidates.zh.md) | **0.3 候选条款留档**：数据清洗链、派生数据和数据中间商已进入 0.3；审计、举证、违约金、争议解决和贡献者授权细节仅作为未采纳的商业/法律议题 |
 | [`docs/design-space.zh.md`](docs/design-space.zh.md) | **设计空间**：自己写一版时必须决定的几个取舍与代价 |
-| [`docs/open-questions.zh.md`](docs/open-questions.zh.md) | **未决问题清单**（33 条），留给律师、维护者、工程师 |
+| [`docs/open-questions.zh.md`](docs/open-questions.zh.md) | **未决问题清单**（34 条），留给律师、维护者、工程师 |
 | [`CONTRIBUTING.zh.md`](CONTRIBUTING.zh.md) | 如何参与 |
 
 English: [README.md](README.md) · [charter.md](docs/charter.md) · [analysis.md](docs/analysis.md) · [comparison-aicl.md](docs/comparison-aicl.md) · [draft-0.3-candidates.md](docs/draft-0.3-candidates.md) · [design-space.md](docs/design-space.md) · [open-questions.md](docs/open-questions.md)
@@ -95,7 +95,7 @@ English: [README.md](README.md) · [charter.md](docs/charter.md) · [analysis.md
 
 ## 状态与路线
 
-- **0.3（现在）**：在 0.2 强义务版上补入派生数据材料、数据加工方与分发方、撤回删除；不把审计、举证责任、违约金或争议解决写进许可正文。可读、可引用、可批评，不可依赖。
+- **0.3（现在）**：在 0.2 强义务版上补入派生数据材料、数据加工方与分发方、撤回删除；不把审计、举证责任、违约金或争议解决写进许可正文。本版为强义务版，路径 B 要求完整复现；实际效果是将闭源、不能合法提供必要材料或依赖隐藏环境的链路推向路径 A 商业许可。可读、可引用、可批评，不可依赖。
 - **下一轮**：把 [`docs/open-questions.zh.md`](docs/open-questions.zh.md) 里的问题逐条拆开，拉律师、开源维护者、模型工程师三方讨论。
 - **向 1.0 的门槛**：至少一个法域的权利基础被确认；一份能进采购清单的文本；一次真实的争议。
 

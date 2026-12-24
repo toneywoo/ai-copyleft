@@ -1,6 +1,6 @@
 # AICPL vs. AICL: Different Licensing Paths
 
-> Prepared on 2026-12-24. This comparison is based on the AICPL 0.2 draft (2026-12-24) and the public v0.1 draft and documentation of [Andy7yan/ai-copyleft-license](https://github.com/Andy7yan/ai-copyleft-license). It is a design comparison between proposals, not legal advice. Outcomes depend on jurisdiction, work type, license text, evidence and the facts of each dispute.
+> Prepared on 2026-12-25. This comparison is based on the AICPL 0.3 draft (2026-12-25) and the public v0.1 draft and documentation of [Andy7yan/ai-copyleft-license](https://github.com/Andy7yan/ai-copyleft-license); the AICL summary is based on its public v0.1 text and documentation without independent line-by-line verification, and its official text controls. It is a design comparison between proposals, not legal advice. Outcomes depend on jurisdiction, work type, license text, evidence and the facts of each dispute.
 
 ## 1. One-sentence difference
 
@@ -14,10 +14,10 @@ Both seek to make training, evaluation, retrieval augmentation and model-service
 
 | Topic | AICPL | AICL |
 |---|---|---|
-| Name | AI Copyleft Public License 0.2 draft | AI Copyleft License v0.1 Public Draft |
+| Name | AI Copyleft Public License 0.3 draft | AI Copyleft License v0.1 Public Draft |
 | Repository | [toneywoo/ai-copyleft](https://github.com/toneywoo/ai-copyleft) | [Andy7yan/ai-copyleft-license](https://github.com/Andy7yan/ai-copyleft-license) |
 | Timing information | Draft dated December 2026; comparison baseline `e88d60f` | Repository created 2026-12-22 01:13 UTC, i.e. 09:13 Beijing time |
-| Text/document license | Repository contents are released under the AICPL 0.2 draft; the license is provided in Chinese and English without a language-choice or conflict rule, while the repository's own maintenance note is in the README copyright/release section | AICL license text and documentation are under CC BY 4.0; other repository materials retain their own notices |
+| Text/document license | Repository contents are released under the AICPL 0.3 draft; the license is provided in Chinese and English without a language-choice or conflict rule, while the repository's own maintenance note is in the README copyright/release section | AICL license text and documentation are under CC BY 4.0; other repository materials retain their own notices |
 | Legal certainty | Explicitly recognizes uncertainty around U.S. fair use, contract formation, China/EU/U.S. applicability and weight/output infringement | Explicitly says the draft has not been production-validated, has no OSI approval and is not guaranteed enforceable; weight copyright, downstream rights, privacy and third-party data remain open |
 
 ## 3. AICL’s main path
@@ -95,7 +95,7 @@ Disclosure identifies whether the work was used, the version used, its approxima
 
 ### 4.3 Uniform strong obligations, not contribution tiers
 
-AICPL 0.2 strong-obligation version no longer divides Training Results into four tiers. It has one set of obligations: every Training Result — whether the Work serves only as an evaluation set, retrieval/index corpus, training-data component, significant source or primary source of capability, and regardless of share or whether it can be separated into independent adapters or modules — when distributed externally or provided as a service, must be licensed under the same terms, publicly released in a form that can fully reproduce all functionality (including weights, parameters and necessary materials), provided with corresponding materials, and passed downstream.
+AICPL 0.3 strong-obligation version no longer divides Training Results into four tiers. It has one set of obligations: every Training Result — whether the Work serves only as an evaluation set, retrieval/index corpus, training-data component, significant source or primary source of capability, and regardless of share or whether it can be separated into independent adapters or modules — when distributed externally or provided as a service, must be licensed under the same terms, publicly released in a form that can fully reproduce all functionality (including weights, parameters and necessary materials), provided with corresponding materials, and passed downstream.
 
 The choice avoids embedding lower-obligation tiers in the same license: the old tier 1 required only disclosure and tier 2 omitted corresponding materials, directly conflicting with "any external distribution must be fully reproducible" and being invoked to refuse opening; the old Section 4.4 also graded "separable parts" separately, reopening the adapter-only or module-only gap. Lower-obligation versions (such as a disclosure-only evaluation/RAG version) will be released separately, not as exceptions within this License.
 

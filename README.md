@@ -50,7 +50,7 @@ The drafter is not a lawyer, only common sense. The value of this text is in pos
 | [`docs/comparison-aicl.md`](docs/comparison-aicl.md) | **Comparison with AICL**: input-side authorization vs. post-deployment weights/data choice, stage lineage, RAG/evaluation and cure mechanics |
 | [`docs/draft-0.3-candidates.md`](docs/draft-0.3-candidates.md) | **0.3 candidate archive**: data-cleaning chains, derived data and intermediaries were adopted; audit, proof, damages, disputes and contributor-chain details remain unadopted commercial/legal discussion |
 | [`docs/design-space.md`](docs/design-space.md) | **Design space**: the trade-offs you must decide if writing your own version |
-| [`docs/open-questions.md`](docs/open-questions.md) | **Open questions** (33 items) for lawyers, maintainers and engineers |
+| [`docs/open-questions.md`](docs/open-questions.md) | **Open questions** (34 items) for lawyers, maintainers and engineers |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | How to take part |
 
 Chinese: [README.zh.md](README.zh.md) · [charter.zh.md](docs/charter.zh.md) · [analysis.zh.md](docs/analysis.zh.md) · [comparison-aicl.zh.md](docs/comparison-aicl.zh.md) · [draft-0.3-candidates.zh.md](docs/draft-0.3-candidates.zh.md) · [design-space.zh.md](docs/design-space.zh.md) · [open-questions.zh.md](docs/open-questions.zh.md)
@@ -95,7 +95,7 @@ The same rule also works in reverse: a model author may release its own newly tr
 
 ## Status and roadmap
 
-- **0.3 (now)**: the 0.2 strong-obligation text plus Derived Data Materials, data processors and distributors, and withdrawal/deletion; audit, burden of proof, liquidated damages and dispute resolution are not written into the license. Readable, citable, criticizable, not reliance-worthy.
+- **0.3 (now)**: the 0.2 strong-obligation text plus Derived Data Materials, data processors and distributors, and withdrawal/deletion; audit, burden of proof, liquidated damages and dispute resolution are not written into the license. This is the strong-obligation version: Path B requires Full Reproducibility and in practice pushes closed, unlawfully unavailable or hidden-environment chains to the Path A commercial license. Readable, citable, criticizable, not reliance-worthy.
 - **Next**: break down [`docs/open-questions.md`](docs/open-questions.md) item by item with lawyers, open-source maintainers and ML engineers.
 - **Gate to 1.0**: the rights basis confirmed in at least one jurisdiction; a text that can enter procurement; one real dispute.
 
