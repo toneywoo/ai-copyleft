@@ -64,13 +64,24 @@ Section 1  Definitions
      Section 4.2(B), Section 5.1 or Section 5.2.
 
 1.3  "You" means the natural person, legal person or unincorporated
-     organization exercising any right under this License, including its
-     employees, agents and contractors acting in its name or for its benefit.
-     Acts performed by an automated system that you deploy, start or control
-     (including pipelines that automatically crawl, reproduce, clean,
-     synthesize data, train, fine-tune, distill, release or serve) are deemed
-     your acts, and their attribution is not changed by the absence of
-     case-by-case human approval.
+     organization exercising any right under this License, including:
+     (a) Affiliates that control, are controlled by, or are under common
+         control with you (Section 1.13);
+     (b) employees, agents, contractors, subcontractors, cloud service
+         providers and other parties acting in your name or for your
+         benefit.
+     Acts within the scope of this License performed by these parties,
+     including Training, fine-tuning, distillation, evaluation, retrieval
+     augmentation, indexing, deployment, caching, distribution or service
+     provision, are deemed your acts; you shall ensure that these parties
+     comply with this License and be liable for their acts under it, and
+     shall cause relevant Affiliates to accept this License or obtain a
+     written license under Section 3.1 before they use the Work in their
+     own name. Acts performed by an automated system that you or these
+     parties deploy, start or control (including pipelines that automatically
+     crawl, reproduce, clean, synthesize data, train, fine-tune, distill,
+     release or serve) are likewise deemed your acts, and their attribution
+     is not changed by the absence of case-by-case human approval.
 
 1.4  "Reproduction" means making copies in any manner, including storage on
      a device, caching, excerpting, extraction, transcoding, tokenization,
@@ -133,16 +144,24 @@ Section 1  Definitions
      Section 3.3.
 
 1.12  "Full Reproducibility" means that a recipient can load, run and modify
-     the Training Result and obtain the same model functionality as provided
-     by the distributor, without depending on the distributor, the Licensor
-     or any third party to separately provide undisclosed weights,
-     parameters, data, access permissions, keys, server-side processing or
-     other authorization. A required component does not constitute an
-     obstacle if the recipient can lawfully obtain it from a public source
-     and its original license permits the uses under this License; where a
-     Training Result is provided only as a hosted service or interface,
-     without enabling the recipient to obtain a loadable copy, Full
-     Reproducibility is not met.
+     the Training Result and obtain the same model functionality and outputs
+     as provided by the distributor that are related to the Work's
+     contribution to that Training Result, without depending on the
+     distributor, the Licensor or any third party to separately provide
+     undisclosed weights, parameters, data, access permissions, keys,
+     server-side processing or other authorization. A required component
+     does not constitute an obstacle if the recipient can lawfully obtain it
+     from a public source and its original license permits the uses under
+     this License; where a Training Result is provided only as a hosted
+     service or interface, without enabling the recipient to obtain a
+     loadable copy, Full Reproducibility is not met.
+
+1.13  "Affiliate" means an entity that controls, is controlled by, or is
+     under common control with you. "Control" means directly or indirectly
+     holding a majority of voting rights, a majority of the seats on the
+     board of directors or similar body, or otherwise determining the
+     entity's management, finances or policies by agreement, equity, charter
+     or otherwise.
 
 
 --------------------------------------------------------------------
@@ -242,21 +261,36 @@ Section 3  Two paths to training, and disclosure
 --------------------------------------------------------------------
 
 3.1  Path A (separate agreement). You may enter into a separate written
-     license agreement with the Licensor on terms agreed between you.
+     license agreement with the Licensor on terms agreed between you. Unless
+     that written license expressly provides otherwise, its scope does not
+     extend to the licensee's Affiliates, contractors, subcontractors, cloud
+     service providers or other parties acting on its behalf, nor to
+     sublicensing, assignment, or successors by corporate reorganization or
+     bankruptcy; absent express provision, no sublicense or assignment is
+     permitted.
 
 3.2  Path B (comply with this License). Without a separate agreement, you
      may choose to fully perform the obligations in Section 3.3, Section 4
-     and Section 5. If you choose Path B, you obtain a license to use the
-     Work for Training purposes from the date Training begins, subject to
-     full performance of those obligations. If you fail to perform, or fail
-     to perform by the deadline or before the time required in Section 3.3,
-     Section 3.5, Section 4 or Section 5, the license terminates
-     automatically (Section 6.1) upon expiry of that deadline or upon that
-     distribution or external provision of services. Training and use
-     carried out while the license was in effect before termination are not
-     retroactively invalidated, but liability for the period of
-     non-performance is not excused; where Section 3.6 applies, the license
-     is deemed never obtained.
+     and Section 5.
+     If you choose Path B, you obtain a license to use the Work for Training
+     purposes from the date Training begins, subject to full performance of
+     those obligations. If you fail to perform, or fail to perform by the
+     deadline or before the time required in Section 3.3, Section 3.5,
+     Section 4 or Section 5, the license terminates automatically
+     (Section 6.1) upon expiry of that deadline or upon that distribution or
+     external provision of services. Training and use carried out while the
+     license was in effect before termination are not retroactively
+     invalidated, but liability for the period of non-performance is not
+     excused; where Section 3.6 applies, the license is deemed never obtained.
+     Where the Work's substantive contribution is inseparable from base-model
+     weights, training data, checkpoints, indices, model service environments
+     or other components that cannot lawfully be provided, or you cannot
+     enable recipients to reproduce the outputs and functionality related to
+     the Work's contribution (Sections 1.12 and 4.2), you may not begin or
+     continue the relevant Training or model processing under Path B; you
+     shall obtain a separate written license under Section 3.1 or stop the
+     relevant conduct; whether Training or use already carried out
+     constitutes infringement is determined under applicable law.
 
 3.3  Disclosure obligation. A licensee under Path B shall complete
      disclosure, publicly, freely and in a searchable manner, by the earlier
@@ -302,6 +336,16 @@ Section 3  Two paths to training, and disclosure
      obtained. A disclosure defect caused by negligence that is cured within
      thirty (30) days after notice is not subject to this Section.
 
+3.7  Anti-circumvention. You may not, through affiliates, subsidiaries,
+     parent entities, subcontracting, joint ventures, cloud services, model
+     hosting, API resale, asset transfers, corporate reorganization or other
+     arrangements, cause the actual trainer, controlling party, beneficiary
+     or service provider to escape the constraints of this License. Normal
+     downstream distribution under Section 5 where recipients are bound by
+     this License does not constitute circumvention. An arrangement in
+     breach of this Section neither suspends the application of this License
+     to you nor makes the relevant conduct licensed.
+
 
 --------------------------------------------------------------------
 Section 4  Treatment of Training Results
@@ -325,12 +369,16 @@ Section 4  Treatment of Training Results
          licensing of the same Training Result does not satisfy this item;
      (C) make the Training Result publicly available in a free and
          searchable manner, including model weights, parameters and other
-         necessary materials sufficient to load, run and reproduce all of
-         its functionality; providing only an API, hosted service, adapter,
-         incremental weights or other fragment that depends on the
-         distributor or a third party separately providing undisclosed
-         parts, or failing to provide together all materials needed for
-         Full Reproducibility, does not satisfy this item;
+         necessary materials sufficient to load, run and reproduce the
+         outputs and functionality related to the Work's contribution;
+         providing only an adapter, API, hosted service, incremental
+         weights, demo site, configuration summary, training logs, partial
+         weights or other fragment that depends on the distributor or a
+         third party separately providing undisclosed parts, or failing to
+         provide together all materials needed for Full Reproducibility,
+         does not satisfy this item; nor does it satisfy this item where
+         the Work's substantive contribution is inseparable from components
+         that cannot lawfully be provided;
      (D) provide the Corresponding Materials or a path to obtain them; where
          the Corresponding Materials involve personal information,
          third-party confidential information or others' rights, they may be
@@ -354,9 +402,20 @@ Section 4  Treatment of Training Results
      adapters or incremental weights, providing only an interface or hosted
      service, or any other arrangement that prevents recipients from
      achieving Full Reproducibility, are deemed a failure to perform this
-     Section. The limitation in Section 1.1 on the scope of rights limits
-     only the grant made by the Licensor and does not reduce your obligations
-     under this Section.
+     Section. Where the Work's substantive contribution is inseparable from
+     base-model weights, training data, checkpoints, indices, model service
+     environments or other components that cannot lawfully be provided, or
+     providing only an adapter, API, hosted service, configuration summary,
+     training logs or partial weights is insufficient to enable recipients
+     to reproduce the outputs and functionality related to the Work's
+     contribution, you may not distribute or provide the Training Result
+     externally under Path B; you shall obtain the necessary third-party
+     authorizations, provide lawful substitute materials, or obtain a
+     separate written license under Section 3.1, and Section 3.2 on not
+     continuing the relevant Training or model processing applies. The
+     limitation in Section 1.1 on the scope of rights limits only the grant
+     made by the Licensor and does not reduce your obligations under this
+     Section.
 
 4.3  Verbatim quotation of limited passages for citation, commentary,
      teaching or news reporting is not Training and does not constitute

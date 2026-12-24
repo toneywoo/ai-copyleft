@@ -49,7 +49,7 @@
 | [`docs/analysis.zh.md`](docs/analysis.zh.md) | **法律与工程分析**：条件/承诺、为什么走复制权、传染四跳、三法域现状、美国入口、存量作品转向路径、技术可行性、草案软肋 |
 | [`docs/comparison-aicl.zh.md`](docs/comparison-aicl.zh.md) | **与 AICL 的路径对比**：输入侧授权保留与部署后权重/数据二选一、阶段血缘、RAG/评测和补救机制的差异 |
 | [`docs/design-space.zh.md`](docs/design-space.zh.md) | **设计空间**：自己写一版时必须决定的几个取舍与代价 |
-| [`docs/open-questions.zh.md`](docs/open-questions.zh.md) | **未决问题清单**（32 条），留给律师、维护者、工程师 |
+| [`docs/open-questions.zh.md`](docs/open-questions.zh.md) | **未决问题清单**（33 条），留给律师、维护者、工程师 |
 | [`CONTRIBUTING.zh.md`](CONTRIBUTING.zh.md) | 如何参与 |
 
 English: [README.md](README.md) · [charter.md](docs/charter.md) · [analysis.md](docs/analysis.md) · [comparison-aicl.md](docs/comparison-aicl.md) · [design-space.md](docs/design-space.md) · [open-questions.md](docs/open-questions.md)
@@ -60,7 +60,7 @@ English: [README.md](README.md) · [charter.md](docs/charter.md) · [analysis.md
 
 1. **默认不许可训练。** 本协议授予复制、改编、分发的许可，但“为训练目的而进行的复制”在授权范围之外。
 2. **两条路。** 要么与许可人另行签书面许可；要么选择路径 B，完整履行本协议的义务（披露 + 记录 + 达到层级时公开成果 + 下游传递），以完整履行为条件取得训练许可。
-3. **义务三条腿。** 披露用了什么、哪个版本、什么比例区间、用在哪个阶段；达到层级时分发训练成果须以同样条款授权、公开成果并提供对应材料；下游接收者继续受同一约束。分发训练成果以接收者能**完整复现**为前提：只交付适配器、增量权重、API 或托管服务不算履行；也不能以“只对部分成果享有权利”或缺少第三方授权为由缩减义务——做不到，就不该拿这份授权，去另行签约。
+3. **义务三条腿。** 披露用了什么、哪个版本、什么比例区间、用在哪个阶段；达到层级时分发训练成果须以同样条款授权、公开成果并提供对应材料；下游接收者继续受同一约束。分发训练成果以接收者能**完整复现**（与本作品贡献相关的输出与功能）为前提：只交付适配器、增量权重、API、托管服务、演示站点或训练日志不算履行；贡献与封闭基座不可分离时也不能走路径 B；不能以“只对部分成果享有权利”或缺少第三方授权为由缩减义务——做不到，就不该拿这份授权，去另行签约。关联方、承包商、外包方和云服务商也纳入“你”的范围，不能换主体规避；商业许可默认不覆盖关联方、再许可与转让。
 4. **传染按贡献分级，不按权利分档。** 按本作品对训练成果的贡献分四级，贡献越深、义务传得越远；所有人拿到的权利只有一档。
 
 | 级别 | 何时落入（定性） | 下游义务 |
