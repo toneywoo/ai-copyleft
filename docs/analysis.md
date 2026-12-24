@@ -268,6 +268,18 @@ AICPL is not the first attempt to write the training chain into a license. Three
 
 Also, "disclosing raw training data" is often unlawful (personal data, purchased data, NDAs). What can land is inventory, ranges and summaries; raw-text disclosure is essentially unsolvable.
 
+### 5.1 Why regulate the input side (Section 2.7)
+
+Section 2.7 carves fixed prompts, knowledge bases, retrieval augmentation, vector indexing and model-purpose persistent caching out of the Section 2.1 grant. Three motives support one another:
+
+**First, it closes the loop.** If training is banned but injection at inference time is not, the ban is trivially bypassed: do not train — just retrieve the text and stuff it into context on every answer, then say "we did not train." That would regulate only "putting text into files," not "feeding text to a model." Section 2.7 brings that route in as well and states that retrieval augmentation, vector indexing, knowledge-base construction and evaluation are Training under Section 1.5, so every route by which a work becomes model capability or model output is subject to the same rules — a separate license, or disclosure plus reciprocal openness.
+
+**Second, it raises the cost for closed models.** Turning public corpora into capability used to cost almost nothing; now fixed prompts, built-in knowledge bases and retrieval augmentation also need a license, and training must either be contracted or disclose which work was used and at which stage. It will not stop every abuse, but it turns "taking for free" from zero cost into an act with a price and a record.
+
+**Third, it makes infringement easier to verify.** Ask a model a question and if it returns highly repetitive text, without Section 2.7 the other side can say "that was retrieved into context at inference" or "the user pasted it in the prompt," and you must rule each out. Section 2.7 first makes retrieval, knowledge bases and fixed prompts licensed and disclosed acts, and together with disclosure under Section 3.3 and records under Section 3.5, it sharply narrows that room to explain: no disclosure, no license, yet highly repetitive output — that is hard to explain away.
+
+**Limits.** High repetition is only prima facie evidence; it does not prove "because of training." The model may have memorized another identical copy from the open web, or the work may be widely reposted. Section 2.7 compresses the space for alternative explanations and shifts the burden of explanation and proof, not turns any repetition into a verdict. This is the other side of the same coin as "failure to extract does not prove non-use" above: detection supplies leads; disclosure and records make the other side explain.
+
 ---
 
 ## 6. This draft's own weak points
