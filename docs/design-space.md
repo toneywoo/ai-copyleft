@@ -35,7 +35,7 @@ When changing this: reservation (a) and disclosure (c) can coexist, but do not m
 
 - **Trainer**: closest to the act, but only useful if you can find and prove it.
 - **Distributor**: the main bearer in this draft. Distribution is visible and traceable (weights, adapters, checkpoints, services).
-- **Service provider**: Section 1.7 counts "making available to the public for interactive use over a network" as distribution, and Section 4.5 now expressly says "a provider of services remains a distributor." On the current text, an API-only provider triggers Section 4.2; Section 4.2(C) requires, from tier 2, public release of the Training Result including weights and parameters sufficient to load and run it, and an API alone does not satisfy it. Whether later versions should relax this is left to open question 10.
+- **Service provider**: Section 1.9 counts "making available to the public for interactive use over a network" as distribution, and Section 4.5 now expressly says "a provider of services remains a distributor." On the current text, a provider delivering a Training Result by API triggers Section 4.2; Section 4.2(C) requires, from tier 2, public release of the Training Result including weights and parameters sufficient to load and run it, and an API alone does not satisfy it. Whether later versions should relax this is left to open question 10.
 - **Downstream recipient**: Section 6.6 protects good-faith recipients: where an upstream party is deemed never to have obtained a license under Section 3.6, their authorization is unaffected. The cost is that Section 3.6 deters the false discloser and knowing downstream, not the good-faith recipient.
 - **How to choose**: placing duties on the person closest to the model or on the person closest to the revenue decides whether the clause can be enforced — and whether small projects are scared off. Most variants will pick only one or two of these actors.
 
@@ -50,7 +50,7 @@ When changing this: reservation (a) and disclosure (c) can coexist, but do not m
 
 - **Automatic termination + cure**: this draft's choice. Breach terminates automatically (Section 6.1); a first non-willful breach may be cured within 30 days of notice (Section 6.2); willful false disclosure is void ab initio (Section 3.6). It depends on no enforcement body, but on someone willing to send notice and sue.
 - **Registration**: the US CLEAR Act protects only registered works. Requiring registration aligns with legislation but excludes blogs, documentation and community answers; for such works the contractual path is more realistic than registration.
-- **No enforcement body**: the 0.1 choice. Light, but "who sues" has no answer (open question 13).
+- **No enforcement body**: the 0.2 choice. Light, but "who sues" has no answer (open question 13).
 - **Governance**: revisions by the maintainer through public discussion, released versions remain valid (Section 8.4); who may change the text and how input is taken in is still open question 18.
 
 ## Four smaller decisions

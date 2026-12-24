@@ -1,6 +1,6 @@
 # AICPL vs. AICL: Different Licensing Paths
 
-> Prepared on 2026-12-24. This comparison is based on AICPL commit `e88d60f` and the public v0.1 draft and documentation of [Andy7yan/ai-copyleft-license](https://github.com/Andy7yan/ai-copyleft-license). It is a design comparison between proposals, not legal advice. Outcomes depend on jurisdiction, work type, license text, evidence and the facts of each dispute.
+> Prepared on 2026-12-24. This comparison is based on the AICPL 0.2 draft (2026-12-24) and the public v0.1 draft and documentation of [Andy7yan/ai-copyleft-license](https://github.com/Andy7yan/ai-copyleft-license). It is a design comparison between proposals, not legal advice. Outcomes depend on jurisdiction, work type, license text, evidence and the facts of each dispute.
 
 ## 1. One-sentence difference
 
@@ -14,10 +14,10 @@ Both seek to make training, evaluation, retrieval augmentation and model-service
 
 | Topic | AICPL | AICL |
 |---|---|---|
-| Name | AI Copyleft Public License 0.1 draft | AI Copyleft License v0.1 Public Draft |
+| Name | AI Copyleft Public License 0.2 draft | AI Copyleft License v0.1 Public Draft |
 | Repository | [toneywoo/ai-copyleft](https://github.com/toneywoo/ai-copyleft) | [Andy7yan/ai-copyleft-license](https://github.com/Andy7yan/ai-copyleft-license) |
 | Timing information | Draft dated December 2026; comparison baseline `e88d60f` | Repository created 2026-12-22 01:13 UTC, i.e. 09:13 Beijing time |
-| Text/document license | Repository contents are released under the AICPL 0.1 draft; Chinese and English texts are both official | AICL license text and documentation are under CC BY 4.0; other repository materials retain their own notices |
+| Text/document license | Repository contents are released under the AICPL 0.2 draft; Chinese and English texts are both official | AICL license text and documentation are under CC BY 4.0; other repository materials retain their own notices |
 | Legal certainty | Explicitly recognizes uncertainty around U.S. fair use, contract formation, China/EU/U.S. applicability and weight/output infringement | Explicitly says the draft has not been production-validated, has no OSI approval and is not guaranteed enforceable; weight copyright, downstream rights, privacy and third-party data remain open |
 
 ## 3. AICL’s main path

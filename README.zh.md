@@ -2,10 +2,10 @@
 
 **把 copyleft 的精神带进模型时代。**
 
-工作名称，暂定。当前为讨论稿（Draft 0.1），2026 年 12 月。  
+工作名称，暂定。当前为讨论稿（Draft 0.2），2026 年 12 月。  
 语言：[中文](README.zh.md) | [English](README.md)
 
-本仓库全部内容依 [AI Copyleft Public License 0.1（草案）](LICENSE) 发布。
+本仓库全部内容依 [AI Copyleft Public License 0.2（草案）](LICENSE) 发布。
 
 > **根本目的：阻止闭源模型无代价地使用公共知识。** 不是禁止闭源，也不是禁止商用；是让“拿了公共积累就关门”不再是一条零成本的路。评判任何条款、修订或建议，先看它有没有让这条零成本路径变贵。
 
@@ -44,19 +44,19 @@
 | 文件 | 内容 |
 |---|---|
 | [`docs/charter.zh.md`](docs/charter.zh.md) | **项目总纲**：为什么发起、继承什么、根本矛盾、长期目标、责任链、自动化与 RSI、非目标、我们承认的边界、宣言 |
-| [`LICENSE`](LICENSE) | **AI Copyleft Public License 0.1 草案**（中文正式文本） |
+| [`LICENSE`](LICENSE) | **AI Copyleft Public License 0.2 草案**（中文正式文本） |
 | [`LICENSE.en.md`](LICENSE.en.md) | 同上，英文正式文本 |
 | [`docs/analysis.zh.md`](docs/analysis.zh.md) | **法律与工程分析**：条件/承诺、为什么走复制权、传染四跳、三法域现状、美国入口、存量作品转向路径、技术可行性、草案软肋 |
 | [`docs/comparison-aicl.zh.md`](docs/comparison-aicl.zh.md) | **与 AICL 的路径对比**：输入侧授权保留与部署后权重/数据二选一、阶段血缘、RAG/评测和补救机制的差异 |
 | [`docs/design-space.zh.md`](docs/design-space.zh.md) | **设计空间**：自己写一版时必须决定的几个取舍与代价 |
-| [`docs/open-questions.zh.md`](docs/open-questions.zh.md) | **未决问题清单**（30 条），留给律师、维护者、工程师 |
+| [`docs/open-questions.zh.md`](docs/open-questions.zh.md) | **未决问题清单**（31 条），留给律师、维护者、工程师 |
 | [`CONTRIBUTING.zh.md`](CONTRIBUTING.zh.md) | 如何参与 |
 
 English: [README.md](README.md) · [charter.md](docs/charter.md) · [analysis.md](docs/analysis.md) · [comparison-aicl.md](docs/comparison-aicl.md) · [design-space.md](docs/design-space.md) · [open-questions.md](docs/open-questions.md)
 
 ---
 
-## AICPL 0.1 主张什么
+## AICPL 0.2 主张什么
 
 1. **默认不许可训练。** 本协议授予复制、改编、分发的许可，但“为训练目的而进行的复制”在授权范围之外。
 2. **两条路。** 要么与许可人另行签书面许可；要么选择路径 B，完整履行本协议的义务（披露 + 记录 + 达到层级时公开成果 + 下游传递），以完整履行为条件取得训练许可。
@@ -74,7 +74,7 @@ English: [README.md](README.md) · [charter.md](docs/charter.md) · [analysis.md
 
 Tier 4 同时是反向门槛：模型作者可以主动把自己新训出的权重按 AICPL 发布，使拿它做教师、蒸馏能力、吸收适配器或直接调用服务的人进入互惠关系；但它不能仅凭"知识"二字，把别人独立训好的闭源模型拖进来。
 
-**这不是开源项目专属的逻辑。** 闭源软件、数据集、语料库、文档、API、SaaS 和企业数据，也可以在 EULA、数据许可或商业合同中保留训练、微调、蒸馏、RAG、知识库、提示词、模型缓存和模型服务授权；需要这些用途的企业，则通过单独的商业授权、数据处理协议和服务条款取得明确许可。开源互惠版本与商业授权版本可以并行，前者建立公共规则，后者承接不希望公开数据、权重、提示词和训练链路的企业需求。
+**这不是开源项目专属的逻辑。** 闭源软件、数据集、语料库、文档、API、SaaS 和企业数据，也可以在 EULA、数据许可或商业合同中保留训练、微调、蒸馏、RAG、知识库、提示词、模型缓存和模型服务授权；需要这些用途的企业，则通过单独的商业授权、数据处理协议和服务条款取得明确许可。开源互惠版本与商业授权版本可以并行，前者建立公共规则，后者承接不希望公开数据、权重、提示词和训练链路的企业需求。AICPL 本身是开源互惠许可，不是商业内容的唯一授权模板：商业合同不必照搬公开权重和分级传染，可按训练、RAG、提示词、缓存和模型服务的范围单独约定许可费、期限、地域、用户、审计与删除义务。
 
 ---
 
@@ -101,7 +101,7 @@ Tier 4 同时是反向门槛：模型作者可以主动把自己新训出的权�
 
 ## 状态与路线
 
-- **0.1（现在）**：草案许可 + 总纲 + 分析 + 未决问题。可读、可引用、可批评，不可依赖。
+- **0.2（现在）**：草案许可 + 总纲 + 分析 + 未决问题。可读、可引用、可批评，不可依赖。
 - **下一轮**：把 [`docs/open-questions.zh.md`](docs/open-questions.zh.md) 里的问题逐条拆开，拉律师、开源维护者、模型工程师三方讨论。
 - **向 1.0 的门槛**：至少一个法域的权利基础被确认；一份能进采购清单的文本；一次真实的争议。
 
@@ -109,13 +109,13 @@ Tier 4 同时是反向门槛：模型作者可以主动把自己新训出的权�
 
 开 issue，或到 [Discussions](https://github.com/toneywoo/ai-copyleft/discussions) 的 [RFC 帖](https://github.com/toneywoo/ai-copyleft/discussions/2) 下直接批评。反对意见优先，尤其是带判例、带数据、带工程细节的反对意见。不受欢迎的：站队、人身攻击、把项目当诉讼工具。详见 [`CONTRIBUTING.zh.md`](CONTRIBUTING.zh.md)。
 
-0.1 阶段不设执行主体，也不是诉讼工具；谁来执行留待讨论（见 open-questions 第 13 条）。
+0.2 阶段不设执行主体，也不是诉讼工具；谁来执行留待讨论（见 open-questions 第 13 条）。
 
 ---
 
 ## 本仓库的许可
 
-本仓库全部内容——包括这份 README 和 `docs/` 下的每一份文档——依 **AI Copyleft Public License 0.1（草案）** 发布。
+本仓库全部内容——包括这份 README 和 `docs/` 下的每一份文档——依 **AI Copyleft Public License 0.2（草案）** 发布。
 
 也就是说：你可以读、可以引用、可以分发；**但你要拿它去训练，同样落在第 2 条之外**，要走第 3 条。把它做成固定提示词、知识库、检索增强语料、模型服务，或为模型用途做持久索引、缓存和分词嵌入，也按第 2.7 条处理；个人阅读、检索和一次性问答，以及正常传输、浏览、安全、备份所需的临时缓存除外。文档也不例外。
 

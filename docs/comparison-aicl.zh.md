@@ -1,6 +1,6 @@
 # AICPL 与 AICL 的路径差异
 
-> 整理时间：2026-12-24。依据为 AICPL 撰写时的 `e88d60f` 提交，以及公开的 [Andy7yan/ai-copyleft-license](https://github.com/Andy7yan/ai-copyleft-license) v0.1 草案和其文档。本文是项目间的设计对照，不是法律意见；具体适用仍取决于法域、作品类型、许可文本、证据和个案事实。
+> 整理时间：2026-12-24。依据为 AICPL 0.2 草案（2026-12-24），以及公开的 [Andy7yan/ai-copyleft-license](https://github.com/Andy7yan/ai-copyleft-license) v0.1 草案和其文档。本文是项目间的设计对照，不是法律意见；具体适用仍取决于法域、作品类型、许可文本、证据和个案事实。
 
 ## 1. 一句话区别
 
@@ -14,10 +14,10 @@
 
 | 项目 | AICPL | AICL |
 |---|---|---|
-| 名称 | AI Copyleft Public License 0.1（草案） | AI Copyleft License v0.1 Public Draft |
+| 名称 | AI Copyleft Public License 0.2（草案） | AI Copyleft License v0.1 Public Draft |
 | 仓库 | [toneywoo/ai-copyleft](https://github.com/toneywoo/ai-copyleft) | [Andy7yan/ai-copyleft-license](https://github.com/Andy7yan/ai-copyleft-license) |
 | 公开时间信息 | 本文撰写时为 2026 年 12 月；基线提交 `e88d60f` | 仓库创建于 2026-12-22 01:13 UTC，即北京时间 2026-12-22 09:13 |
-| 文本与文档许可 | 仓库内容依 AICPL 0.1 草案发布；中英文均为正式文本 | AICL 许可证文本和文档依 CC BY 4.0 发布；仓库中的其他材料以其各自声明为准 |
+| 文本与文档许可 | 仓库内容依 AICPL 0.2 草案发布；中英文均为正式文本 | AICL 许可证文本和文档依 CC BY 4.0 发布；仓库中的其他材料以其各自声明为准 |
 | 法律确定性 | 明确承认美国合理使用、合同成立、中欧美法律适用和权重/输出侵权认定等仍有不确定性 | 明确表示尚未经过生产级法律验证，不声称获得 OSI 批准或保证可执行；权重版权、下游权利、隐私和第三方数据等问题仍待解决 |
 
 ## 3. AICL 的主要路径

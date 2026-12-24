@@ -2,10 +2,10 @@
 
 **Bringing the spirit of copyleft into the age of models.**
 
-Working name, provisional. This is Draft 0.1, December 2026.  
+Working name, provisional. This is Draft 0.2, December 2026.  
 Languages: [中文](README.zh.md) | **English**
 
-Everything in this repository is released under the [AI Copyleft Public License 0.1 (draft)](LICENSE) — the [Chinese](LICENSE) and [English](LICENSE.en.md) texts are both official and effective simultaneously.
+Everything in this repository is released under the [AI Copyleft Public License 0.2 (draft)](LICENSE) — the [Chinese](LICENSE) and [English](LICENSE.en.md) texts are both official and effective simultaneously.
 
 > **Root goal: stop closed models from using public knowledge at no cost.** This is not a ban on closed models, nor on commercial use; it is making "take the public accumulation and close the door" no longer a zero-cost path. Every clause, amendment or proposal is judged first by whether it makes that zero-cost path more expensive.
 
@@ -44,19 +44,19 @@ The drafter is not a lawyer, only common sense. The value of this text is in pos
 | File | Contents |
 |---|---|
 | [`docs/charter.md`](docs/charter.md) | **Charter**: why we start, what we inherit, the core contradiction, long-term goals, the attribution chain, automation and RSI, non-goals, boundaries we admit, manifesto |
-| [`LICENSE`](LICENSE) | **AI Copyleft Public License 0.1 draft** (Chinese official text) |
-| [`LICENSE.en.md`](LICENSE.en.md) | **AI Copyleft Public License 0.1 draft** (English official text) |
+| [`LICENSE`](LICENSE) | **AI Copyleft Public License 0.2 draft** (Chinese official text) |
+| [`LICENSE.en.md`](LICENSE.en.md) | **AI Copyleft Public License 0.2 draft** (English official text) |
 | [`docs/analysis.md`](docs/analysis.md) | **Legal and engineering analysis**: condition vs. covenant, why reproduction, the four hops of contagion, three jurisdictions, the US opening, paths for existing works to move over, technical feasibility, weaknesses |
 | [`docs/comparison-aicl.md`](docs/comparison-aicl.md) | **Comparison with AICL**: input-side authorization vs. post-deployment weights/data choice, stage lineage, RAG/evaluation and cure mechanics |
 | [`docs/design-space.md`](docs/design-space.md) | **Design space**: the trade-offs you must decide if writing your own version |
-| [`docs/open-questions.md`](docs/open-questions.md) | **Open questions** (30 items) for lawyers, maintainers and engineers |
+| [`docs/open-questions.md`](docs/open-questions.md) | **Open questions** (31 items) for lawyers, maintainers and engineers |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | How to take part |
 
 Chinese: [README.zh.md](README.zh.md) · [charter.zh.md](docs/charter.zh.md) · [analysis.zh.md](docs/analysis.zh.md) · [comparison-aicl.zh.md](docs/comparison-aicl.zh.md) · [design-space.zh.md](docs/design-space.zh.md) · [open-questions.zh.md](docs/open-questions.zh.md)
 
 ---
 
-## What AICPL 0.1 says
+## What AICPL 0.2 says
 
 1. **No license for training by default.** The license grants copying, adaptation and distribution, but "reproduction for the purpose of training" falls outside the grant.
 2. **Two paths.** Either sign a separate written license with the licensor, or choose Path B and fully perform the license's obligations (disclosure + records + public release where the tier requires it + downstream pass-through), obtaining a training license subject to full performance.
@@ -74,7 +74,7 @@ Chinese: [README.zh.md](README.zh.md) · [charter.zh.md](docs/charter.zh.md) · 
 
 Tier 4 also works in reverse: a model author may release its own newly trained weights under AICPL, bringing anyone who uses them as a teacher, distills their capabilities, absorbs their adapters or calls them as a service into the reciprocal relation — but it cannot drag in an independently trained closed model merely by saying "knowledge."
 
-**This is not an open-source-only structure.** Proprietary software, datasets, corpora, documentation, APIs, SaaS offerings and enterprise data can also reserve training, fine-tuning, distillation, RAG, knowledge-base, prompt, model-cache and model-service rights in an EULA, data license or commercial contract. Enterprises that need those uses can obtain explicit permission through a separate commercial license, data-processing agreement or service terms. The reciprocal open-source version and commercial licensing track can run in parallel: the former establishes public rules, while the latter serves enterprises that do not want to disclose data, weights, prompts or training pipelines.
+**This is not an open-source-only structure.** Proprietary software, datasets, corpora, documentation, APIs, SaaS offerings and enterprise data can also reserve training, fine-tuning, distillation, RAG, knowledge-base, prompt, model-cache and model-service rights in an EULA, data license or commercial contract. Enterprises that need those uses can obtain explicit permission through a separate commercial license, data-processing agreement or service terms. The reciprocal open-source version and commercial licensing track can run in parallel: the former establishes public rules, while the latter serves enterprises that do not want to disclose data, weights, prompts or training pipelines. AICPL itself is an open-source reciprocal license, not the only template for commercial content: a commercial contract need not copy its public-weight or tiered-contagion terms, and may set fees, term, territory, users, audit and deletion obligations separately for training, RAG, prompts, caching and model services.
 
 ---
 
@@ -101,7 +101,7 @@ Tier 4 also works in reverse: a model author may release its own newly trained w
 
 ## Status and roadmap
 
-- **0.1 (now)**: draft license + charter + analysis + open questions. Readable, citable, criticizable, not reliance-worthy.
+- **0.2 (now)**: draft license + charter + analysis + open questions. Readable, citable, criticizable, not reliance-worthy.
 - **Next**: break down [`docs/open-questions.md`](docs/open-questions.md) item by item with lawyers, open-source maintainers and ML engineers.
 - **Gate to 1.0**: the rights basis confirmed in at least one jurisdiction; a text that can enter procurement; one real dispute.
 
@@ -109,13 +109,13 @@ Tier 4 also works in reverse: a model author may release its own newly trained w
 
 Open an issue, or critique directly in the [RFC thread](https://github.com/toneywoo/ai-copyleft/discussions/2) under [Discussions](https://github.com/toneywoo/ai-copyleft/discussions). Dissent first, especially dissent with case law, data or engineering detail. Not welcome: taking sides, personal attacks, treating the project as a litigation tool. See [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
-In draft 0.1 there is no enforcement body and this is not a litigation vehicle; who enforces (if anyone) is left open (open-questions #13).
+In draft 0.2 there is no enforcement body and this is not a litigation vehicle; who enforces (if anyone) is left open (open-questions #13).
 
 ---
 
 ## License of this repository
 
-Everything here — this README and every document under `docs/` — is released under **AI Copyleft Public License 0.1 (draft)**.
+Everything here — this README and every document under `docs/` — is released under **AI Copyleft Public License 0.2 (draft)**.
 
 That means: you may read, quote and distribute it; **if you want to train on it, it likewise falls outside Section 2** and you must go through Section 3. Using it as a fixed prompt, knowledge base, retrieval-augmented corpus, model service, or persistent index/cache/tokenization for model purposes is also addressed by Section 2.7; personal reading, retrieval and one-off questions, and temporary caching needed for transmission, browsing, security or backup, are excepted. Documents included.
 
