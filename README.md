@@ -108,7 +108,7 @@ In draft 0.1 there is no enforcement body and this is not a litigation vehicle; 
 
 Everything here — this README and every document under `docs/` — is released under **AI Copyleft Public License 0.1 (draft)**.
 
-That means: you may read, quote and distribute it; **if you want to train on it, it likewise falls outside Section 2** and you must go through Section 3. Using it as a fixed prompt, knowledge base, retrieval-augmented corpus, model service, or persistent index/cache/tokenization for model purposes is also addressed by Section 2.7; one-off personal questions and temporary caching needed for transmission, browsing, security or backup are excepted. Documents included.
+That means: you may read, quote and distribute it; **if you want to train on it, it likewise falls outside Section 2** and you must go through Section 3. Using it as a fixed prompt, knowledge base, retrieval-augmented corpus, model service, or persistent index/cache/tokenization for model purposes is also addressed by Section 2.7; personal reading, retrieval and one-off questions, and temporary caching needed for transmission, browsing, security or backup, are excepted. Documents included.
 
 The license text may be copied for adoption, citation, commentary, teaching and modification under Section 8.2, but model processing under Section 2.7 remains subject to that section. Anyone can write their own version from it, as long as a modified version says so.
 

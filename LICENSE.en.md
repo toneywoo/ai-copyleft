@@ -149,27 +149,33 @@ Section 2  Scope of grant; training is not licensed
 
 2.7  Model processing, prompts and caching. The reproduction, adaptation and
      distribution license granted by Section 2.1 does not cover the
-     following model processing or commercial uses unless a separate
-     written license is obtained under Section 3.1; where the conduct
-     constitutes Training under Section 1.5, the licensee may also
-     comply with Section 3.2:
+     following model processing unless a separate written license is
+     obtained under Section 3.1; where the conduct constitutes Training
+     under Section 1.5, the licensee may also comply with Section 3.2:
 
      (a) using all or a substantial part of the Work for training,
          fine-tuning, distillation, alignment, evaluation, retrieval
          augmentation, vector indexing, knowledge-base construction,
          synthetic-data generation, or other processing aimed at model
-         capability;
+         capability; retrieval augmentation, vector indexing, knowledge-base
+         construction and evaluation constitute Training under
+         Section 1.5, with the tier determined under Section 4.4, except
+         as exempted below in this Section;
 
      (b) using the Work as a system prompt, fixed instruction, prompt
          template, few-shot example, agent rule, built-in product prompt,
-         or a component of a model service;
+         or a component of a model service used to supply instructions,
+         examples, context or fixed knowledge to a model;
 
      (c) persistent caching, reproduction, storage, tokenization,
          embedding, indexing, or creation of searchable copies for the
          foregoing purposes.
 
      Making necessary copies for personal reading, retrieval, commentary,
-     teaching, or asking a one-off question to a model is not deemed
+     teaching, or asking a one-off question to a model, including
+     temporary reproduction, tokenization, vectorization and caching
+     within a single session to answer such a one-off question, does not
+     constitute model processing under this Section and is not deemed
      Training under Section 1.5 and does not trigger the Training license
      obligations in Section 3; however, this sentence does not apply where
      the Work is provided to others through a model service, retrieval
@@ -405,7 +411,8 @@ Section 8  Draft status, versions and miscellaneous
      for Training, model services, retrieval augmentation, knowledge
      bases, fixed prompts or other model processing under Section 2.7,
      except for copies necessary for adoption, citation, commentary,
-     teaching or one-off questions.
+     teaching, personal reading, retrieval or one-off questions, and
+     temporary caching necessary for normal transmission or operation.
 
 8.3  Matters left open for later versions include: ratios and metrics for
      each contagion tier (Section 4.4); periods for disclosure and records;
