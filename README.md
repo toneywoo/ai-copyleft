@@ -49,7 +49,7 @@ The drafter is not a lawyer, only common sense. The value of this text is in pos
 | [`docs/analysis.md`](docs/analysis.md) | **Legal and engineering analysis**: condition vs. covenant, why reproduction, the four hops of contagion, three jurisdictions, the US opening, paths for existing works to move over, technical feasibility, weaknesses |
 | [`docs/comparison-aicl.md`](docs/comparison-aicl.md) | **Comparison with AICL**: input-side authorization vs. post-deployment weights/data choice, stage lineage, RAG/evaluation and cure mechanics |
 | [`docs/design-space.md`](docs/design-space.md) | **Design space**: the trade-offs you must decide if writing your own version |
-| [`docs/open-questions.md`](docs/open-questions.md) | **Open questions** (31 items) for lawyers, maintainers and engineers |
+| [`docs/open-questions.md`](docs/open-questions.md) | **Open questions** (32 items) for lawyers, maintainers and engineers |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | How to take part |
 
 Chinese: [README.zh.md](README.zh.md) · [charter.zh.md](docs/charter.zh.md) · [analysis.zh.md](docs/analysis.zh.md) · [comparison-aicl.zh.md](docs/comparison-aicl.zh.md) · [design-space.zh.md](docs/design-space.zh.md) · [open-questions.zh.md](docs/open-questions.zh.md)
@@ -60,13 +60,13 @@ Chinese: [README.zh.md](README.zh.md) · [charter.zh.md](docs/charter.zh.md) · 
 
 1. **No license for training by default.** The license grants copying, adaptation and distribution, but "reproduction for the purpose of training" falls outside the grant.
 2. **Two paths.** Either sign a separate written license with the licensor, or choose Path B and fully perform the license's obligations (disclosure + records + public release where the tier requires it + downstream pass-through), obtaining a training license subject to full performance.
-3. **Three legs of obligation.** Disclose what was used, which version, what share range, at which stage; when distributing a training result at the applicable tier, license it under the same terms, release it publicly and provide corresponding materials; downstream recipients stay bound by the same terms.
+3. **Three legs of obligation.** Disclose what was used, which version, what share range, at which stage; when distributing a training result at the applicable tier, license it under the same terms, release it publicly and provide corresponding materials; downstream recipients stay bound by the same terms. Distributing a training result presupposes that recipients can **fully reproduce** it: adapters, incremental weights, APIs or hosted services alone do not satisfy this, and you may not narrow your obligations by invoking rights in only part of the result or the absence of third-party authorization — if you cannot meet the condition, you should not take this license; negotiate separately.
 4. **Contagion is graded by contribution, not by tiers of rights.** Four tiers scale how far the obligation travels; every recipient receives the same set of rights.
 
 | Tier | When it applies (qualitative) | Downstream obligations |
 |---|---|---|
 | 1 Trace | Evaluation set, retrieval/index corpus, or negligible share after deduplication | Disclosure + attribution + same-terms downstream licensing + pass-through; no public release, no corresponding materials |
-| 2 Component | Substantially in the training data, not yet significant | Same-terms downstream licensing + public release of the training result (including weights and parameters) + pass-through; no corresponding materials |
+| 2 Component | Substantially in the training data, not yet significant | Same-terms downstream licensing + public release of the training result (fully reproducible: including weights, parameters and other necessary materials) + pass-through; no corresponding materials |
 | 3 Substantial | Significant contribution to specific capability or overall performance | Same as tier 2 + corresponding materials or access to them |
 | 4 Dominant · highest-reciprocity zone | Bound expression substantially absorbed into the model and passed downstream through weights, adapters, distillation, synthetic data, reproducing outputs or services; or primary source of capability, or weights/reproducing outputs substantially reproducing the work | Same as tier 3; full-chain rule in Section 4.5, and no tier may be lowered |
 

@@ -114,7 +114,8 @@ Section 1  Definitions
      third-party model or system forms part of the service, this License
      applies only to the service's use of the Work; that third-party model or
      system is not a Training Result, and this License does not require its
-     weights, parameters or source code to be opened.
+     weights, parameters or source code to be opened; the Training Result
+     must, however, remain fully reproducible (Section 1.12).
 
 1.9  "Distribute" means providing copies of, access to, or interactive use
      of the Work, an adaptation or a Training Result to others in any form,
@@ -130,6 +131,18 @@ Section 1  Definitions
 
 1.11  "Disclose" / "Disclosure" means the public statement made under
      Section 3.3.
+
+1.12  "Full Reproducibility" means that a recipient can load, run and modify
+     the Training Result and obtain the same model functionality as provided
+     by the distributor, without depending on the distributor, the Licensor
+     or any third party to separately provide undisclosed weights,
+     parameters, data, access permissions, keys, server-side processing or
+     other authorization. A required component does not constitute an
+     obstacle if the recipient can lawfully obtain it from a public source
+     and its original license permits the uses under this License; where a
+     Training Result is provided only as a hosted service or interface,
+     without enabling the recipient to obtain a loadable copy, Full
+     Reproducibility is not met.
 
 
 --------------------------------------------------------------------
@@ -299,36 +312,51 @@ Section 4  Treatment of Training Results
      this Section.
 
 4.2  A distributor of a Training Result (excluding Reproducing Outputs
-     under Section 1.7(b)) shall perform the obligations among the following
+     under Section 1.7(b)) must make the Training Result fully reproducible
+     (Section 1.12), and shall perform the obligations among the following
      items that apply to the tier determined under Section 4.4; item (A)
      applies at every tier:
      (A) retain the Work's copyright notice, license notice and source
          attribution, and indicate the Work's location, use or citation in
          the Training;
-     (B) within the scope of the rights you hold or are entitled to grant,
-         license the Training Result to recipients under the same terms of
+     (B) license the Training Result to recipients under the same terms of
          this License, so that they remain bound by this License upon
-         further distribution;
-     (C) as to the part in which you hold rights or are entitled to grant
-         them, make the Training Result publicly available in a free and
-         searchable manner, including model weights and parameters sufficient
-         to load, run and reproduce the result; providing only an API, hosted
-         service or other access without delivering the weights does not
-         satisfy this item;
+         further distribution; partial, split or differently conditioned
+         licensing of the same Training Result does not satisfy this item;
+     (C) make the Training Result publicly available in a free and
+         searchable manner, including model weights, parameters and other
+         necessary materials sufficient to load, run and reproduce all of
+         its functionality; providing only an API, hosted service, adapter,
+         incremental weights or other fragment that depends on the
+         distributor or a third party separately providing undisclosed
+         parts, or failing to provide together all materials needed for
+         Full Reproducibility, does not satisfy this item;
      (D) provide the Corresponding Materials or a path to obtain them; where
          the Corresponding Materials involve personal information,
          third-party confidential information or others' rights, they may be
          provided in redacted, summarized, tiered or confidential-review
          form, and any part that genuinely cannot be provided is governed by
          Section 3.4.
-     You shall perform this Section only within the scope of the rights you
-     lawfully hold or are entitled to grant; this License neither requires
-     you to grant, nor deems you to have obtained, rights of any third party
-     in models, data, code, trademarks, patents, personal information or
-     trade secrets. If you cannot lawfully perform these items, you may not
-     distribute the Training Result or provide related services externally
-     under Path B; you shall stop the relevant conduct, obtain the necessary
-     consents, or obtain a separate written license under Section 3.1.
+     When distributing a Training Result under this Section, you must be
+     able to make it fully reproducible by recipients and be entitled to
+     make the grants above. This License does not obtain or provide for you
+     any rights of third parties in models, data, code, trademarks, patents,
+     personal information or trade secrets, and the Licensor is not obliged
+     to obtain such rights for you; the absence of such rights does not
+     reduce or excuse your obligations under this Section. If you cannot
+     make the Training Result fully reproducible by recipients, or cannot
+     lawfully perform these items, the condition for obtaining a license
+     under this License is not met, and you may not distribute the Training
+     Result or provide related services externally under Path B; you shall
+     stop the relevant conduct, obtain the necessary rights, or obtain a
+     separate written license under Section 3.1. Arrangements such as using
+     affiliates, tiered licensing, split or staged releases, delivering only
+     adapters or incremental weights, providing only an interface or hosted
+     service, or any other arrangement that prevents recipients from
+     achieving Full Reproducibility, are deemed a failure to perform this
+     Section. The limitation in Section 1.1 on the scope of rights limits
+     only the grant made by the Licensor and does not reduce your obligations
+     under this Section.
 
 4.3  Verbatim quotation of limited passages for citation, commentary,
      teaching or news reporting is not Training and does not constitute
@@ -338,9 +366,11 @@ Section 4  Treatment of Training Results
 
 4.4  Contagion tiers. The tier determines the scope of the obligations in
      Section 4.2 and how far they travel downstream; it does not alter the
-     scope of rights granted to anyone under this License. Recipients of a Training Result
-     at any tier obtain the same baseline rights under this License. The
-     tier is determined by the Work's contribution to the Training Result:
+     scope of rights granted to anyone under this License. The Full
+     Reproducibility precondition in Section 4.2 applies at every tier.
+     Recipients of a Training Result at any tier obtain the same baseline
+     rights under this License. The tier is determined by the Work's
+     contribution to the Training Result:
      Tier 1 (Trace): the Work serves only as an evaluation set, retrieval
          or indexing corpus, or a negligible share of the training data that
          does not constitute a substantive component after deduplication.
@@ -409,9 +439,9 @@ Section 4  Treatment of Training Results
      Where a third-party foundation model or system included in the service
      is not itself a Training Result, this Section does not require its
      weights, parameters or source code to be opened; however, Section 4.2
-     still applies where that third-party model or system is itself a
-     Training Result, or where the service delivers a Training Result at a
-     level triggering Section 4.2(C).
+     applies where the service delivers a Training Result, or where the
+     service is provided on the basis of a Training Result that recipients
+     cannot fully reproduce.
 
 
 --------------------------------------------------------------------
@@ -431,11 +461,14 @@ Section 5  Passing terms downstream
 
 5.2  When you distribute a Training Result and Section 4.4 requires this
      Section to apply (other than Reproducing Outputs, which are governed by
-     Section 4.6), you shall, within the scope of the rights you hold or are
-     entitled to grant in the Training Result, ensure that recipients remain
-     bound by this License on further distribution, by including this License
-     and requiring compliance through your license terms; the limitation in
-     Section 4.2 on the source of rights applies to this Section.
+     Section 4.6), you shall ensure that recipients remain bound by this
+     License on further distribution, by including this License and
+     requiring compliance through your license terms; the conditions in
+     Section 4.2 on Full Reproducibility and the source of rights apply to
+     this Section. You may not limit the scope passed to recipients or
+     excuse your obligations under this Section on the ground that you hold
+     rights in only part of the Training Result, lack third-party
+     authorization, or rely on split licensing.
 
 5.3  You may not use technical measures (access controls, license keys,
      use restrictions, etc.) to prevent others from exercising the rights
