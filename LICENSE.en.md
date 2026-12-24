@@ -62,12 +62,12 @@ Section 1  Definitions
 
 1.3  "You" means the natural person, legal person or unincorporated
      organization exercising any right under this License, including its
-     employees, agents and contractors acting on its behalf. Acts performed by
-     an automated system that you deploy, start or control (including pipelines that
-     automatically crawl, reproduce, clean, synthesize data, train,
-     fine-tune, distill, release or serve) are deemed your acts, and their
-     attribution is not changed by the absence of case-by-case human
-     approval.
+     employees, agents and contractors acting in its name or for its benefit.
+     Acts performed by an automated system that you deploy, start or control
+     (including pipelines that automatically crawl, reproduce, clean,
+     synthesize data, train, fine-tune, distill, release or serve) are deemed
+     your acts, and their attribution is not changed by the absence of
+     case-by-case human approval.
 
 1.4  "Reproduction" means making copies in any manner, including storage on
      a device, caching, excerpting, extraction, transcoding, tokenization,
@@ -119,7 +119,7 @@ Section 2  Scope of grant; training is not licensed
 2.1  Subject to compliance with this License, the Licensor grants you a
      worldwide, royalty-free, non-exclusive license to reproduce, adapt and
      distribute the Work and adaptations thereof, except as provided in
-     Section 2.2 and Section 3.
+     Section 2.2, Section 2.7 and Section 3.
 
 2.2  The reproduction license granted by this License does not include
      reproduction for training purposes. Unless a separate written license is
