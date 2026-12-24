@@ -2,7 +2,7 @@
 
 [中文](charter.zh.md) | **English**
 
-Working name, provisional. Draft 0.2, December 2026.
+Working name, provisional. Draft 0.3, December 2026.
 
 This document sets out the intellectual roots, the practical contradiction, the value position and the goals. It is not the license text. The terms are provided in both [`Chinese`](../LICENSE.zh.md) and [`English`](../LICENSE.en.md); the note that this repository's own content is governed by the Chinese text is in the README copyright and release section. For legal and engineering constraints see [`analysis.md`](analysis.md); for open questions see [`open-questions.md`](open-questions.md).
 
@@ -173,12 +173,12 @@ Honesty is part of this draft. Every item below may be overturned:
 - **Training data cannot be disclosed item by item.** Only as inventories and ranges.
 - **The strong threshold is high.** Uniform obligations do not tier by contribution: any external evaluation, RAG or index service must fully reproduce the whole chain; where a closed base model or unavailable data cannot support that, only commercial licensing remains. This is the version's trade-off; lower-obligation versions are left for separate release later.
 - **"Fully out of control" automation has no answer.** Attribution when a system exceeds design goals and cannot be stopped has no specific rule.
-- **No lawyer review.** This is a 0.2 draft, not legal advice.
+- **No lawyer review.** This is a 0.3 draft, not legal advice.
 
 ---
 
 ## 11. Status and roadmap
 
-- **0.2 (now)**: draft license + charter + analysis + open questions. Readable, citable, criticizable, not reliance-worthy.
+- **0.3 (now)**: draft license + charter + analysis + open questions. Readable, citable, criticizable, not reliance-worthy.
 - **Next**: break down [`open-questions.md`](open-questions.md) item by item with lawyers, open-source maintainers and ML engineers.
 - **Gate to 1.0**: the rights basis confirmed in at least one jurisdiction; a text that can enter procurement; one real dispute.

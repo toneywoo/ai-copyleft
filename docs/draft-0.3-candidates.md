@@ -4,6 +4,8 @@ Working name, provisional. Draft 0.3 candidates, December 2026.
 
 > This is not the license text and not legal advice. It organizes two recent discussions into candidate clauses for maintainers, contributors and external counsel. Before entering `LICENSE.en.md` or `LICENSE.zh.md`, the text needs review for jurisdictional differences, standard-form contract rules, personal information, database rights, trade secrets and dispute resolution.
 >
+> Note, 25 December 2026: the 0.3 draft adopted the core data-chain parts of this file (Derived Data Materials, data processors and distributors, scope of authorization, withdrawal/deletion and downstream pass-through). Suggestions on audit, burden of proof, liquidated damages, dispute resolution and multi-contributor evidence remain here for discussion and are not part of the 0.3 license text.
+>
 > This file does not regulate language-version selection, text-conflict rules or the language adopters use; see the README copyright and release note for this repository's own language arrangement.
 
 ---

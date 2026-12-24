@@ -2,10 +2,10 @@
 
 **Bringing the spirit of copyleft into the age of models.**
 
-Working name, provisional. This is Draft 0.2, December 2026.  
+Working name, provisional. This is Draft 0.3, December 2026.
 Languages: [中文](README.zh.md) | **English**
 
-Everything in this repository is released under the [AI Copyleft Public License 0.2 (draft)](LICENSE.zh.md). The license is provided in a [Chinese text](LICENSE.zh.md) and an [English text](LICENSE.en.md); for this repository's own grant the Chinese text governs and the English text is a reference translation. Adopters may choose either language version for their own projects.
+Everything in this repository is released under the [AI Copyleft Public License 0.3 (draft)](LICENSE.zh.md). The license is provided in a [Chinese text](LICENSE.zh.md) and an [English text](LICENSE.en.md); for this repository's own grant the Chinese text governs and the English text is a reference translation. Adopters may choose either language version for their own projects.
 
 > **Root goal: stop closed models from using public knowledge at no cost.** This is not a ban on closed models, nor on commercial use; it is making "take the public accumulation and close the door" no longer a zero-cost path. Every clause, amendment or proposal is judged first by whether it makes that zero-cost path more expensive.
 
@@ -44,8 +44,8 @@ The drafter is not a lawyer, only common sense. The value of this text is in pos
 | File | Contents |
 |---|---|
 | [`docs/charter.md`](docs/charter.md) | **Charter**: why we start, what we inherit, the core contradiction, long-term goals, the attribution chain, automation and RSI, non-goals, boundaries we admit, manifesto |
-| [`LICENSE.zh.md`](LICENSE.zh.md) | **AI Copyleft Public License 0.2 draft** (Chinese text; governs this repository) |
-| [`LICENSE.en.md`](LICENSE.en.md) | **AI Copyleft Public License 0.2 draft** (English text; reference translation) |
+| [`LICENSE.zh.md`](LICENSE.zh.md) | **AI Copyleft Public License 0.3 draft** (Chinese text; governs this repository) |
+| [`LICENSE.en.md`](LICENSE.en.md) | **AI Copyleft Public License 0.3 draft** (English text; reference translation) |
 | [`docs/analysis.md`](docs/analysis.md) | **Legal and engineering analysis**: condition vs. covenant, why reproduction, the four hops of contagion, three jurisdictions, the US opening, paths for existing works to move over, technical feasibility, weaknesses |
 | [`docs/comparison-aicl.md`](docs/comparison-aicl.md) | **Comparison with AICL**: input-side authorization vs. post-deployment weights/data choice, stage lineage, RAG/evaluation and cure mechanics |
 | [`docs/draft-0.3-candidates.md`](docs/draft-0.3-candidates.md) | **0.3 draft candidates**: data-cleaning chains, derived data, data intermediaries, evidence preservation, disputes and contributor rights chains |
@@ -57,13 +57,14 @@ Chinese: [README.zh.md](README.zh.md) · [charter.zh.md](docs/charter.zh.md) · 
 
 ---
 
-## What AICPL 0.2 says
+## What AICPL 0.3 says
 
 1. **No license for training by default.** The license grants copying, adaptation and distribution, but "reproduction for the purpose of training" falls outside the grant.
 2. **Two paths.** Either sign a separate written license with the licensor, or choose Path B and fully perform the license's obligations (disclosure + records + full reproducible public release upon distribution + downstream pass-through), obtaining a training license subject to full performance. This version has no lower-obligation tier.
 3. **Three legs of obligation.** Disclose what was used, which version, what share range, at which stage; **whenever you distribute a training result or provide services externally**, license it under the same terms, release a fully reproducible result publicly (including weights, parameters and other materials needed for all functionality) and provide corresponding materials; downstream recipients stay bound by the same terms. Distributing a training result presupposes that recipients can **fully reproduce** it (all functionality of the training result, without splitting off weight modules or contributions): adapters, incremental weights, APIs, hosted services, demo sites or training logs alone do not satisfy this, and where the contribution is inseparable from a closed base model Path B is unavailable; you may not narrow your obligations by invoking rights in only part of the result or the absence of third-party authorization — if you cannot meet the condition, you should not take this license; negotiate separately. Affiliates, contractors, subcontractors and cloud service providers are included in "you", so swapping entities does not help; a commercial license does not cover affiliates, sublicensing or assignment by default.
 4. **Uniform obligations, no tiers.** This version carries the strong obligations: every training result — whether the work serves only as an evaluation set, retrieval/index corpus, training-data component, significant source or primary source of capability, and regardless of share or whether modules can be separated — is subject to the same downstream obligations. Internal use is permitted; external distribution or service requires reproducible weights, parameters and necessary materials for the full result, failing which a separate license is required. Lower-obligation versions will be released separately, not as exceptions inside this License. The boundaries are now explicit: evaluation reports, metric tables, leaderboards and analysis articles are not themselves training results, but substantial fragments, indices, datasets or reproducing outputs they contain remain governed accordingly; a third-party base model is a dependency, not a result whose weights must be opened, but Path B is unavailable where the delivered artifact cannot be reproduced without it; fixed prompts and caches require a separate license; an API returning only text does not evade full reproducibility; and raw training corpora unrelated to reproduction need not be opened, while derived data, indices and cleaning pipelines necessary for reproduction form part of the corresponding materials.
-5. **Breach means out.** The license terminates automatically; whether subsequent use infringes is determined by copyright law, without notice.
+5. **The data chain survives cleaning and resale (new in 0.3).** Derived data materials formed by cleaning, annotation, translation, extraction, aggregation, synthesis, tokenization, vectorization, indexing or retrieval snapshots remain subject to this License where they are produced using the Work, its copies or Model Processing Materials, regardless of whether they constitute derivative works. Obtaining a data copy, API access or retrieval results does not by itself grant rights to Training, model services or resale; processing, distributing or providing data for Training requires Path A or the stricter Path B, and where the result cannot be fully reproduced or its dependencies lawfully provided, you must stop or sign a separate license. Renaming, changing formats, splitting sales, or providing only an API or retrieval results cannot cut off source attribution or downstream obligations.
+6. **Breach means out.** The license terminates automatically; whether subsequent use infringes is determined by copyright law, without notice.
 
 The same rule also works in reverse: a model author may release its own newly trained weights under AICPL, bringing anyone who uses them as a teacher, distills their capabilities, absorbs their adapters or calls them as a service into the same reciprocal relation — but it cannot drag in an independently trained closed model merely by saying "knowledge."
 
@@ -94,7 +95,7 @@ The same rule also works in reverse: a model author may release its own newly tr
 
 ## Status and roadmap
 
-- **0.2 (now)**: draft license + charter + analysis + open questions. Readable, citable, criticizable, not reliance-worthy.
+- **0.3 (now)**: the 0.2 strong-obligation text plus Derived Data Materials, data processors and distributors, and withdrawal/deletion; audit, burden of proof, liquidated damages and dispute resolution are not written into the license. Readable, citable, criticizable, not reliance-worthy.
 - **Next**: break down [`docs/open-questions.md`](docs/open-questions.md) item by item with lawyers, open-source maintainers and ML engineers.
 - **Gate to 1.0**: the rights basis confirmed in at least one jurisdiction; a text that can enter procurement; one real dispute.
 
@@ -102,13 +103,13 @@ The same rule also works in reverse: a model author may release its own newly tr
 
 Open an issue, or critique directly in the [RFC thread](https://github.com/toneywoo/ai-copyleft/discussions/2) under [Discussions](https://github.com/toneywoo/ai-copyleft/discussions). Dissent first, especially dissent with case law, data or engineering detail. Not welcome: taking sides, personal attacks, treating the project as a litigation tool. See [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
-In draft 0.2 there is no enforcement body and this is not a litigation vehicle; who enforces (if anyone) is left open (open-questions #13).
+In draft 0.3 there is no enforcement body and this is not a litigation vehicle; who enforces (if anyone) is left open (open-questions #13).
 
 ---
 
 ## License of this repository
 
-Everything here — this README and every document under `docs/` — is released under **AI Copyleft Public License 0.2 (draft)**.
+Everything here — this README and every document under `docs/` — is released under **AI Copyleft Public License 0.3 (draft)**.
 
 That means: you may read, quote and distribute it; **if you want to train on it, it likewise falls outside Section 2** and you must go through Section 3. Using it as a fixed prompt, knowledge base, retrieval-augmented corpus, model service, or persistent index/cache/tokenization for model purposes is also addressed by Section 2.7; personal reading, retrieval and one-off questions, and temporary caching needed for transmission, browsing, security or backup, are excepted. Documents included.
 
