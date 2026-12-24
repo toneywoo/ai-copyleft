@@ -160,7 +160,17 @@ Third, **whether weights or outputs are derivative works, copies or substantiall
 
 Fourth, **contract formation, standard terms, consumer protection, server/user location and cross-border enforcement** may affect actual validity. Neither draft has completed that multi-jurisdictional validation.
 
-## 8. Questions for the next revision
+## 8. Commercial software, commercial content and the stability of AICL
+
+Training licensing is not open-source-only. Proprietary software, datasets, corpora, documentation, APIs, SaaS outputs, model weights and enterprise data can use existing rights in reproduction, extraction, storage, indexing, adaptation, communication to the public, database rights, contract rights, trade secrets and data processing to separate training, fine-tuning, distillation, RAG, knowledge bases, prompts, model services and model-purpose caching. EULAs, data licenses, SaaS agreements, model licenses, data-processing agreements and enterprise procurement contracts can set fees, term, territory, model scope, usage volume, audit, retention, output ownership, indemnity and breach liability.
+
+However, a standalone “training right” is not yet a clearly recognized new copyright right in every jurisdiction. The safer formulation is that the rightsholder has not licensed the copying, storage, extraction, indexing or service provision needed for training and related processing, and may therefore allocate those uses through license scope and contractual conditions. For facts, ideas, methods, unprotected data or materials with an unclear rights chain, copyright licensing alone may be insufficient; contracts, access controls, database rights, trade secrets, data compliance or unfair-competition claims may also be needed.
+
+AICL is operationally strong as a contract and compliance framework because it defines deployment, training stages, lineage, affiliates, contractors, distillation, synthetic data, parameter-or-data disclosure, cure periods and third-party-right limitations. Its copyright enforcement remains subject to unresolved issues: whether training reproduction falls within fair use, TDM exceptions or other statutory exceptions; whether weights or outputs protect expression; whether full training data conflicts with privacy, trade secrets, third-party copyright or cross-border transfer rules; whether contractual duties bind unsigned downstream parties, affiliates and common-control entities; and whether merging, pruning, commissioned training or intermediary arrangements can be proven.
+
+AICL is therefore best understood as a post-deployment disclosure, stage reciprocity and commercial negotiation framework. AICPL is better suited to input-side reservation, model-processing boundaries, provenance records and open-source license chains. A combined model can offer baseline authorization, optional strong reciprocity and enterprise commercial licensing, but it does not replace jurisdiction-specific legal review, contributor consent, data compliance or real dispute validation.
+
+## 9. Questions for the next revision
 
 - Retrieval augmentation, vector indexing, knowledge-base construction and evaluation are already treated as Training; the remaining boundary is how technical fields distinguish personal reading, retrieval and one-off questions from provision to others through model services, RAG or knowledge bases?
 - When do fixed prompts and agent rules become user input rather than a licensor-provided model-service component?
@@ -170,7 +180,7 @@ Fourth, **contract formation, standard terms, consumer protection, server/user l
 - How should multi-contributor relicensing, old-version rights and downstream consent be documented?
 - What are the trigger and termination points for distillation, synthetic data, adapters, APIs, agent workflows and downstream open models?
 
-## 9. Sources
+## 10. Sources
 
 - [AICPL repository](https://github.com/toneywoo/ai-copyleft)
 - [AICPL discussion: authorization scope is not a derivative-work argument](https://github.com/toneywoo/ai-copyleft/discussions/2#discussioncomment-20696565)
