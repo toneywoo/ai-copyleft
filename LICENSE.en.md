@@ -11,9 +11,12 @@ released under version 0.3 (draft) of this License.
 [Usage note — not part of the terms]
 When adopting this License:
 1. Place the full text of one chosen language in the LICENSE file at the
-   project root; if both languages are provided, keep both full texts and
-   state in the project documentation which text governs (this repository
-   uses a root LICENSE pointer with LICENSE.zh.md and LICENSE.en.md).
+   project root. Small or merely declarative projects may instead state the
+   version used in LICENSE and give a stable link to that fixed version (a
+   tag or commit), without reproducing the full text; do not use a moving
+   "latest version" link. If both languages are provided, state which text
+   governs; where no full text is included, give fixed-version links for
+   both languages.
 2. Add to the head of each source file:
 
     Copyright (c) <year> <holder>
