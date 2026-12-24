@@ -145,16 +145,21 @@ Section 1  Definitions
 
 1.12  "Full Reproducibility" means that a recipient can load, run and modify
      the Training Result and obtain the same model functionality and outputs
-     as provided by the distributor that are related to the Work's
-     contribution to that Training Result, without depending on the
-     distributor, the Licensor or any third party to separately provide
-     undisclosed weights, parameters, data, access permissions, keys,
-     server-side processing or other authorization. A required component
-     does not constitute an obstacle if the recipient can lawfully obtain it
-     from a public source and its original license permits the uses under
-     this License; where a Training Result is provided only as a hosted
-     service or interface, without enabling the recipient to obtain a
-     loadable copy, Full Reproducibility is not met.
+     as provided by the distributor, without depending on the distributor,
+     the Licensor or any third party to separately provide undisclosed
+     weights, parameters, data, access permissions, keys, server-side
+     processing or other authorization. Full Reproducibility is assessed for
+     the Training Result as a whole and is not determined by splitting off
+     individual weight modules, functionality or contributions; a recipient
+     that cannot obtain any weights, parameters or other components necessary
+     to achieve all functionality of the Training Result (including the
+     base-model weights on which the Training Result relies) does not have
+     Full Reproducibility. A required component does not constitute an obstacle
+     if the recipient can lawfully obtain it from a public source and its
+     original license permits the uses under this License; where a Training
+     Result is provided only as a hosted service or interface, without
+     enabling the recipient to obtain a loadable copy, Full Reproducibility
+     is not met.
 
 1.13  "Affiliate" means an entity that controls, is controlled by, or is
      under common control with you. "Control" means directly or indirectly
@@ -285,9 +290,9 @@ Section 3  Two paths to training, and disclosure
      Where the Work's substantive contribution is inseparable from base-model
      weights, training data, checkpoints, indices, model service environments
      or other components that cannot lawfully be provided, or you cannot
-     enable recipients to reproduce the outputs and functionality related to
-     the Work's contribution (Sections 1.12 and 4.2), you may not begin or
-     continue the relevant Training or model processing under Path B; you
+     enable recipients to achieve Full Reproducibility of the Training Result
+     (Sections 1.12 and 4.2), you may not begin or continue the relevant
+     Training or model processing under Path B; you
      shall obtain a separate written license under Section 3.1 or stop the
      relevant conduct; whether Training or use already carried out
      constitutes infringement is determined under applicable law.
@@ -369,8 +374,8 @@ Section 4  Treatment of Training Results
          licensing of the same Training Result does not satisfy this item;
      (C) make the Training Result publicly available in a free and
          searchable manner, including model weights, parameters and other
-         necessary materials sufficient to load, run and reproduce the
-         outputs and functionality related to the Work's contribution;
+         necessary materials sufficient to load, run and reproduce all
+         functionality of the Training Result;
          providing only an adapter, API, hosted service, incremental
          weights, demo site, configuration summary, training logs, partial
          weights or other fragment that depends on the distributor or a
@@ -407,10 +412,10 @@ Section 4  Treatment of Training Results
      environments or other components that cannot lawfully be provided, or
      providing only an adapter, API, hosted service, configuration summary,
      training logs or partial weights is insufficient to enable recipients
-     to reproduce the outputs and functionality related to the Work's
-     contribution, you may not distribute or provide the Training Result
-     externally under Path B; you shall obtain the necessary third-party
-     authorizations, provide lawful substitute materials, or obtain a
+     to achieve Full Reproducibility of the Training Result, you may not
+     distribute or provide the Training Result externally under Path B; you
+     shall obtain the necessary third-party authorizations, provide lawful
+     substitute materials, or obtain a
      separate written license under Section 3.1, and Section 3.2 on not
      continuing the relevant Training or model processing applies. The
      limitation in Section 1.1 on the scope of rights limits only the grant
